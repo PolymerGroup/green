@@ -355,10 +355,12 @@ def cart_drawer():
   <div class="cart-foot">
     <div class="cart-total"><span>Estimated total</span><strong id="cart-total">$0</strong></div>
     <p class="cart-note">Prices are in USD per kit. Shipping, taxes and any testing are quoted separately. No payment is taken online.</p>
-    <a class="btn btn-wa" id="cart-wa" href="#" target="_blank" rel="noopener">{icon("whatsapp")} Send inquiry on WhatsApp</a>
-    <a class="btn btn-dark" id="cart-email" href="mailto:{EMAIL}">{icon("mail")} Email the inquiry</a>
-    <a class="btn btn-ghost" id="cart-add-more" href="/products/">Add more products</a>
-    <button class="btn btn-ghost" id="cart-clear" type="button">{icon("trash")} Clear cart</button>
+    <div class="cart-action-grid">
+      <a class="btn btn-wa" id="cart-wa" href="#" target="_blank" rel="noopener">{icon("whatsapp")} WhatsApp</a>
+      <a class="btn btn-dark" id="cart-email" href="mailto:{EMAIL}">{icon("mail")} E-Mail</a>
+      <a class="btn btn-ghost" id="cart-add-more" href="/products/">Add More</a>
+      <button class="btn btn-ghost" id="cart-clear" type="button">{icon("trash")} Clear cart</button>
+    </div>
     <p class="cart-foot-note">The message is written for you — product, pack size, quantity and total are included.</p>
   </div>
 </aside>'''
