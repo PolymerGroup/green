@@ -303,10 +303,9 @@ def header(active=""):
     {brand("/")}
     <nav class="nav" aria-label="Primary">
       <ul class="nav-links">{nav}</ul>
-      <div class="nav-cta">
-        <a class="btn btn-ghost btn-sm" href="/contact">Talk to sales</a>
-        <a class="btn btn-primary btn-sm" href="/contact#rfq">Request a quote {icon("arrow", "arrow")}</a>
-      </div>
+      <a class="btn btn-wa btn-sm header-wa" href="{WHATSAPP}?text={WA_TEXT}" target="_blank" rel="noopener" aria-label="Chat with SR Biotek on WhatsApp">
+        {icon("whatsapp")}<span class="header-wa-label">WhatsApp</span>
+      </a>
       <button class="cart-toggle" id="cart-toggle" type="button" aria-haspopup="dialog" aria-controls="cart-drawer" aria-label="Open inquiry cart">
         {icon("cart")}<span class="cart-toggle-label">Cart</span><span class="cart-count" id="cart-count">0</span>
       </button>
@@ -328,8 +327,7 @@ def header(active=""):
     <li><a href="/about">About</a></li>
     <li><a href="/contact">Contact</a></li>
   </ul>
-  <a class="btn btn-primary" href="/contact#rfq">Request a quote {icon("arrow", "arrow")}</a>
-  <a class="btn btn-wa" href="{WHATSAPP}?text={WA_TEXT}" target="_blank" rel="noopener">{icon("whatsapp")} WhatsApp us</a>
+  <a class="btn btn-wa" href="{WHATSAPP}?text={WA_TEXT}" target="_blank" rel="noopener">{icon("whatsapp")} WhatsApp</a>
 </nav>
 <main id="main">'''
 
@@ -460,8 +458,8 @@ def faq_block(faqs, heading="Frequently asked questions", eyebrow="B2B buyer FAQ
 
 def cta_band(title="Need a specification sheet or a bulk quote?",
              text="Send the molecule, pack size and destination. We reply with pricing, COA and lead time within one business day.",
-             primary=("Request a quote", "/contact#rfq"),
-             secondary=("WhatsApp us", WHATSAPP + "?text=" + WA_TEXT)):
+             primary=("Request Quote", "/contact#rfq"),
+             secondary=("WhatsApp Us", WHATSAPP + "?text=" + WA_TEXT)):
     return f'''<section class="cta-band">
   <div class="wrap">
     <div>

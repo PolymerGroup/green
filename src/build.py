@@ -196,7 +196,7 @@ def build_home():
       <p class="hero-sub">SR Biotek supplies ≥99% HPLC-purified cosmetic, repair and longevity peptides to laboratories, formulators and ingredient buyers. COA and MS data with every batch. Transparent USD pricing, low minimums, English-language support.</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="/products/">Browse the catalogue {icon("arrow", "arrow")}</a>
-        <a class="btn btn-ghost btn-lg" href="/contact#rfq">Request a quote</a>
+        <a class="btn btn-ghost btn-lg" href="/contact#rfq">Request Quote</a>
       </div>
       <div class="hero-stats">
         <div class="hero-stat"><b>{len(PRODUCTS)}</b><span>molecules</span></div>

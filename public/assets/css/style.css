@@ -93,6 +93,8 @@ ul,ol{padding:0}
 .cart-toggle svg{width:16px;height:16px}
 .cart-count{min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--teal);color:#fff;font-family:var(--mono);font-size:10px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;line-height:1}
 .cart-count.zero{background:#e6eef0;color:var(--muted)}
+.header-wa{height:38px;padding:0 13px;font-size:12.5px;border-radius:8px}
+.header-wa svg{width:16px;height:16px}
 .mobile-nav{display:none}
 
 /* ---------- buttons ---------- */
@@ -714,6 +716,10 @@ body.cart-open{overflow:hidden}
 }
 @media(max-width:560px){
   .nav-cta{display:none}
+  .site-header .wrap{gap:12px}
+  .nav{gap:10px}
+  .header-wa{width:40px;height:40px;padding:0}
+  .header-wa-label{display:none}
   .cart-toggle-label{display:none}
   .cart-toggle{padding:0 10px;height:40px}
   .cart-toggle svg{width:17px;height:17px}
