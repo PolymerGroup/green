@@ -505,9 +505,9 @@ def generic_faqs(p):
          "10+ kits and 100+ kits. The final quotation confirms the pack size, freight and any documentation "
          "or testing you require." % p["moq"]),
         ("How is %s packaged and shipped?" % p["name"],
-         "Material ships in sealed, tamper-evident vials or bulk containers with desiccant and appropriate "
-         "temperature control. We use DHL, FedEx or UPS express with tracking, typically 3–7 business days "
-         "door to door after dispatch."),
+         "Material ships in sealed, tamper-evident vials or bulk containers with desiccant; standard express "
+         "transit is at ambient temperature. The lyophilized form protects the active ingredient, so no cold "
+         "chain is required for normal 3–7 day delivery. We use DHL, FedEx or UPS with tracking."),
         ("What are the lead time and payment terms?" % (),
          "Stock items usually dispatch in 2–3 business days; bulk or custom fill/finish takes 10–15 business "
          "days. We issue a proforma invoice and accept bank transfer, T/T and Wise, with terms for repeat "

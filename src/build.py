@@ -162,8 +162,8 @@ HOME_FAQS = [
      "Yes. Send the molecule, pack size and intended application and we will share the current batch COA, MS spectrum and SDS. Paid samples are available for most catalogue items; sample freight is quoted separately."),
     ("What is the minimum order quantity?",
      "Most peptides ship as a 10-vial kit with an MOQ of one kit. Bulk powders such as NMN start at 10 g. Custom fill weights and larger pack sizes are quoted from 10 kits upward."),
-    ("How do you ship temperature-sensitive peptides?",
-     "Lyophilized peptides ship in sealed vials with desiccant, using insulated packaging and gel packs where the destination or season requires it. We use DHL, FedEx or UPS express with tracking, typically 3–7 business days after dispatch."),
+    ("Do you ship at room temperature?",
+     "Yes. Standard express shipping is at ambient temperature, not refrigerated. Because the peptides are lyophilized, this does not affect the activity of the active ingredient, and no ice packs or cold chain are required for normal 3–7 day transit. Vials are sealed with desiccant and shipped by DHL, FedEx or UPS with tracking."),
     ("Do you offer OEM, private-label or custom fill/finish?",
      "Yes. We support custom vial fill, labelling, kit assembly and documentation packs from modest minimums. Share your target specification and artwork requirements for a feasibility review."),
 ]
@@ -596,7 +596,7 @@ def build_product(p):
               <tr><td><strong>Short-term, 2–8 °C</strong></td><td>Up to 6 months</td><td>Use for bench aliquots; avoid repeated warming.</td></tr>
               <tr><td><strong>Ambient, 25 °C</strong></td><td>Up to 4 weeks</td><td>Transit only. Not a long-term storage condition.</td></tr>
               <tr><td><strong>Reconstituted (lab)</strong></td><td>7 days at 2–8 °C</td><td>Filter sterilise, aliquot and avoid repeated freeze–thaw.</td></tr>
-              <tr><td><strong>Express shipping</strong></td><td>3–7 business days</td><td>Insulated pack with gel packs where required by destination or season.</td></tr>
+              <tr><td><strong>Express shipping</strong></td><td>3–7 business days</td><td>Ambient express; lyophilized material is stable in transit. No cold chain required.</td></tr>
             </tbody>
           </table>
         </div>
@@ -729,8 +729,8 @@ SYNTH_FAQS = [
      "Yes. Send the product and pack size and we will share the current lot's COA, MS spectrum and SDS. If you need a specific specification or third-party laboratory, tell us before the order is confirmed."),
     ("Do you perform third-party testing?",
      "Yes, on request and at the buyer's cost. Common third-party panels include HPLC purity, ESI-MS identity, water content, heavy metals, microbial limits and endotoxin. We can also send samples to a laboratory you nominate."),
-    ("How do you control the cold chain?",
-     "Lyophilized peptides are packed with desiccant in sealed vials, then insulated with gel packs when the destination or season requires it. We use express carriers with tracking and share the dispatch photos and tracking number."),
+    ("How are peptides shipped at ambient temperature?",
+     "Standard express shipping is at ambient temperature, not refrigerated. Lyophilized peptides are stable in transit, and ambient shipping does not affect the activity of the active ingredient for normal 3–7 day delivery. Vials are sealed with desiccant and shipped with tracking; no cold chain is required."),
     ("Can you customise salt form, fill weight or labelling?",
      "Yes. Acetate, TFA, arginine and other counter-ion forms can be quoted, along with custom fill weights, vial sizes, labels and kit assembly. Custom work typically starts at 10 kits, subject to technical review."),
     ("Why does a batch sometimes differ slightly in colour?",
@@ -820,7 +820,7 @@ def build_synthesis():
         <table class="data-table">
           <thead><tr><th>Format</th><th>Storage</th><th>Shipping</th></tr></thead>
           <tbody>
-            <tr><td><strong>Lyophilized peptide vials</strong></td><td>-20 °C, desiccated, dark</td><td>Insulated pack; gel packs when required by route or season.</td></tr>
+            <tr><td><strong>Lyophilized peptide vials</strong></td><td>-20 °C, desiccated, dark</td><td>Ambient express in sealed vials with desiccant; no cold chain required.</td></tr>
             <tr><td><strong>Bulk peptide powder</strong></td><td>-20 °C under dry, dark conditions</td><td>Sealed double container with desiccant; express courier.</td></tr>
             <tr><td><strong>NAD+ / NMN / AICAR</strong></td><td>-20 °C, desiccated, dark; minimise open time</td><td>Moisture-barrier bag; avoid prolonged transit heat.</td></tr>
             <tr><td><strong>Glutathione</strong></td><td>-20 °C under inert gas if possible</td><td>Opaque, moisture-barrier packaging; avoid metal contact.</td></tr>
