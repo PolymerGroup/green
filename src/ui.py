@@ -279,7 +279,7 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 def header(active=""):
     links = [
         ("/", "Home", "home"),
-        ("/products/", "Products", "products"),
+        ("/products/", "Business", "products"),
         ("/synthesis-stability", "Synthesis & QC", "synthesis"),
         ("/about", "About", "about"),
         ("/contact", "Contact", "contact"),
@@ -318,7 +318,7 @@ def header(active=""):
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" aria-hidden="true">
   <ul>
     <li><a href="/">Home</a></li>
-    <li><a href="/products/">Products</a></li>
+    <li><a href="/products/">Business</a></li>
     <li><a href="/products/?category=cosmetic">Cosmetic &amp; Anti-Aging</a></li>
     <li><a href="/products/?category=repair">Repair &amp; Bioregulator</a></li>
     <li><a href="/products/?category=blend">Blend Kits</a></li>
