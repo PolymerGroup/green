@@ -315,6 +315,7 @@ ul,ol{padding:0}
 .cta-band h2{font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-.03em;line-height:1.1;max-width:640px}
 .cta-band p{margin-top:10px;color:#c9e7e8;font-size:15px;max-width:600px}
 .cta-actions{display:flex;flex-wrap:wrap;gap:10px;flex:none}
+.custom-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
 
 /* ---------- footer ---------- */
 .site-footer{background:#061c26;color:#9fb9c0;font-size:13.5px}
@@ -713,6 +714,9 @@ body.cart-open{overflow:hidden}
   .anchor-list{gap:5px}
   .data-table{min-width:520px}
   body{padding-bottom:env(safe-area-inset-bottom,0px)}
+}
+@media(max-width:600px){
+  .custom-actions{display:none}
 }
 @media(max-width:560px){
   .nav-cta{display:none}

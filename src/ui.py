@@ -458,8 +458,8 @@ def faq_block(faqs, heading="Frequently asked questions", eyebrow="B2B buyer FAQ
 
 def cta_band(title="Need a specification sheet or a bulk quote?",
              text="Send the molecule, pack size and destination. We reply with pricing, COA and lead time within one business day.",
-             primary=("Request Quote", "/contact#rfq"),
-             secondary=("WhatsApp Us", WHATSAPP + "?text=" + WA_TEXT)):
+             primary=("Inquire", "/contact#rfq"),
+             secondary=("WhatsApp", WHATSAPP + "?text=" + WA_TEXT)):
     return f'''<section class="cta-band">
   <div class="wrap">
     <div>
@@ -468,7 +468,7 @@ def cta_band(title="Need a specification sheet or a bulk quote?",
     </div>
     <div class="cta-actions">
       <a class="btn btn-light btn-lg" href="{e(primary[1])}">{e(primary[0])}</a>
-      <a class="btn btn-outline-light btn-lg" href="{e(secondary[1])}" target="_blank" rel="noopener">{icon("whatsapp")} {e(secondary[0])}</a>
+      <a class="btn btn-outline-light btn-lg" href="{e(secondary[1])}" target="_blank" rel="noopener">{e(secondary[0])}</a>
     </div>
   </div>
 </section>'''

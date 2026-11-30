@@ -388,7 +388,7 @@ def build_products_index():
       <h2 class="section-title">Need a molecule that is not listed?</h2>
       <p class="section-sub">Send the name, CAS number or sequence. We will confirm availability, counter-ion options, minimum batch size and documentation.</p>
     </div>
-    <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap">
+    <div class="custom-actions">
       <a class="btn btn-primary" href="/contact#rfq">Send Inquiry</a>
       <a class="btn btn-ghost" href="{WHATSAPP}?text={WA_TEXT}" target="_blank" rel="noopener">{icon("whatsapp")} WhatsApp</a>
     </div>
@@ -549,10 +549,6 @@ def build_product(p):
           <span class="badge">{icon("file")} COA per batch</span>
           <span class="badge warn">Research use only</span>
         </div>
-        <div class="product-actions">
-          <a class="btn btn-primary" href="#buy">Choose pack &amp; price {icon("arrow", "arrow")}</a>
-          <a class="btn btn-ghost" href="#synthesis">Synthesis &amp; stability</a>
-        </div>
         <div class="product-meta">
           <div>CAS number<b class="mono">{e(p["cas"])}</b></div>
           <div>Form<b>{e(p["form"])}</b></div>
@@ -652,7 +648,7 @@ def build_product(p):
 
 </section>
 
-{cta_band("Need a different pack size or a custom blend?", "We support custom fill weights, salt forms, labelling and kit assembly from 10 kits. Send the specification and destination for a feasibility quote.")}
+{cta_band("Need a different pack size or a custom blend?", "We support custom fill weights, salt forms, labelling and kit assembly from 10 kits. Send the specification and destination for a feasibility quote.", primary=("Quote", "/contact#rfq"))}
 '''
 
     schema = [
