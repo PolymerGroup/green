@@ -10,7 +10,20 @@ Static B2B catalogue for **https://srbiotek.org**, built for GitHub + Cloudflare
 
 > **Research use only.** All products are for laboratory research and formulation evaluation. Not for human or veterinary use.
 
+## Current temporary preview
+
+**https://srbiotek.guojun03.workers.dev**
+
+This is a Cloudflare Workers static-assets preview deployed from `wrangler.toml` with `public/` as the asset directory. It is temporary and is not used in canonical tags or sitemaps.
+
+Redeploy with:
+
+```powershell
+npx wrangler deploy
+```
+
 ## Repository layout
+
 
 ```text
 green/                        # GitHub repository root
