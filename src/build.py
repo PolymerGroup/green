@@ -195,7 +195,7 @@ def build_home():
       <h1 class="hero-title">Research peptides and NAD<sup>+</sup>, <span class="accent">documented batch by batch.</span></h1>
       <p class="hero-sub">SR Biotek supplies ≥99% HPLC-purified cosmetic, repair and longevity peptides to laboratories, formulators and ingredient buyers. COA and MS data with every batch. Transparent USD pricing, low minimums, English-language support.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="/products/">Browse the catalogue {icon("arrow", "arrow")}</a>
+        <a class="btn btn-primary btn-lg" href="/products/">Browse Catalogue</a>
         <a class="btn btn-ghost btn-lg" href="/contact#rfq">Request Quote</a>
       </div>
       <div class="hero-stats">
@@ -223,7 +223,7 @@ def build_home():
     <div class="trust-item">{icon("chart")}<span>HPLC ≥99%<small>every batch</small></span></div>
     <div class="trust-item">{icon("flask")}<span>MS identity<small>ESI-MS confirmed</small></span></div>
     <div class="trust-item">{icon("file")}<span>COA + SDS<small>documentation pack</small></span></div>
-    <div class="trust-item">{icon("snow")}<span>Cold chain<small>gel-pack shipping</small></span></div>
+    <div class="trust-item">{icon("truck")}<span>Reshipment<small>lost parcels replaced</small></span></div>
     <div class="trust-item">{icon("globe")}<span>Worldwide<small>DHL · FedEx · UPS</small></span></div>
   </div>
 </section>
@@ -300,7 +300,7 @@ def build_home():
         <li><strong>Low minimums, scalable supply.</strong> Start with one 10-vial kit; scale to 100+ kits with the same specification and lot traceability.</li>
         <li><strong>English-language technical support.</strong> A real person answers specification, compatibility and shipping questions — usually within 12 business hours.</li>
       </ul>
-      <div class="product-actions"><a class="btn btn-dark" href="/about">How we work {icon("arrow", "arrow")}</a></div>
+      <div class="product-actions"><a class="btn btn-dark" href="/products/">Browse Catalogue</a></div>
     </div>
   </div>
 </section>

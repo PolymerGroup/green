@@ -343,7 +343,7 @@ ul,ol{padding:0}
 .page-hero .wrap{position:relative;z-index:1}
 .page-hero h1{font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.06;letter-spacing:-.035em;font-weight:770;margin-top:14px;max-width:900px;text-wrap:balance}
 .page-hero p{max-width:700px;margin-top:16px;font-size:16.5px;color:var(--muted)}
-.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:12px;color:var(--muted-2);font-weight:600}
+.breadcrumb{display:none;flex-wrap:wrap;align-items:center;gap:7px;font-size:12px;color:var(--muted-2);font-weight:600}
 .breadcrumb a{color:var(--muted)}
 .breadcrumb a:hover{color:var(--teal-dark)}
 .breadcrumb .sep{color:var(--line-strong)}

@@ -467,7 +467,7 @@ def cta_band(title="Need a specification sheet or a bulk quote?",
       <p>{e(text)}</p>
     </div>
     <div class="cta-actions">
-      <a class="btn btn-light btn-lg" href="{e(primary[1])}">{e(primary[0])} {icon("arrow", "arrow")}</a>
+      <a class="btn btn-light btn-lg" href="{e(primary[1])}">{e(primary[0])}</a>
       <a class="btn btn-outline-light btn-lg" href="{e(secondary[1])}" target="_blank" rel="noopener">{icon("whatsapp")} {e(secondary[0])}</a>
     </div>
   </div>
