@@ -389,7 +389,7 @@ def build_products_index():
       <p class="section-sub">Send the name, CAS number or sequence. We will confirm availability, counter-ion options, minimum batch size and documentation.</p>
     </div>
     <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap">
-      <a class="btn btn-primary" href="/contact#rfq">Send a sourcing request {icon("arrow", "arrow")}</a>
+      <a class="btn btn-primary" href="/contact#rfq">Send Inquiry</a>
       <a class="btn btn-ghost" href="{WHATSAPP}?text={WA_TEXT}" target="_blank" rel="noopener">{icon("whatsapp")} WhatsApp</a>
     </div>
   </div>
