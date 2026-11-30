@@ -9,7 +9,7 @@ from data import (
     EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, PRODUCTS, BY_SLUG,
 )
 
-WA_TEXT = "Hello%20SR Biotek%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
+WA_TEXT = "Hello%20SR%20Biotek%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
 
 
 def e(value):
@@ -377,7 +377,7 @@ def footer():
       <div class="footer-grid">
         <div class="footer-brand">
           {brand("/", light=True)}
-          <p>Research-grade peptides, cosmetic actives and NAD+ precursors from Jinan, China. Documented batch by batch for laboratories, formulators and ingredient buyers worldwide.</p>
+          <p>Research-grade peptides, cosmetic actives and NAD+ precursors from Seongnam, Korea. Documented batch by batch for laboratories, formulators and ingredient buyers worldwide.</p>
           <div class="research-notice"><strong>For Laboratory Research and Formulation Evaluation Use Only. Not for Human or Veterinary Use.</strong></div>
         </div>
         <div class="footer-col">

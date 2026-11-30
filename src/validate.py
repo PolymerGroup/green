@@ -178,9 +178,9 @@ idx = (PUB / "index.html").read_text(encoding="utf-8")
 for needle in (
     "SR biotek Inc.",
     "+86 15866781826",
-    "info@cloudflare.com",
+    "info@srbiotek.org",
     "https://wa.me/8615866781826",
-    "Environmental Protection Science and Technology Park",
+    "Sicox Tower",
 ):
     if needle not in idx:
         errors.append(f"index missing required fact: {needle}")

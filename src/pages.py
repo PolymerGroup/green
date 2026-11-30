@@ -17,8 +17,8 @@ def build_about():
     body = f'''<section class="page-hero">
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("About", None)])}
-    <h1>A Shandong-based supplier built for research buyers.</h1>
-    <p>SR Biotek is the research-peptide brand of {COMPANY} Based in Shandong, China, we supply cosmetic actives, repair and bioregulator peptides, fixed-ratio blends, and NAD+/NMN raw materials to laboratories, formulators, and ingredient buyers worldwide.</p>
+    <h1>A Korea-based supplier built for research buyers.</h1>
+    <p>SR Biotek is the research-peptide and specialty-ingredient brand of {COMPANY}, a Korea-based OEM/ODM company focused on advanced biomaterials and next-generation skincare technology. From our headquarters in Seongnam, we supply cosmetic actives, repair and bioregulator peptides, fixed-ratio blends, and NAD+/NMN raw materials to laboratories, formulators, and ingredient buyers worldwide.</p>
   </div>
 </section>
 
@@ -28,11 +28,11 @@ def build_about():
     <div class="split-copy">
       <div class="section-head">
         <div class="eyebrow">Who we are</div>
-        <h2 class="section-title">More than an export trader — a contract manufacturing partner.</h2>
+        <h2 class="section-title">More than an export trader — a technology-driven OEM/ODM partner.</h2>
       </div>
       <div class="prose">
-        <p>We are not just an export-focused trading company. We are also a contract manufacturer. That distinction matters: we translate your specification into a qualified synthesis and fill-finish batch, verify the documentation, and get it to your laboratory without surprises.</p>
-        <p>Our contract manufacturing team is based in Shandong, one of China's established chemical and biotechnology export clusters. We manage synthesis, purification, and lyophilization through a qualified production network, and we release every lot against a written specification before it is offered to a buyer.</p>
+        <p>SR biotek Inc. is a Korea-based cosmetics OEM/ODM company specializing in advanced biomaterials and new-technology ingredients. We develop formulations, proprietary delivery systems, and scalable manufacturing programs for skincare brands worldwide.</p>
+        <p>Our technology platform includes ALTUM®, a proprietary drug-delivery system, and our brand portfolio includes GLASSIFIER and IDENEL. That same formulation and quality discipline supports our research-peptide and specialty-ingredient range.</p>
         <p>Our listed prices cover standard pack sizes in USD. Final pricing depends on pack size, counter-ion, documentation, and destination, and we confirm every detail in a written quotation before production.</p>
       </div>
       <div class="product-actions"><a class="btn btn-dark" href="/contact#rfq">Talk to our team {icon("arrow", "arrow")}</a></div>
@@ -70,7 +70,7 @@ def build_about():
     <dl class="info-list">
       <div class="info-row"><dt>Legal name</dt><dd>{e(COMPANY)}</dd></div>
       <div class="info-row"><dt>Brand</dt><dd>SR Biotek — research peptides &amp; coenzymes</dd></div>
-      <div class="info-row"><dt>Business type</dt><dd>International trade and sourcing, research-grade chemical and peptide raw materials</dd></div>
+      <div class="info-row"><dt>Business type</dt><dd>Cosmetics OEM/ODM, advanced biomaterials, and research-grade peptide and ingredient sourcing</dd></div>
       <div class="info-row"><dt>Office address</dt><dd>{e(ADDRESS)}</dd></div>
       <div class="info-row"><dt>Telephone / WhatsApp</dt><dd><a href="tel:{PHONE_TEL}">{PHONE}</a></dd></div>
       <div class="info-row"><dt>Email</dt><dd><a href="mailto:{EMAIL}">{EMAIL}</a></dd></div>
@@ -112,18 +112,18 @@ def build_about():
             "@type": "AboutPage",
             "@id": SITE + "/about#webpage",
             "url": SITE + "/about",
-            "name": "About SR Biotek — Research Peptide Supplier in Shandong",
-            "description": clamp_desc("SR Biotek is the research-peptide brand of SR biotek Inc., based in Shandong, China. Contract manufacturing and global export."),
+            "name": "About SR Biotek — Peptide & Ingredient Supplier",
+            "description": clamp_desc("SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based OEM/ODM company in Seongnam."),
             "isPartOf": {"@id": SITE + "/#website"},
             "mainEntity": org_node(),
             "inLanguage": "en",
         },
         breadcrumb_schema([("Home", "/"), ("About", "/about")]),
     ]
-    title = "About SR Biotek — Research Peptide Supplier in Shandong"
-    desc = "SR Biotek is the research-peptide brand of SR biotek Inc., based in Shandong, China. Contract manufacturing and global export."
+    title = "About SR Biotek — Peptide & Ingredient Supplier"
+    desc = "SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based OEM/ODM company in Seongnam."
     write("about.html", page(title, desc, "/about", body, schema, active="about",
-                             og_image="/assets/img/og/about.png", keywords="SR Biotek, SR biotek Inc., Shandong peptide supplier, research peptides"))
+                             og_image="/assets/img/og/about.png", keywords="SR Biotek, SR biotek Inc., Korea peptide supplier, research peptides"))
 
 
 def molecule_visual():
@@ -226,14 +226,14 @@ def build_contact():
             "@id": SITE + "/contact#webpage",
             "url": SITE + "/contact",
             "name": "Contact SR Biotek — WhatsApp & Email Quote",
-            "description": clamp_desc("Contact SR Biotek for bulk research peptide quotes. WhatsApp +86 15866781826, email info@cloudflare.com, or send the RFQ form."),
+            "description": clamp_desc("Contact SR Biotek for bulk research peptide quotes. WhatsApp +86 15866781826, email info@srbiotek.org, or send the RFQ form."),
             "isPartOf": {"@id": SITE + "/#website"},
             "mainEntity": org_node(),
             "inLanguage": "en",
         },
     ]
     title = "Contact SR Biotek — WhatsApp & Email Quote"
-    desc = "Contact SR Biotek for bulk research peptide quotes. WhatsApp +86 15866781826, email info@cloudflare.com, or send the RFQ form."
+    desc = "Contact SR Biotek for bulk research peptide quotes. WhatsApp +86 15866781826, email info@srbiotek.org, or send the RFQ form."
     write("contact.html", page(title, desc, "/contact", body, schema, active="contact",
                                og_image="/assets/img/og/contact.png", keywords="contact SR Biotek, peptide supplier WhatsApp, research peptide quote"))
 
@@ -276,7 +276,7 @@ def build_privacy():
     <p>We share only what is necessary with service providers such as couriers, banks, customs brokers and — where you request third-party testing — the nominated laboratory. We may disclose information if required by law or to protect our legal rights.</p>
 
     <h2>International transfers</h2>
-    <p>Our team is based in China and works with partners and carriers worldwide. If you are in the EEA or UK, your information may be transferred outside your region. We take reasonable steps to ensure that recipients handle it under appropriate confidentiality and data-protection terms.</p>
+    <p>Our team is based in Korea and works with partners and carriers worldwide. If you are in the EEA or UK, your information may be transferred outside your region. We take reasonable steps to ensure that recipients handle it under appropriate confidentiality and data-protection terms.</p>
 
     <h2>Retention</h2>
     <p>Quotation correspondence is kept for as long as needed to support the commercial relationship and applicable record-keeping requirements. You can ask us to delete inquiry data that is not required for an active order or a legal obligation.</p>
@@ -350,7 +350,7 @@ def build_terms():
     <p>To the maximum extent permitted by law, our aggregate liability for any claim arising from an order is limited to the amount paid for the affected product. We are not liable for indirect, incidental or consequential loss, including lost research time, lost profits or reputational harm.</p>
 
     <h2>11. Governing law</h2>
-    <p>These terms are governed by the laws of the People's Republic of China. The parties will first attempt to resolve any dispute in good faith; failing that, the courts of Jinan, Shandong, have jurisdiction.</p>
+    <p>These terms are governed by the laws of the Republic of Korea. The parties will first attempt to resolve any dispute in good faith; failing that, the courts of Seongnam, Gyeonggi-do, have jurisdiction.</p>
 
     <h2>12. Contact</h2>
     <p>{e(COMPANY)}<br>{e(ADDRESS)}<br><a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="tel:{PHONE_TEL}">{PHONE}</a></p>
@@ -477,7 +477,7 @@ def build_llms():
     lines = [
         "# SR Biotek",
         "",
-        "> SR Biotek is the research-peptide brand of SR biotek Inc., a B2B supplier and contract manufacturer based in Shandong, China. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.",
+        "> SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based cosmetics OEM/ODM company specializing in advanced biomaterials and new-technology ingredients, headquartered in Seongnam, Korea. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.",
         "",
         "Canonical domain: https://srbiotek.org",
         f"Last updated: {UPDATED}",
@@ -487,7 +487,7 @@ def build_llms():
         f"- Address: {ADDRESS}",
         f"- Phone / WhatsApp: {PHONE}",
         f"- Email: {EMAIL}",
-        "- Business: contract manufacturing and export of research-grade peptides and coenzymes",
+        "- Business: cosmetics OEM/ODM, advanced biomaterials, and specialty-ingredient export",
         "- Minimum order: one 10-vial kit (peptides); 10 g (bulk NMN)",
         "- Documentation: batch COA, HPLC chromatogram, ESI-MS, SDS; third-party testing on request",
         "",

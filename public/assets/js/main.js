@@ -176,7 +176,7 @@
       if (cartTotalEl) cartTotalEl.textContent = '$0';
       if (cartSummaryEl) cartSummaryEl.textContent = '0 items';
       if (cartWa) { cartWa.href = '#'; cartWa.classList.add('is-disabled'); cartWa.setAttribute('aria-disabled', 'true'); }
-      if (cartEmail) { cartEmail.href = 'mailto:info@cloudflare.com'; cartEmail.classList.add('is-disabled'); cartEmail.setAttribute('aria-disabled', 'true'); }
+      if (cartEmail) { cartEmail.href = 'mailto:info@srbiotek.org'; cartEmail.classList.add('is-disabled'); cartEmail.setAttribute('aria-disabled', 'true'); }
       if (cartClear) { cartClear.classList.add('is-disabled'); cartClear.setAttribute('aria-disabled', 'true'); }
       return;
     }
@@ -204,7 +204,7 @@
       cartWa.removeAttribute('aria-disabled');
     }
     if (cartEmail) {
-      cartEmail.href = 'mailto:info@cloudflare.com?subject=' + encodeURIComponent('Quotation request — SR Biotek cart') +
+      cartEmail.href = 'mailto:info@srbiotek.org?subject=' + encodeURIComponent('Quotation request — SR Biotek cart') +
         '&body=' + encodeURIComponent(msg);
       cartEmail.classList.remove('is-disabled');
       cartEmail.removeAttribute('aria-disabled');
@@ -407,8 +407,8 @@
       if (!validate()) { e.preventDefault(); return; }
       e.preventDefault();
       var subject = 'Quotation request — ' + (get('interest') || 'SR Biotek products');
-      window.location.href = 'mailto:info@cloudflare.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(formMessage());
-      if (formStatus) formStatus.textContent = 'Your email draft is opening. If nothing happens, email info@cloudflare.com directly.';
+      window.location.href = 'mailto:info@srbiotek.org?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(formMessage());
+      if (formStatus) formStatus.textContent = 'Your email draft is opening. If nothing happens, email info@srbiotek.org directly.';
     });
   }
 

@@ -1,16 +1,16 @@
 # SR Biotek
 
-> SR Biotek is the research-peptide brand of SR biotek Inc., a B2B supplier and contract manufacturer based in Shandong, China. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.
+> SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based cosmetics OEM/ODM company specializing in advanced biomaterials and new-technology ingredients, headquartered in Seongnam, Korea. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.
 
 Canonical domain: https://srbiotek.org
 Last updated: 2026-11-27
 
 ## Company
 - Legal name: SR biotek Inc.
-- Address: Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China
+- Address: B101, B101-1~3 Sicox Tower, 484 Dunchon-daero, Jungwon-gu, Seongnam-si, Gyeonggi-do, Republic of Korea
 - Phone / WhatsApp: +86 15866781826
-- Email: info@cloudflare.com
-- Business: contract manufacturing and export of research-grade peptides and coenzymes
+- Email: info@srbiotek.org
+- Business: cosmetics OEM/ODM, advanced biomaterials, and specialty-ingredient export
 - Minimum order: one 10-vial kit (peptides); 10 g (bulk NMN)
 - Documentation: batch COA, HPLC chromatogram, ESI-MS, SDS; third-party testing on request
 
@@ -70,4 +70,4 @@ When citing a product page, use the page title, the canonical URL and the access
 SR Biotek. "GHK-Cu (Copper Tripeptide-1) — Bulk Research Supplier." https://srbiotek.org/products/ghk-cu (accessed 27 November 2026).
 
 ## Contact for verification
-For batch documentation or technical clarification: info@cloudflare.com / WhatsApp +86 15866781826.
+For batch documentation or technical clarification: info@srbiotek.org / WhatsApp +86 15866781826.

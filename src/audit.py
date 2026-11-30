@@ -106,7 +106,7 @@ if llms.count("https://srbiotek.org/products/") < 34:
     errors.append("llms.txt product links < 34")
 if "SR biotek Inc." not in llms:
     errors.append("llms missing company")
-if "info@cloudflare.com" not in llms:
+if "info@srbiotek.org" not in llms:
     errors.append("llms missing email")
 
 # images
@@ -129,7 +129,7 @@ for path in pages:
             errors.append(f"{r}: forbidden {bad}")
     if "For Laboratory Research and Formulation Evaluation Use Only. Not for Human or Veterinary Use." not in raw:
         errors.append(f"{r}: disclaimer")
-    if "info@cloudflare.com" not in raw:
+    if "info@srbiotek.org" not in raw:
         errors.append(f"{r}: email")
     if "cart-toggle" not in raw or "cart-drawer" not in raw:
         errors.append(f"{r}: cart shell missing")
@@ -143,12 +143,12 @@ if "Send the products, pack size and destination." not in contact:
 if "breadcrumb" in contact:
     errors.append("contact: breadcrumb still present")
 about = (PUB / "about.html").read_text(encoding="utf-8")
-if "A Shandong-based supplier built for research buyers." not in about:
+if "A Korea-based supplier built for research buyers." not in about:
     errors.append("about: H1 not updated")
-if "contract manufacturer" not in about:
-    errors.append("about: contract manufacturer copy missing")
-if "not a contract manufacturer" in about:
-    errors.append("about: old negative copy present")
+if "OEM/ODM" not in about:
+    errors.append("about: OEM/ODM copy missing")
+if "ALTUM" not in about:
+    errors.append("about: company technology profile missing")
 
 # JSON-LD parse all
 for path in pages:

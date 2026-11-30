@@ -95,18 +95,18 @@ def org_node():
             "height": 512,
         },
         "image": SITE + "/assets/img/og/home.png",
-        "description": ("China-based B2B supplier of research-grade cosmetic peptides, repair and "
-                        "bioregulator peptides, GLOW/KLOW blends and NAD+/NMN raw materials, based in "
-                        "Jinan, Shandong."),
+        "description": ("Korea-based OEM/ODM and specialty-ingredient supplier of research-grade cosmetic peptides, "
+                        "repair and bioregulator peptides, GLOW/KLOW blends and NAD+/NMN raw materials, "
+                        "headquartered in Seongnam."),
         "email": EMAIL,
         "telephone": PHONE_TEL,
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Environmental Protection Science and Technology Park, High-Tech Zone",
-            "addressLocality": "Jinan",
-            "addressRegion": "Shandong",
-            "postalCode": "250101",
-            "addressCountry": "CN",
+            "streetAddress": "B101, B101-1~3 Sicox Tower, 484 Dunchon-daero",
+            "addressLocality": "Seongnam-si",
+            "addressRegion": "Gyeonggi-do",
+            "postalCode": "13229",
+            "addressCountry": "KR",
         },
         "contactPoint": [
             {
@@ -114,7 +114,7 @@ def org_node():
                 "telephone": PHONE_TEL,
                 "contactType": "sales",
                 "email": EMAIL,
-                "availableLanguage": ["English", "Chinese"],
+                "availableLanguage": ["English", "Korean", "Chinese"],
                 "areaServed": "Worldwide",
             }
         ],
@@ -157,7 +157,7 @@ HOME_FAQS = [
     ("Are SR Biotek products intended for human use?",
      "No. Every product is supplied strictly for laboratory research and formulation evaluation, and is not for human or veterinary use. We do not provide dosage guidance, medical advice or retail-ready finished products."),
     ("Are you a manufacturer or a trading company?",
-     "SR Biotek is the research-peptide brand of SR biotek Inc. We are not just an export-focused trading company — we are also a contract manufacturer, managing synthesis, purification, fill-finish and batch documentation through a qualified production network based in Shandong, China."),
+     "SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based cosmetics OEM/ODM company specializing in advanced biomaterials and new-technology ingredients. Our team manages synthesis, purification, fill-finish and batch documentation through a qualified production network."),
     ("Can I review a COA or request a sample before ordering?",
      "Yes. Send the molecule, pack size and intended application and we will share the current batch COA, MS spectrum and SDS. Paid samples are available for most catalogue items; sample freight is quoted separately."),
     ("What is the minimum order quantity?",
@@ -190,7 +190,7 @@ def build_home():
     <div class="hero-copy">
       <div class="hero-kicker">
         <span class="pill"><span class="dot"></span> B2B research supplier</span>
-        <span class="pill">Jinan, China · worldwide</span>
+        <span class="pill">Seongnam, Korea · worldwide</span>
       </div>
       <h1 class="hero-title">Research peptides and NAD<sup>+</sup>, <span class="accent">documented batch by batch.</span></h1>
       <p class="hero-sub">SR Biotek supplies ≥99% HPLC-purified cosmetic, repair and longevity peptides to laboratories, formulators and ingredient buyers. COA and MS data with every batch. Transparent USD pricing, low minimums, English-language support.</p>
@@ -333,7 +333,7 @@ def build_home():
             "@id": SITE + "/#webpage",
             "url": SITE + "/",
             "name": "Research Peptides & NAD+ Bulk Supplier | SR Biotek",
-            "description": clamp_desc("Bulk research peptides and NAD+ precursors from Jinan, China. ≥99% HPLC, MS verified, COA per batch, low MOQ, worldwide shipping. Request a quote."),
+            "description": clamp_desc("Bulk research peptides and NAD+ precursors from Seongnam, Korea. ≥99% HPLC, MS verified, COA per batch, low MOQ, worldwide shipping. Request a quote."),
             "isPartOf": {"@id": SITE + "/#website"},
             "about": {"@id": SITE + "/#organization"},
             "primaryImageOfPage": SITE + "/assets/img/og/home.png",
@@ -342,7 +342,7 @@ def build_home():
         faq_schema(faqs, SITE + "/#faq"),
     ]
     title = "Research Peptides & NAD+ Bulk Supplier | SR Biotek"
-    desc = "Bulk research peptides and NAD+ precursors from Jinan, China. ≥99% HPLC, MS verified, COA per batch, low MOQ, worldwide shipping. Request a quote."
+    desc = "Bulk research peptides and NAD+ precursors from Seongnam, Korea. ≥99% HPLC, MS verified, COA per batch, low MOQ, worldwide shipping. Request a quote."
     html = page(title, desc, "/", body, schema, active="home", og_image="/assets/img/og/home.png")
     write("index.html", html)
 
@@ -483,7 +483,7 @@ def build_product(p):
     glance = (f'{p["name"]} is supplied by SR Biotek ({COMPANY}) as a {p["purity"]} {p["form"].lower()} '
               f'in {p["spec_summary"]} packs, CAS {p["cas"]}. Each batch ships with a certificate of analysis '
               f'and MS identity data. Listed from {money(p["price_from"])} per {p["unit"]}; MOQ {p["moq"]}; '
-              f'worldwide express shipping from Jinan, China.')
+              f'worldwide express shipping from Seongnam, Korea.')
 
     if p["cat"] == "blend":
         glance = (f'{p["name"]} is a fixed-ratio research blend supplied by SR Biotek ({COMPANY}): '

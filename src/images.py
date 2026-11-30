@@ -224,7 +224,7 @@ def footer_line(canvas, pills):
     d = ImageDraw.Draw(canvas)
     d.line([(72, 566), (1128, 566)], fill=(255, 255, 255, 32), width=1)
     d.text((72, 585), "srbiotek.org", font=font(F_BOLD, 15), fill=WHITE)
-    d.text((190, 585), "info@cloudflare.com", font=font(F_REG, 13), fill=(160, 195, 202))
+    d.text((190, 585), "info@srbiotek.org", font=font(F_REG, 13), fill=(160, 195, 202))
     d.text((360, 585), "+86 15866781826", font=font(F_REG, 13), fill=(160, 195, 202))
     x = 1128
     for label in reversed(pills):
@@ -269,7 +269,7 @@ def make_home():
     canvas = og_base()
     brand_lockup(canvas)
     d = ImageDraw.Draw(canvas)
-    d.text((72, 150), "B2B RESEARCH PEPTIDES  ·  JINAN, CHINA", font=font(F_MONO, 12), fill=(110, 220, 212))
+    d.text((72, 150), "B2B RESEARCH PEPTIDES  ·  SEONGNAM, KOREA", font=font(F_MONO, 12), fill=(110, 220, 212))
     tf, lines = fit_title(d, "Research peptides, documented batch by batch.", 760, 2, 58, 40)
     y = 190
     for line in lines:
@@ -353,16 +353,16 @@ def main():
     make_generic(
         "about.png",
         "ABOUT SR BIOTEK",
-        "A Shandong-based supplier built for research buyers.",
-        "SR biotek Inc. — contract manufacturing and export.",
-        ["SHANDONG, CHINA", "WORLDWIDE", "RESEARCH USE ONLY"],
+        "A Korea-based supplier built for research buyers.",
+        "SR biotek Inc. — advanced biomaterials and OEM/ODM.",
+        ["KOREA", "WORLDWIDE", "RESEARCH USE ONLY"],
         vial=("GHK-Cu", "50 mg · 10 vials", (47, 111, 158)),
     )
     make_generic(
         "contact.png",
         "CONTACT",
         "Talk to a person who knows the chemistry.",
-        "WhatsApp +86 15866781826 · info@cloudflare.com · reply within 12 business hours.",
+        "WhatsApp +86 15866781826 · info@srbiotek.org · reply within 12 business hours.",
         ["WHATSAPP", "EMAIL", "RFQ"],
         vial=("GLOW", "70 mg blend", (207, 233, 228)),
     )
