@@ -131,6 +131,103 @@ def molecule_visual():
     return molecule_svg()
 
 
+def build_impact():
+    body = f'''<section class="page-hero">
+  <div class="wrap">
+    {breadcrumb([("Home", "/"), ("Impact & Careers", None)])}
+    <div class="eyebrow" style="margin-top:14px">Impact &amp; Careers</div>
+    <h1>Science with a wider footprint.</h1>
+    <p>Our impact work is built around access to research, environmental responsibility and the communities where we operate. Our careers work is about the people who make that standard repeatable.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow center">Four commitments</div>
+      <h2 class="section-title">Impact is an operating decision.</h2>
+      <p class="section-sub">We focus where our materials, documentation and team can make a practical difference — and we say no to work outside that lane.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><div class="feature-icon">{icon("users")}</div><h3>Corporate giving</h3><p>We review selected public-interest requests for product, technical input or logistics support. Each request is assessed against eligibility, legality and available resources.</p></div>
+      <div class="feature"><div class="feature-icon">{icon("flask")}</div><h3>Research access</h3><p>Academic and early-stage groups can ask for specification guidance, documentation help and evaluation quantities before committing to a larger batch.</p></div>
+      <div class="feature"><div class="feature-icon">{icon("globe")}</div><h3>Environment</h3><p>We consolidate shipments, right-size packaging, deliver COA, MS and SDS digitally by default and choose recyclable materials where local systems can process them.</p></div>
+      <div class="feature"><div class="feature-icon">{icon("spark")}</div><h3>Community</h3><p>Our priorities include STEM learning, internship conversations and local hiring around our Seongnam headquarters. We prefer long-term partnerships to one-off gestures.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap split">
+    <div>
+      <div class="section-head" style="margin-bottom:22px">
+        <div class="eyebrow">Access &amp; giving</div>
+        <h2 class="section-title">Support that stays within our lane.</h2>
+      </div>
+      <div class="prose">
+        <p>We consider requests from registered non-profits, academic laboratories, STEM education programmes and community initiatives that align with our materials and technical expertise.</p>
+        <p>What we can offer: product donations where legally permitted, technical talks, documentation support and logistics coordination. What we cannot do: fund medical treatment, make health claims or support projects that conflict with our research-use policy.</p>
+      </div>
+    </div>
+    <div class="callout" style="display:block;align-self:start">
+      <strong>Send a support request</strong>
+      <p style="margin:8px 0 0;font-size:12.5px">Send a one-page brief to <a href="mailto:{EMAIL}?subject=Impact%20support%20request">{EMAIL}</a> with the organisation, project, requested contribution and timeline. We reply to requests that fit our current focus. A request does not create an obligation.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Careers</div>
+      <h2 class="section-title">Build the next standard with us.</h2>
+      <p class="section-sub">We hire across formulation, quality, commercial and operations. Experience in regulated skincare, peptides or specialty ingredients helps; documentation discipline is non-negotiable.</p>
+    </div>
+    <div class="career-grid">
+      <div class="value-card"><div class="eyebrow">Formulation &amp; application</div><h3>Turn a specification into a stable prototype.</h3><p>Work with OEM/ODM customers on compatibility, sensory profile and scale-up. Document what changed, why it changed and what the next batch must prove.</p></div>
+      <div class="value-card"><div class="eyebrow">Quality &amp; regulatory</div><h3>Make every release decision defensible.</h3><p>Own batch documentation, COA review and deviation handling. Keep specifications, analytical results and supplier records aligned before material leaves the site.</p></div>
+      <div class="value-card"><div class="eyebrow">International business</div><h3>Build technical relationships, not transactions.</h3><p>Manage quotations, forecasts and a long sales cycle across Europe, North America and Asia. Translate a customer's application into a specification our team can execute.</p></div>
+      <div class="value-card"><div class="eyebrow">Supply chain &amp; operations</div><h3>Protect traceability from batch to dispatch.</h3><p>Coordinate production, packaging, documentation and express shipping without losing lot identity. Solve constraints before they become customer delays.</p></div>
+    </div>
+    <div class="callout" style="display:block">
+      <strong>Open application.</strong> No specific vacancy listed? Send your CV and a short note to <a href="mailto:{EMAIL}?subject=Career%20application">{EMAIL}</a> with the subject “Career — [role]”. We review applications against current and near-term needs.
+    </div>
+    <div class="section-head" style="margin-top:44px;margin-bottom:22px">
+      <div class="eyebrow">How we hire</div>
+      <h2 class="section-title" style="font-size:1.6rem">Evidence over improvisation.</h2>
+    </div>
+    <div class="process">
+      <div class="step"><div class="step-num">01</div><h3>Application</h3><p>CV plus a short note on the role, your relevant work and what you want to build next.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>Technical conversation</h3><p>A focused discussion with the hiring manager on examples, specifications and documentation habits.</p></div>
+      <div class="step"><div class="step-num">03</div><h3>Working session</h3><p>A real problem from our workflow, reviewed together. We assess reasoning, clarity and care.</p></div>
+      <div class="step"><div class="step-num">04</div><h3>Offer &amp; onboarding</h3><p>Scope, start date and the first 90 days are written down before the first day.</p></div>
+    </div>
+  </div>
+</section>
+
+{cta_band("Want to work with us — or for us?", "For giving requests, research partnerships or career questions, send a short brief and the right person will reply.", primary=("Contact Us", "/contact"))}
+'''
+
+    schema = [
+        {
+            "@type": "AboutPage",
+            "@id": SITE + "/impact-careers#webpage",
+            "url": SITE + "/impact-careers",
+            "name": "Impact & Careers — SR Biotek",
+            "description": clamp_desc("SR Biotek's commitments to corporate giving, research access, environmental responsibility, community and careers in Seongnam, Korea."),
+            "isPartOf": {"@id": SITE + "/#website"},
+            "mainEntity": org_node(),
+            "inLanguage": "en",
+        },
+        breadcrumb_schema([("Home", "/"), ("Impact & Careers", "/impact-careers")]),
+    ]
+    title = "Impact & Careers — SR Biotek"
+    desc = "SR Biotek's commitments to corporate giving, research access, environmental responsibility, community and careers in Seongnam, Korea."
+    write("impact-careers.html", page(title, desc, "/impact-careers", body, schema, active="impact",
+                                      og_image="/assets/img/og/impact-careers.png",
+                                      keywords="SR Biotek impact, careers, corporate giving, research support, environmental responsibility"))
+
+
 def build_contact():
     body = f'''<section class="page-hero">
   <div class="wrap">
@@ -397,6 +494,7 @@ def build_sitemap():
         ("/products/", "0.9", "weekly"),
         ("/synthesis-stability", "0.8", "monthly"),
         ("/about", "0.6", "monthly"),
+        ("/impact-careers", "0.6", "monthly"),
         ("/contact", "0.7", "monthly"),
     ]
     for p in PRODUCTS:
@@ -508,6 +606,7 @@ def build_llms():
         f"- [Synthesis & stability file]({SITE}/synthesis-stability): Fmoc SPPS, HPLC/MS release, stress stability, formulation compatibility, storage and shipping.",
         f"- [Product catalogue]({SITE}/products/): filterable index of all 34 molecules.",
         f"- [About SR Biotek]({SITE}/about): legal entity, address and operating model.",
+        f"- [Impact & Careers]({SITE}/impact-careers): corporate giving, research access, environmental responsibility, community and open applications.",
         f"- [Contact]({SITE}/contact): WhatsApp, email and RFQ form.",
         f"- [Full product reference]({SITE}/llms-full.txt): machine-readable specifications for all 34 molecules.",
         "",
@@ -591,6 +690,7 @@ def build_all():
     build_products()
     build_synthesis()
     build_about()
+    build_impact()
     build_contact()
     build_privacy()
     build_terms()

@@ -62,6 +62,7 @@ Last updated: 2026-11-27
 - [Synthesis & stability file](https://srbiotek.org/synthesis-stability): Fmoc SPPS, HPLC/MS release, stress stability, formulation compatibility, storage and shipping.
 - [Product catalogue](https://srbiotek.org/products/): filterable index of all 34 molecules.
 - [About SR Biotek](https://srbiotek.org/about): legal entity, address and operating model.
+- [Impact & Careers](https://srbiotek.org/impact-careers): corporate giving, research access, environmental responsibility, community and open applications.
 - [Contact](https://srbiotek.org/contact): WhatsApp, email and RFQ form.
 - [Full product reference](https://srbiotek.org/llms-full.txt): machine-readable specifications for all 34 molecules.
 

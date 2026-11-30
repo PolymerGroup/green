@@ -366,6 +366,14 @@ def main():
         ["WHATSAPP", "EMAIL", "RFQ"],
         vial=("GLOW", "70 mg blend", (207, 233, 228)),
     )
+    make_generic(
+        "impact-careers.png",
+        "IMPACT & CAREERS",
+        "Science with a wider footprint.",
+        "Research access, environmental responsibility, community and careers.",
+        ["IMPACT", "RESEARCH", "CAREERS"],
+        vial=("GHK-Cu", "50 mg · 10 vials", (47, 111, 158)),
+    )
     for p in PRODUCTS:
         spec = p["variants"][0]["label"].split(" ×")[0]
         if p["cat"] == "blend":

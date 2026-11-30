@@ -254,7 +254,7 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261201">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261201b">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title)}">
@@ -282,6 +282,7 @@ def header(active=""):
         ("/products/", "Business", "products"),
         ("/synthesis-stability", "Synthesis & QC", "synthesis"),
         ("/about", "About", "about"),
+        ("/impact-careers", "Impact & Careers", "impact"),
         ("/contact", "Contact", "contact"),
     ]
     nav = "".join(
@@ -325,6 +326,7 @@ def header(active=""):
     <li><a href="/products/?category=nad">NAD+ &amp; NMN</a></li>
     <li><a href="/synthesis-stability">Synthesis &amp; Stability</a></li>
     <li><a href="/about">About</a></li>
+    <li><a href="/impact-careers">Impact &amp; Careers</a></li>
     <li><a href="/contact">Contact</a></li>
   </ul>
   <a class="btn btn-wa" href="{WHATSAPP}?text={WA_TEXT}" target="_blank" rel="noopener">{icon("whatsapp")} WhatsApp</a>
@@ -392,6 +394,7 @@ def footer():
           <h4>Company</h4>
           <ul>
             <li><a href="/about">About SR Biotek</a></li>
+            <li><a href="/impact-careers">Impact &amp; Careers</a></li>
             <li><a href="/synthesis-stability">Synthesis &amp; stability</a></li>
             <li><a href="/contact">Contact</a></li>
             <li><a href="/privacy">Privacy policy</a></li>
@@ -422,7 +425,7 @@ def footer():
   </div>
 </footer>
 {cart_drawer()}
-<script src="/assets/js/main.js?v=20261201" defer></script>
+<script src="/assets/js/main.js?v=20261201b" defer></script>
 </body>
 </html>'''
 
