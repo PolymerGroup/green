@@ -18,7 +18,7 @@ def build_about():
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("About", None)])}
     <h1>A Shandong-based supplier built for research buyers.</h1>
-    <p>Vivalr is the research-peptide brand of {COMPANY}. Based in Shandong, China, we supply cosmetic actives, repair and bioregulator peptides, fixed-ratio blends, and NAD+/NMN raw materials to laboratories, formulators, and ingredient buyers worldwide.</p>
+    <p>SR Biotek is the research-peptide brand of {COMPANY} Based in Shandong, China, we supply cosmetic actives, repair and bioregulator peptides, fixed-ratio blends, and NAD+/NMN raw materials to laboratories, formulators, and ingredient buyers worldwide.</p>
   </div>
 </section>
 
@@ -64,12 +64,12 @@ def build_about():
   <div class="wrap">
     <div class="section-head">
       <div class="eyebrow">Company details</div>
-      <h2 class="section-title">The legal entity behind Vivalr.</h2>
+      <h2 class="section-title">The legal entity behind SR Biotek.</h2>
       <p class="section-sub">Use these details for purchase orders, supplier onboarding and compliance checks. We are happy to complete your vendor questionnaire.</p>
     </div>
     <dl class="info-list">
       <div class="info-row"><dt>Legal name</dt><dd>{e(COMPANY)}</dd></div>
-      <div class="info-row"><dt>Brand</dt><dd>Vivalr — research peptides &amp; coenzymes</dd></div>
+      <div class="info-row"><dt>Brand</dt><dd>SR Biotek — research peptides &amp; coenzymes</dd></div>
       <div class="info-row"><dt>Business type</dt><dd>International trade and sourcing, research-grade chemical and peptide raw materials</dd></div>
       <div class="info-row"><dt>Office address</dt><dd>{e(ADDRESS)}</dd></div>
       <div class="info-row"><dt>Telephone / WhatsApp</dt><dd><a href="tel:{PHONE_TEL}">{PHONE}</a></dd></div>
@@ -100,7 +100,7 @@ def build_about():
 
 <section class="section">
   <div class="wrap">
-    <div class="callout" style="max-width:860px;margin:0 auto">{icon("info")}<div><strong>Compliance position.</strong> Vivalr supplies raw materials for laboratory research and formulation evaluation only. We do not manufacture, market or sell finished pharmaceutical, cosmetic or veterinary products, and we do not provide medical or dosage advice. Buyers are responsible for ensuring that their use complies with the regulations of their jurisdiction.</div></div>
+    <div class="callout" style="max-width:860px;margin:0 auto">{icon("info")}<div><strong>Compliance position.</strong> SR Biotek supplies raw materials for laboratory research and formulation evaluation only. We do not manufacture, market or sell finished pharmaceutical, cosmetic or veterinary products, and we do not provide medical or dosage advice. Buyers are responsible for ensuring that their use complies with the regulations of their jurisdiction.</div></div>
   </div>
 </section>
 
@@ -112,18 +112,18 @@ def build_about():
             "@type": "AboutPage",
             "@id": SITE + "/about#webpage",
             "url": SITE + "/about",
-            "name": "About Vivalr — Research Peptide Supplier in Shandong",
-            "description": clamp_desc("Vivalr is the research-peptide brand of Shandong Green International Trade Co., Ltd., based in Shandong, China. Contract manufacturing and global export."),
+            "name": "About SR Biotek — Research Peptide Supplier in Shandong",
+            "description": clamp_desc("SR Biotek is the research-peptide brand of SR biotek Inc., based in Shandong, China. Contract manufacturing and global export."),
             "isPartOf": {"@id": SITE + "/#website"},
             "mainEntity": org_node(),
             "inLanguage": "en",
         },
         breadcrumb_schema([("Home", "/"), ("About", "/about")]),
     ]
-    title = "About Vivalr — Research Peptide Supplier in Shandong"
-    desc = "Vivalr is the research-peptide brand of Shandong Green International Trade Co., Ltd., based in Shandong, China. Contract manufacturing and global export."
+    title = "About SR Biotek — Research Peptide Supplier in Shandong"
+    desc = "SR Biotek is the research-peptide brand of SR biotek Inc., based in Shandong, China. Contract manufacturing and global export."
     write("about.html", page(title, desc, "/about", body, schema, active="about",
-                             og_image="/assets/img/og/about.png", keywords="Vivalr, Shandong Green International Trade, Shandong peptide supplier, research peptides"))
+                             og_image="/assets/img/og/about.png", keywords="SR Biotek, SR biotek Inc., Shandong peptide supplier, research peptides"))
 
 
 def molecule_visual():
@@ -150,7 +150,7 @@ def build_contact():
           <span class="cm-icon">{icon("whatsapp")}</span>
           <div><h3>WhatsApp</h3><p>{PHONE}</p><small>Fastest for quotes and technical questions</small></div>
         </a>
-        <a class="contact-method" href="mailto:{EMAIL}?subject=Quotation%20request%20—%20Vivalr">
+        <a class="contact-method" href="mailto:{EMAIL}?subject=Quotation%20request%20—%20SR Biotek">
           <span class="cm-icon">{icon("mail")}</span>
           <div><h3>Email</h3><p>{EMAIL}</p><small>For purchase orders, COAs and vendor forms</small></div>
         </a>
@@ -225,22 +225,22 @@ def build_contact():
             "@type": "ContactPage",
             "@id": SITE + "/contact#webpage",
             "url": SITE + "/contact",
-            "name": "Contact Vivalr — WhatsApp & Email Quote",
-            "description": clamp_desc("Contact Vivalr for bulk research peptide quotes. WhatsApp +86 15866781826, email info@vivalr.com, or send the RFQ form."),
+            "name": "Contact SR Biotek — WhatsApp & Email Quote",
+            "description": clamp_desc("Contact SR Biotek for bulk research peptide quotes. WhatsApp +86 15866781826, email info@cloudflare.com, or send the RFQ form."),
             "isPartOf": {"@id": SITE + "/#website"},
             "mainEntity": org_node(),
             "inLanguage": "en",
         },
     ]
-    title = "Contact Vivalr — WhatsApp & Email Quote"
-    desc = "Contact Vivalr for bulk research peptide quotes. WhatsApp +86 15866781826, email info@vivalr.com, or send the RFQ form."
+    title = "Contact SR Biotek — WhatsApp & Email Quote"
+    desc = "Contact SR Biotek for bulk research peptide quotes. WhatsApp +86 15866781826, email info@cloudflare.com, or send the RFQ form."
     write("contact.html", page(title, desc, "/contact", body, schema, active="contact",
-                               og_image="/assets/img/og/contact.png", keywords="contact Vivalr, peptide supplier WhatsApp, research peptide quote"))
+                               og_image="/assets/img/og/contact.png", keywords="contact SR Biotek, peptide supplier WhatsApp, research peptide quote"))
 
 
 def quote_text():
     from urllib.parse import quote
-    return quote("Hello Vivalr, I would like a quotation for research peptides. Product / CAS: ")
+    return quote("Hello SR Biotek, I would like a quotation for research peptides. Product / CAS: ")
 
 
 def build_privacy():
@@ -248,13 +248,13 @@ def build_privacy():
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("Privacy", None)])}
     <h1>Privacy policy</h1>
-    <p>How Vivalr handles the information you send when you request a quote or browse this website. Effective {UPDATED_HUMAN}.</p>
+    <p>How SR Biotek handles the information you send when you request a quote or browse this website. Effective {UPDATED_HUMAN}.</p>
   </div>
 </section>
 <section class="section tight">
   <div class="wrap prose" style="max-width:820px">
     <h2>Who we are</h2>
-    <p>This website is operated by {e(COMPANY)} (“Vivalr”, “we”, “us”), located at {e(ADDRESS)}. For privacy questions, contact <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+    <p>This website is operated by {e(COMPANY)} (“SR Biotek”, “we”, “us”), located at {e(ADDRESS)}. For privacy questions, contact <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 
     <h2>What we collect</h2>
     <p>We only receive personal information that you choose to send us. That normally includes your name, company, email address, country, product interest, quantity and any technical requirements you include in an email, WhatsApp message or the RFQ form.</p>
@@ -298,14 +298,14 @@ def build_privacy():
             "@type": "WebPage",
             "@id": SITE + "/privacy#webpage",
             "url": SITE + "/privacy",
-            "name": "Privacy Policy | Vivalr",
-            "description": "How Vivalr handles inquiry data, website logs and privacy rights.",
+            "name": "Privacy Policy | SR Biotek",
+            "description": "How SR Biotek handles inquiry data, website logs and privacy rights.",
             "isPartOf": {"@id": SITE + "/#website"},
             "inLanguage": "en",
         },
         breadcrumb_schema([("Home", "/"), ("Privacy", "/privacy")]),
     ]
-    write("privacy.html", page("Privacy Policy | Vivalr", "How Vivalr handles inquiry data, website logs and privacy rights. No advertising cookies or third-party analytics.",
+    write("privacy.html", page("Privacy Policy | SR Biotek", "How SR Biotek handles inquiry data, website logs and privacy rights. No advertising cookies or third-party analytics.",
                                "/privacy", body, schema, og_image="/assets/img/og/home.png", noindex=False))
 
 
@@ -314,13 +314,13 @@ def build_terms():
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("Terms", None)])}
     <h1>Terms of sale &amp; research-use policy</h1>
-    <p>The conditions that apply to quotations and orders placed with {e(COMPANY)}. Effective {UPDATED_HUMAN}.</p>
+    <p>The conditions that apply to quotations and orders placed with {e(COMPANY)} Effective {UPDATED_HUMAN}.</p>
   </div>
 </section>
 <section class="section tight">
   <div class="wrap prose" style="max-width:820px">
     <h2>1. Research use only</h2>
-    <p>All products supplied by Vivalr are intended strictly for laboratory research and formulation evaluation. They are not medicines, food, cosmetics for retail sale, veterinary products or medical devices, and they are not for human or veterinary use. The buyer must not administer any product to humans or animals, resell it for such use, or make any medical, therapeutic or curative claim about it.</p>
+    <p>All products supplied by SR Biotek are intended strictly for laboratory research and formulation evaluation. They are not medicines, food, cosmetics for retail sale, veterinary products or medical devices, and they are not for human or veterinary use. The buyer must not administer any product to humans or animals, resell it for such use, or make any medical, therapeutic or curative claim about it.</p>
 
     <h2>2. Eligibility</h2>
     <p>By requesting a quotation or placing an order, you confirm that you are at least 18 years old and are purchasing on behalf of a legitimate research, academic or commercial organisation. You are responsible for ensuring that the purchase and use of the material comply with the laws and regulations of your jurisdiction, including import, licensing and controlled-substance rules.</p>
@@ -344,7 +344,7 @@ def build_terms():
     <p>Research materials are not returnable once opened, and custom or made-to-order batches are not returnable. Do not return any material without a written return authorisation. Unauthorised returns may be refused or destroyed for safety reasons.</p>
 
     <h2>9. Intellectual property</h2>
-    <p>All site content, product descriptions, photographs and documentation are owned by or licensed to {e(COMPANY)}. You may use the material for internal evaluation and quoting, but not republish it commercially without written permission. Third-party trade names such as Matrixyl remain the property of their owners.</p>
+    <p>All site content, product descriptions, photographs and documentation are owned by or licensed to {e(COMPANY)} You may use the material for internal evaluation and quoting, but not republish it commercially without written permission. Third-party trade names such as Matrixyl remain the property of their owners.</p>
 
     <h2>10. Limitation of liability</h2>
     <p>To the maximum extent permitted by law, our aggregate liability for any claim arising from an order is limited to the amount paid for the affected product. We are not liable for indirect, incidental or consequential loss, including lost research time, lost profits or reputational harm.</p>
@@ -363,15 +363,15 @@ def build_terms():
             "@type": "WebPage",
             "@id": SITE + "/terms#webpage",
             "url": SITE + "/terms",
-            "name": "Terms & Research-Use Policy | Vivalr",
-            "description": "Terms of sale and research-use policy for Vivalr research peptides and raw materials.",
+            "name": "Terms & Research-Use Policy | SR Biotek",
+            "description": "Terms of sale and research-use policy for SR Biotek research peptides and raw materials.",
             "isPartOf": {"@id": SITE + "/#website"},
             "inLanguage": "en",
         },
         breadcrumb_schema([("Home", "/"), ("Terms", "/terms")]),
     ]
-    write("terms.html", page("Terms & Research-Use Policy | Vivalr",
-                             "Terms of sale and research-use policy for Vivalr research peptides and raw materials.",
+    write("terms.html", page("Terms & Research-Use Policy | SR Biotek",
+                             "Terms of sale and research-use policy for SR Biotek research peptides and raw materials.",
                              "/terms", body, schema, og_image="/assets/img/og/home.png"))
 
 
@@ -387,7 +387,7 @@ def build_404():
     </div>
   </div>
 </section>'''
-    write("404.html", page("Page not found | Vivalr", "The requested page could not be found. Browse the Vivalr research peptide catalogue or contact us for a specific molecule.",
+    write("404.html", page("Page not found | SR Biotek", "The requested page could not be found. Browse the SR Biotek research peptide catalogue or contact us for a specific molecule.",
                            "/404", body, [], og_image="/assets/img/og/home.png", noindex=True))
 
 
@@ -475,11 +475,11 @@ Sitemap: {SITE}/sitemap.xml
 def build_llms():
     by_cat = {k: [p for p in PRODUCTS if p["cat"] == k] for k in CATEGORIES}
     lines = [
-        "# Vivalr",
+        "# SR Biotek",
         "",
-        "> Vivalr is the research-peptide brand of Shandong Green International Trade Co., Ltd., a B2B supplier and contract manufacturer based in Shandong, China. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.",
+        "> SR Biotek is the research-peptide brand of SR biotek Inc., a B2B supplier and contract manufacturer based in Shandong, China. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.",
         "",
-        "Canonical domain: https://vivalr.com",
+        "Canonical domain: https://srbiotek.org",
         f"Last updated: {UPDATED}",
         "",
         "## Company",
@@ -507,13 +507,13 @@ def build_llms():
         "## Technical resources",
         f"- [Synthesis & stability file]({SITE}/synthesis-stability): Fmoc SPPS, HPLC/MS release, stress stability, formulation compatibility, storage and shipping.",
         f"- [Product catalogue]({SITE}/products/): filterable index of all 34 molecules.",
-        f"- [About Vivalr]({SITE}/about): legal entity, address and operating model.",
+        f"- [About SR Biotek]({SITE}/about): legal entity, address and operating model.",
         f"- [Contact]({SITE}/contact): WhatsApp, email and RFQ form.",
         f"- [Full product reference]({SITE}/llms-full.txt): machine-readable specifications for all 34 molecules.",
         "",
         "## Citation guidance",
         "When citing a product page, use the page title, the canonical URL and the access date. Example:",
-        f'Vivalr. "GHK-Cu (Copper Tripeptide-1) — Bulk Research Supplier." {SITE}/products/ghk-cu (accessed {UPDATED_HUMAN}).',
+        f'SR Biotek. "GHK-Cu (Copper Tripeptide-1) — Bulk Research Supplier." {SITE}/products/ghk-cu (accessed {UPDATED_HUMAN}).',
         "",
         "## Contact for verification",
         f"For batch documentation or technical clarification: {EMAIL} / WhatsApp {PHONE}.",
@@ -522,7 +522,7 @@ def build_llms():
     write("llms.txt", "\n".join(lines))
 
     full = [
-        "# Vivalr — full product reference",
+        "# SR Biotek — full product reference",
         "",
         f"Canonical: {SITE}  |  Updated: {UPDATED}",
         "Research use only. Not for human or veterinary use.",
@@ -550,8 +550,8 @@ def build_llms():
 
 def build_site_files():
     write("manifest.webmanifest", json.dumps({
-        "name": "Vivalr Research Peptides",
-        "short_name": "Vivalr",
+        "name": "SR Biotek Research Peptides",
+        "short_name": "SR Biotek",
         "description": "Bulk research peptides, cosmetic actives and NAD+/NMN raw materials.",
         "start_url": "/",
         "display": "standalone",

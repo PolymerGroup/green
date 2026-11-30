@@ -11,7 +11,7 @@ from lxml import html as LH
 
 ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
-SITE = "https://vivalr.com"
+SITE = "https://srbiotek.org"
 errors = []
 warnings = []
 
@@ -36,8 +36,8 @@ for path in pages:
         t = titles[0].strip()
         if len(t) > 60:
             errors.append(f"{r}: title {len(t)} chars: {t}")
-        if "Vivalr" not in t and r != "404.html":
-            warnings.append(f"{r}: title lacks Vivalr: {t}")
+        if "SR Biotek" not in t and r != "404.html":
+            warnings.append(f"{r}: title lacks SR Biotek: {t}")
 
     descs = doc.xpath('//meta[@name="description"]/@content')
     if len(descs) != 1:
@@ -117,7 +117,7 @@ for path in pages:
         if not h or h.startswith("#") or h.startswith("mailto:") or h.startswith("tel:"):
             continue
         if h.startswith("http"):
-            if "vivalr.com" in h and ".pages.dev" not in h:
+            if "srbiotek.org" in h and ".pages.dev" not in h:
                 p = urlparse(h).path
             else:
                 continue
@@ -176,9 +176,9 @@ if any(".pages.dev" in x for x in locs):
 # required contact facts
 idx = (PUB / "index.html").read_text(encoding="utf-8")
 for needle in (
-    "Shandong Green International Trade Co., Ltd.",
+    "SR biotek Inc.",
     "+86 15866781826",
-    "info@vivalr.com",
+    "info@cloudflare.com",
     "https://wa.me/8615866781826",
     "Environmental Protection Science and Technology Park",
 ):

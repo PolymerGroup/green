@@ -1,4 +1,4 @@
-# robots.txt — https://vivalr.com
+# robots.txt — https://srbiotek.org
 # Research-use B2B catalogue. All public pages are open to search and AI crawlers.
 
 User-agent: *
@@ -50,4 +50,4 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://vivalr.com/sitemap.xml
+Sitemap: https://srbiotek.org/sitemap.xml

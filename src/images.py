@@ -156,7 +156,10 @@ def draw_vial(canvas, x, y, w, h, name, spec, powder=(207, 233, 228)):
     ly0, ly1 = by0 + (by1 - by0) * .22, by0 + (by1 - by0) * .72
     d.rounded_rectangle([lx0, ly0, lx1, ly1], radius=5, fill=(255, 255, 255, 250), outline=(210, 226, 230, 255))
     d.rectangle([lx0, ly0, lx1, ly0 + 24], fill=DEEP)
-    tracked(d, (lx0 + 12, ly0 + 7), "VIVALR", font(F_MONO, 10), (127, 224, 217), 2)
+    brand_txt = "SR BIOTEK"
+    bf = font(F_MONO, 6.4)
+    btw = d.textlength(brand_txt, font=bf)
+    d.text((lx0 + (lx1 - lx0 - btw) / 2, ly0 + 8), brand_txt, font=bf, fill=(127, 224, 217))
     # product name
     max_w = (lx1 - lx0) - 20
     nf = font(F_BOLD, 15)
@@ -208,17 +211,20 @@ def og_base():
 
 
 def brand_lockup(canvas):
+    logo = Image.open(IMG / "brand" / "sr-biotek-logo-white.png").convert("RGBA")
+    h = 46
+    w = int(logo.width * h / logo.height)
+    logo = logo.resize((w, h), Image.LANCZOS)
+    canvas.alpha_composite(logo, (72, 44))
     d = ImageDraw.Draw(canvas)
-    draw_logo(d, 72, 46, 48)
-    tracked(d, (136, 50), "VIVALR", font(F_BOLD, 22), WHITE, 6)
-    tracked(d, (137, 80), "RESEARCH PEPTIDES", font(F_SEMI, 9), (143, 190, 197), 2)
+    tracked(d, (74, 97), "RESEARCH PEPTIDES", font(F_SEMI, 9), (143, 190, 197), 2)
 
 
 def footer_line(canvas, pills):
     d = ImageDraw.Draw(canvas)
     d.line([(72, 566), (1128, 566)], fill=(255, 255, 255, 32), width=1)
-    d.text((72, 585), "vivalr.com", font=font(F_BOLD, 15), fill=WHITE)
-    d.text((190, 585), "info@vivalr.com", font=font(F_REG, 13), fill=(160, 195, 202))
+    d.text((72, 585), "srbiotek.org", font=font(F_BOLD, 15), fill=WHITE)
+    d.text((190, 585), "info@cloudflare.com", font=font(F_REG, 13), fill=(160, 195, 202))
     d.text((360, 585), "+86 15866781826", font=font(F_REG, 13), fill=(160, 195, 202))
     x = 1128
     for label in reversed(pills):
@@ -282,46 +288,45 @@ def make_generic(name, eyebrow, title, subtitle, pills, vial=None):
 
 
 def make_favicon():
-    # SVG
-    svg = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="14" fill="#07222f"/>
-<path d="M32 8 55 21v22L32 56 9 43V21Z" fill="none" stroke="#16b3ad" stroke-width="2.4" opacity=".55"/>
-<path d="M19 22 32 46l13-24" fill="none" stroke="#16b3ad" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="32" cy="20" r="3.6" fill="#ffffff"/>
-<circle cx="19" cy="22" r="2.3" fill="#16b3ad"/><circle cx="45" cy="22" r="2.3" fill="#16b3ad"/>
-</svg>'''
-    (IMG / "favicon.svg").write_text(svg, encoding="utf-8")
+    black = Image.open(IMG / "brand" / "sr-biotek-logo.png").convert("RGBA")
+    white = Image.open(IMG / "brand" / "sr-biotek-logo-white.png").convert("RGBA")
+    sr = white.crop((0, 0, 106, 72))
 
-    # 512 transparent-ish deep tile
     for size, name in ((512, "favicon-512.png"), (192, "favicon-192.png"), (180, "apple-touch-icon.png"), (32, "favicon-32.png")):
-        im = Image.new("RGBA", (size * 4, size * 4), (0, 0, 0, 0))
-        d = ImageDraw.Draw(im)
         s = size * 4
-        d.rounded_rectangle([0, 0, s, s], radius=int(s * .22), fill=(7, 34, 47, 255))
-        import math
-        cx, cy, R = s / 2, s / 2, s * .40
-        pts = []
-        for i in range(6):
-            a = math.radians(60 * i - 30)
-            pts.append((cx + R * math.cos(a), cy + R * math.sin(a)))
-        d.polygon(pts, outline=TEAL + (170,), width=max(2, s // 70))
-        d.line([(s * .29, s * .34), (s * .50, s * .72), (s * .71, s * .34)],
-               fill=TEAL, width=max(3, s // 26), joint="curve")
-        r = s * .055
-        d.ellipse([s * .5 - r, s * .28 - r, s * .5 + r, s * .28 + r], fill=WHITE)
-        im = im.resize((size, size), Image.LANCZOS)
-        im.save(IMG / name, "PNG", optimize=True)
+        im = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle([0, 0, s - 1, s - 1], radius=int(s * .22), fill=(7, 34, 47, 255))
+        th = int(s * .52)
+        tw = int(sr.width * th / sr.height)
+        mon = sr.resize((tw, th), Image.LANCZOS)
+        im.alpha_composite(mon, ((s - tw) // 2, int(s * .18)))
+        d.rounded_rectangle([int(s * .28), int(s * .79), int(s * .72), int(s * .82)], radius=2, fill=TEAL + (255,))
+        im.resize((size, size), Image.LANCZOS).save(IMG / name, "PNG", optimize=True)
 
-    # logo-512 for schema: white tile with wordmark
+    # logo-512 for schema: white tile with the official wordmark
     size = 512
     im = Image.new("RGBA", (size, size), (255, 255, 255, 255))
     d = ImageDraw.Draw(im)
     d.rounded_rectangle([36, 36, 476, 476], radius=90, fill=(247, 250, 251, 255), outline=(219, 231, 234, 255), width=2)
-    draw_logo(d, 166, 96, 180, dark=True, v_color=INK)
-    tracked(d, (108, 310), "VIVALR", font(F_BOLD, 54), INK, 8)
-    tracked(d, (110, 378), "RESEARCH PEPTIDES", font(F_SEMI, 15), (91, 116, 128), 3)
-    d.line([(150, 430), (362, 430)], fill=(219, 231, 234), width=2)
+    lw = 380
+    lh = int(black.height * lw / black.width)
+    logo = black.resize((lw, lh), Image.LANCZOS)
+    im.alpha_composite(logo, ((size - lw) // 2, 142))
+    sub = "RESEARCH PEPTIDES"
+    sf = font(F_SEMI, 14)
+    tw = d.textlength(sub, font=sf)
+    d.text(((size - tw) / 2, 262), sub, font=sf, fill=(91, 116, 128))
+    d.line([(146, 300), (366, 300)], fill=(219, 231, 234), width=2)
+    dom = "srbiotek.org"
+    df = font(F_MONO, 13)
+    tw = d.textlength(dom, font=df)
+    d.text(((size - tw) / 2, 324), dom, font=df, fill=(14, 143, 143))
     im.convert("RGB").save(IMG / "logo-512.png", "PNG", optimize=True)
+
+    stale = IMG / "favicon.svg"
+    if stale.exists():
+        stale.unlink()
 
 
 def main():
@@ -347,9 +352,9 @@ def main():
     )
     make_generic(
         "about.png",
-        "ABOUT VIVALR",
+        "ABOUT SR BIOTEK",
         "A Shandong-based supplier built for research buyers.",
-        "Shandong Green International Trade Co., Ltd. — contract manufacturing and export.",
+        "SR biotek Inc. — contract manufacturing and export.",
         ["SHANDONG, CHINA", "WORLDWIDE", "RESEARCH USE ONLY"],
         vial=("GHK-Cu", "50 mg · 10 vials", (47, 111, 158)),
     )
@@ -357,7 +362,7 @@ def main():
         "contact.png",
         "CONTACT",
         "Talk to a person who knows the chemistry.",
-        "WhatsApp +86 15866781826 · info@vivalr.com · reply within 12 business hours.",
+        "WhatsApp +86 15866781826 · info@cloudflare.com · reply within 12 business hours.",
         ["WHATSAPP", "EMAIL", "RFQ"],
         vial=("GLOW", "70 mg blend", (207, 233, 228)),
     )

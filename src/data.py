@@ -1,20 +1,20 @@
 # -*- coding: utf-8 -*-
-"""Vivalr product dataset.
+"""SR Biotek product dataset.
 
 All product facts are written for a research-only B2B catalogue. Prices from the
 source workbook are intentionally NOT included: the public site is quote-based.
 """
 
-SITE = "https://vivalr.com"
-BRAND = "Vivalr"
-COMPANY = "Shandong Green International Trade Co., Ltd."
+SITE = "https://srbiotek.org"
+BRAND = "SR Biotek"
+COMPANY = "SR biotek Inc."
 ADDRESS = ("Environmental Protection Science and Technology Park, High-Tech Zone, "
            "Jinan City, Shandong Province, China")
 ADDRESS_SHORT = "Jinan High-Tech Zone, Shandong, China"
 PHONE = "+86 15866781826"
 PHONE_TEL = "+8615866781826"
 WHATSAPP = "https://wa.me/8615866781826"
-EMAIL = "info@vivalr.com"
+EMAIL = "info@cloudflare.com"
 UPDATED = "2026-11-27"
 UPDATED_HUMAN = "27 November 2026"
 
@@ -103,7 +103,7 @@ PRODUCTS = [
              "as a cofactor for lysyl oxidase and copper-dependent antioxidant enzymes. This dual character "
              "is why the molecule appears in both dermal-repair and antioxidant research."),
             ("As a cosmetic raw material, GHK-Cu is valued for its solubility, low use level and compatibility "
-             "with emulsion systems. Vivalr supplies the copper complex — not the free tripeptide — and "
+             "with emulsion systems. SR Biotek supplies the copper complex — not the free tripeptide — and "
              "verifies identity, peptide purity and copper content so formulators can calculate active copper "
              "dose reliably."),
         ],
@@ -134,7 +134,7 @@ PRODUCTS = [
         applications=["Anti-aging serums and creams", "Firming and repair emulsions", "Scalp and hair-care formulas", "Post-procedure skin-care research"],
         faqs=[
             ("Is GHK-Cu the same as copper tripeptide-1?",
-             "Yes. GHK-Cu, copper tripeptide-1 and the INCI name Copper Tripeptide-1 refer to the same Gly-His-Lys–copper(II) complex. Vivalr supplies the blue complex, not the uncomplexed tripeptide, and reports copper content on the COA."),
+             "Yes. GHK-Cu, copper tripeptide-1 and the INCI name Copper Tripeptide-1 refer to the same Gly-His-Lys–copper(II) complex. SR Biotek supplies the blue complex, not the uncomplexed tripeptide, and reports copper content on the COA."),
             ("Can GHK-Cu be combined with vitamin C?",
              "Not in the same phase. Ascorbic acid is a reducing agent and can destabilise the copper complex and discolour the formula. If a vitamin C step is required, separate the phases, use a non-reducing derivative, and validate colour and pH over four weeks."),
         ],
@@ -163,7 +163,7 @@ PRODUCTS = [
              "GHK-Cu, which is why AHK-Cu is often selected for follicle and scalp formulations rather than "
              "mainstream anti-aging creams. Both peptides deliver copper, but they are not interchangeable in "
              "a formula without re-testing."),
-            ("Vivalr supplies AHK-Cu as a batch-tested blue powder with identity confirmed by mass "
+            ("SR Biotek supplies AHK-Cu as a batch-tested blue powder with identity confirmed by mass "
              "spectrometry. It is intended for laboratory formulation evaluation and is not a finished "
              "cosmetic product."),
         ],
@@ -220,7 +220,7 @@ PRODUCTS = [
              "combines a charged N-terminal region with a methionine and a C-terminal amide, features that "
              "influence both its solubility and its sensitivity to oxidation."),
             ("The peptide is normally incorporated into aqueous serums, gels and emulsions at cool-down. "
-             "Vivalr verifies sequence, counter-ion and purity by HPLC and MS so formulators can compare lots "
+             "SR Biotek verifies sequence, counter-ion and purity by HPLC and MS so formulators can compare lots "
              "reproducibly."),
         ],
         research=[
@@ -267,13 +267,13 @@ PRODUCTS = [
         mw="802.05 Da",
         tagline="Palmitoyl pentapeptide-4 for collagen and matrix-repair research.",
         intro=("Matrixyl is the trade name most often used for palmitoyl pentapeptide-4, a lipophilic "
-               "matrikine peptide studied for collagen I/III and fibronectin synthesis. Vivalr supplies the "
+               "matrikine peptide studied for collagen I/III and fibronectin synthesis. SR Biotek supplies the "
                "equivalent palmitoylated pentapeptide raw material for cosmetic formulation research."),
         overview=[
             ("The palmitoyl chain makes the peptide lipophilic enough to associate with skin lipids and "
              "emulsion interfaces, while the Lys-Thr-Thr-Lys-Ser sequence carries the matrix-signalling "
              "motif. This combination is the basis of the Matrixyl family's use in anti-aging emulsions."),
-            ("Matrixyl is a trademark of Sederma. Vivalr supplies palmitoyl pentapeptide-4 as a research raw "
+            ("Matrixyl is a trademark of Sederma. SR Biotek supplies palmitoyl pentapeptide-4 as a research raw "
              "material; it is not the branded finished ingredient. Formulators should confirm trade-name and "
              "regulatory status for their market before making label claims."),
         ],
@@ -302,7 +302,7 @@ PRODUCTS = [
             ("Is this the same as Matrixyl 3000?",
              "No. Matrixyl 3000 is a blend of palmitoyl tripeptide-1 and palmitoyl tetrapeptide-7. This product is palmitoyl pentapeptide-4, the original Matrixyl motif. We can quote the Matrixyl 3000 components separately on request."),
             ("Is Matrixyl a trademark?",
-             "Matrixyl is a trademark of Sederma. Vivalr supplies the equivalent palmitoyl pentapeptide-4 raw material for research and formulation evaluation; it is not presented as the branded ingredient."),
+             "Matrixyl is a trademark of Sederma. SR Biotek supplies the equivalent palmitoyl pentapeptide-4 raw material for research and formulation evaluation; it is not presented as the branded ingredient."),
         ],
         related=["ghk-cu", "snap-8", "ahk-cu"],
         tags=["matrixyl", "palmitoyl pentapeptide-4", "collagen", "cosmetic", "anti-aging"],
@@ -331,7 +331,7 @@ PRODUCTS = [
              "thiol donor; its sulfur atom is also the site of oxidation, metal binding and conjugation. "
              "Those properties drive both its antioxidant value and its handling challenges."),
             ("In cosmetic research, glutathione is studied for its role in redox balance and melanin "
-             "synthesis. Vivalr supplies the reduced form with low GSSG content and batch-specific HPLC "
+             "synthesis. SR Biotek supplies the reduced form with low GSSG content and batch-specific HPLC "
              "data so formulators can distinguish it from oxidised or mixed material."),
         ],
         research=[
@@ -384,7 +384,7 @@ PRODUCTS = [
             ("BPC-157's sequence is rich in proline and acidic residues, giving it unusual stability in "
              "aqueous and acidic environments compared with many short peptides. Preclinical literature has "
              "examined its effects on angiogenesis, fibroblast migration and inflammatory signalling."),
-            ("Vivalr supplies BPC-157 as the acetate salt, with HPLC purity and MS identity confirmed per "
+            ("SR Biotek supplies BPC-157 as the acetate salt, with HPLC purity and MS identity confirmed per "
              "batch. It is intended strictly for laboratory research and is not for human or veterinary use."),
         ],
         research=[
@@ -438,7 +438,7 @@ PRODUCTS = [
              "affects cell migration and tissue remodelling. TB-500 reproduces the full acetylated sequence "
              "and is supplied as a high-purity lyophilized powder."),
             ("Because it is a relatively large peptide, TB-500 requires careful handling to avoid aggregation "
-             "and oxidation. Vivalr tests identity by MS and purity by HPLC for every lot."),
+             "and oxidation. SR Biotek tests identity by MS and purity by HPLC for every lot."),
         ],
         research=[
             ("Actin sequestration", "Binds G-actin and influences cytoskeletal dynamics in migrating cells."),
@@ -541,7 +541,7 @@ PRODUCTS = [
             ("The GLOW concept pairs GHK-Cu's collagen and copper signalling with BPC-157's angiogenic "
              "profile and TB-500's actin-binding repair biology. It is used in laboratory research where a "
              "single, documented blend simplifies handling."),
-            ("Vivalr prepares GLOW from independently synthesized and purified components. The blue colour "
+            ("SR Biotek prepares GLOW from independently synthesized and purified components. The blue colour "
              "of the copper peptide is expected and can vary slightly between batches; the COA reports each "
              "component and the total fill."),
         ],
@@ -644,7 +644,7 @@ PRODUCTS = [
             ("Epithalon belongs to the short bioregulator peptide family. Its small size, high polarity and "
              "lack of aromatic residues make it analytically straightforward but also highly water-soluble, "
              "which influences how stock solutions should be prepared."),
-            ("Vivalr supplies Epithalon as the acetate salt with HPLC purity and MS identity confirmed for "
+            ("SR Biotek supplies Epithalon as the acetate salt with HPLC purity and MS identity confirmed for "
              "each batch. It is intended for laboratory research only."),
         ],
         research=[
@@ -695,7 +695,7 @@ PRODUCTS = [
             ("Pinealon's charge profile — two acidic residues and a basic arginine — makes it highly "
              "water-soluble and gives it a distinct interaction profile at the cell membrane. It is one of "
              "the most researched short bioregulators in neuro-aging models."),
-            ("Vivalr supplies Pinealon as a ≥99% HPLC-purified lyophilized powder with MS identity data."),
+            ("SR Biotek supplies Pinealon as a ≥99% HPLC-purified lyophilized powder with MS identity data."),
         ],
         research=[
             ("Neuroprotection", "Studied for neuronal survival under oxidative and excitotoxic stress."),
@@ -743,7 +743,7 @@ PRODUCTS = [
             ("KPV retains the anti-inflammatory motif of α-MSH without the melanotropic activity of the full "
              "hormone. That selectivity is why it is widely used in inflammation and epithelial-barrier "
              "research."),
-            ("Vivalr supplies KPV as a ≥99% HPLC-purified acetate salt. It is also a component of the KLOW "
+            ("SR Biotek supplies KPV as a ≥99% HPLC-purified acetate salt. It is also a component of the KLOW "
              "research blend."),
         ],
         research=[
@@ -792,7 +792,7 @@ PRODUCTS = [
             ("Tα1 is one of the most characterized thymic peptides. Its acetylated N-terminus and acidic "
              "C-terminal region contribute to its stability and receptor interactions. It is used widely in "
              "immunology research."),
-            ("Vivalr supplies synthetic Tα1 as a lyophilized acetate salt with HPLC and MS release data."),
+            ("SR Biotek supplies synthetic Tα1 as a lyophilized acetate salt with HPLC and MS release data."),
         ],
         research=[
             ("T-cell maturation", "Studied for T-cell differentiation and thymocyte maturation."),
@@ -839,7 +839,7 @@ PRODUCTS = [
             ("ARA-290 was designed to separate erythropoietin's tissue-protective effects from its "
              "erythropoietic activity. It is used in preclinical research on neuropathy, ischemia and "
              "inflammatory injury."),
-            ("Vivalr supplies ARA-290 as a high-purity lyophilized acetate salt with MS identity data."),
+            ("SR Biotek supplies ARA-290 as a high-purity lyophilized acetate salt with MS identity data."),
         ],
         research=[
             ("Innate repair receptor", "Studied as an EPOR/CD131 agonist with tissue-protective signalling."),
@@ -887,7 +887,7 @@ PRODUCTS = [
             ("LL-37's cationic, amphipathic structure lets it interact with microbial membranes and host "
              "cells. That dual activity makes it a model peptide for innate-immunity and tissue-repair "
              "research, but also a challenging molecule to formulate."),
-            ("Vivalr supplies synthetic LL-37 as a ≥99% HPLC-purified lyophilized powder with MS identity."),
+            ("SR Biotek supplies synthetic LL-37 as a ≥99% HPLC-purified lyophilized powder with MS identity."),
         ],
         research=[
             ("Antimicrobial activity", "Studied against bacteria, fungi and biofilm-forming organisms."),
@@ -935,7 +935,7 @@ PRODUCTS = [
             ("The D-retro-inverso backbone reverses the peptide's handedness, which increases protease "
              "resistance and alters its interaction with the FOXO4–p53 complex. It is a specialised research "
              "tool rather than a general repair peptide."),
-            ("Vivalr supplies FOXO4-DRI as a high-purity lyophilized powder with MS identity confirmation."),
+            ("SR Biotek supplies FOXO4-DRI as a high-purity lyophilized powder with MS identity confirmation."),
         ],
         research=[
             ("Senolytic research", "Studied for selective effects on senescent cells in vitro and in vivo."),
@@ -982,7 +982,7 @@ PRODUCTS = [
             ("SS-31 concentrates at the inner mitochondrial membrane through its alternating aromatic and "
              "cationic residues. Its interaction with cardiolipin is the basis of its research use in "
              "mitochondrial dysfunction models."),
-            ("Vivalr supplies SS-31 as a ≥99% HPLC-purified lyophilized powder with MS identity data."),
+            ("SR Biotek supplies SS-31 as a ≥99% HPLC-purified lyophilized powder with MS identity data."),
         ],
         research=[
             ("Cardiolipin binding", "Studied for stabilisation of cardiolipin-rich membrane domains."),
@@ -1028,7 +1028,7 @@ PRODUCTS = [
             ("MOTS-c belongs to the mitochondrial-derived peptide family, which signals from the "
              "mitochondrion to the nucleus. Its research profile centres on glucose metabolism, exercise "
              "adaptation and cellular stress."),
-            ("Vivalr supplies MOTS-c as a ≥99% HPLC-purified lyophilized powder with MS identity data."),
+            ("SR Biotek supplies MOTS-c as a ≥99% HPLC-purified lyophilized powder with MS identity data."),
         ],
         research=[
             ("AMPK activation", "Studied for AMPK-dependent metabolic signalling."),
@@ -1075,7 +1075,7 @@ PRODUCTS = [
             ("Humanin was one of the first mitochondrial-derived peptides discovered. Its sequence includes "
              "a cysteine and multiple hydrophobic residues, which influence its solubility and its tendency "
              "to associate with membranes."),
-            ("Vivalr supplies synthetic Humanin as a ≥99% HPLC-purified lyophilized powder."),
+            ("SR Biotek supplies synthetic Humanin as a ≥99% HPLC-purified lyophilized powder."),
         ],
         research=[
             ("Cytoprotection", "Studied for protection against stress-induced apoptosis."),
@@ -1122,7 +1122,7 @@ PRODUCTS = [
         overview=[
             ("Cortagen is one of a family of short peptides studied for tissue-specific gene-expression "
              "effects. Its acidic, hydrophilic sequence is typical of the series and is highly water-soluble."),
-            ("Vivalr supplies Cortagen as a ≥99% HPLC-purified acetate salt with MS identity data."),
+            ("SR Biotek supplies Cortagen as a ≥99% HPLC-purified acetate salt with MS identity data."),
         ],
         research=[
             ("Cortical tissue research", "Studied for cortical neuron and brain-tissue signalling."),
@@ -1168,7 +1168,7 @@ PRODUCTS = [
             ("Livagen's basic lysine residue and acidic Glu-Asp motif give it a mixed charge profile that "
              "distinguishes it from the all-acidic bioregulators. It is used in chromatin and lymphocyte "
              "research."),
-            ("Vivalr supplies Livagen as a ≥99% HPLC-purified lyophilized acetate salt."),
+            ("SR Biotek supplies Livagen as a ≥99% HPLC-purified lyophilized acetate salt."),
         ],
         research=[
             ("Chromatin research", "Studied for effects on chromatin structure and gene accessibility."),
@@ -1215,7 +1215,7 @@ PRODUCTS = [
             ("Crystagen's acidic tripeptide sequence is typical of the bioregulator class. It is highly "
              "water-soluble and analytically straightforward, making it suitable for comparative screening "
              "work."),
-            ("Vivalr supplies Crystagen as a ≥99% HPLC-purified lyophilized acetate salt."),
+            ("SR Biotek supplies Crystagen as a ≥99% HPLC-purified lyophilized acetate salt."),
         ],
         research=[
             ("Immune modulation", "Studied for cytokine and immune-cell signalling."),
@@ -1260,7 +1260,7 @@ PRODUCTS = [
         overview=[
             ("Testagen combines a basic lysine with the acidic Glu-Asp-Gly motif. It is used in research on "
              "gonadal tissue and age-related endocrine changes."),
-            ("Vivalr supplies Testagen as a ≥99% HPLC-purified lyophilized acetate salt."),
+            ("SR Biotek supplies Testagen as a ≥99% HPLC-purified lyophilized acetate salt."),
         ],
         research=[
             ("Testicular tissue research", "Studied for gonadal cell and tissue signalling."),
@@ -1305,7 +1305,7 @@ PRODUCTS = [
         overview=[
             ("Vesugen is the tripeptide core shared by several longer bioregulators. It is used in "
              "endothelial and vascular-aging research, often alongside longer tissue-specific peptides."),
-            ("Vivalr supplies Vesugen as a ≥99% HPLC-purified lyophilized acetate salt."),
+            ("SR Biotek supplies Vesugen as a ≥99% HPLC-purified lyophilized acetate salt."),
         ],
         research=[
             ("Vascular research", "Studied for endothelial cell and vascular-wall signalling."),
@@ -1349,7 +1349,7 @@ PRODUCTS = [
         overview=[
             ("Cardiogen combines the acidic AED motif with a basic arginine, giving it a mixed charge "
              "profile. It is used in cardiac cell and tissue research."),
-            ("Vivalr supplies Cardiogen as a ≥99% HPLC-purified lyophilized acetate salt."),
+            ("SR Biotek supplies Cardiogen as a ≥99% HPLC-purified lyophilized acetate salt."),
         ],
         research=[
             ("Cardiac tissue research", "Studied for cardiomyocyte and myocardial signalling."),
@@ -1393,7 +1393,7 @@ PRODUCTS = [
         overview=[
             ("Cartalax is the acidic tripeptide core of several longer bioregulators. It is used in "
              "chondrocyte and osteoblast research and in comparative bioregulator panels."),
-            ("Vivalr supplies Cartalax as a ≥99% HPLC-purified lyophilized acetate salt."),
+            ("SR Biotek supplies Cartalax as a ≥99% HPLC-purified lyophilized acetate salt."),
         ],
         research=[
             ("Cartilage research", "Studied for chondrocyte and cartilage-matrix signalling."),
@@ -1437,7 +1437,7 @@ PRODUCTS = [
         overview=[
             ("Pancragen adds a tryptophan residue to the KED core, giving it a distinct spectroscopic and "
              "hydrophobic character. It is used in pancreatic-islet and metabolic research."),
-            ("Vivalr supplies Pancragen as a ≥99% HPLC-purified lyophilized acetate salt."),
+            ("SR Biotek supplies Pancragen as a ≥99% HPLC-purified lyophilized acetate salt."),
         ],
         research=[
             ("Pancreatic tissue research", "Studied for islet and pancreatic cell signalling."),
@@ -1483,7 +1483,7 @@ PRODUCTS = [
         overview=[
             ("Prostamax combines the KED motif with a proline residue, which influences its conformation. "
              "It is used in prostate cell and tissue research."),
-            ("Vivalr supplies Prostamax as a ≥99% HPLC-purified lyophilized acetate salt."),
+            ("SR Biotek supplies Prostamax as a ≥99% HPLC-purified lyophilized acetate salt."),
         ],
         research=[
             ("Prostate tissue research", "Studied for prostate cell and tissue signalling."),
@@ -1532,7 +1532,7 @@ PRODUCTS = [
             ("Thymalin is not a single sequence. Its biological character comes from the mixture of "
              "thymic polypeptides, which is why batch documentation focuses on source material, processing "
              "and bioactivity rather than a single mass."),
-            ("Vivalr supplies Thymalin as a research-grade powder with lot-specific documentation. "
+            ("SR Biotek supplies Thymalin as a research-grade powder with lot-specific documentation. "
              "Because it is a complex biological material, researchers should confirm the assay and "
              "characterization data required for their work."),
         ],
@@ -1589,7 +1589,7 @@ PRODUCTS = [
              "reduced forms (NAD+/NADH) carry electrons in glycolysis, the TCA cycle and oxidative "
              "phosphorylation, while the NAD+ pool also controls sirtuin and PARP activity."),
             ("NAD+ is chemically fragile in aqueous solution: the glycosidic bond hydrolyses, and the "
-             "molecule is hygroscopic. Vivalr supplies a high-purity, low-moisture powder with HPLC assay "
+             "molecule is hygroscopic. SR Biotek supplies a high-purity, low-moisture powder with HPLC assay "
              "and batch-specific handling guidance."),
         ],
         research=[
@@ -1645,7 +1645,7 @@ PRODUCTS = [
              "cells. Because it sits one step closer to NAD+ than nicotinamide, it is a key tool for "
              "studying NAD+ repletion and its downstream effects."),
             ("NMN is hygroscopic and hydrolyses in aqueous solution to nicotinamide and ribose phosphate. "
-             "Vivalr supplies low-moisture powder with HPLC assay and identity data; bulk quantities are "
+             "SR Biotek supplies low-moisture powder with HPLC assay and identity data; bulk quantities are "
              "quoted per batch."),
         ],
         research=[
@@ -1700,7 +1700,7 @@ PRODUCTS = [
             ("AICAR enters cells and is converted to AICA ribotide (ZMP), which mimics AMP and activates "
              "AMPK. This makes it a widely used chemical tool for studying energy stress and metabolic "
              "adaptation."),
-            ("Vivalr supplies AICAR as a high-purity crystalline powder with HPLC and MS data. It is "
+            ("SR Biotek supplies AICAR as a high-purity crystalline powder with HPLC and MS data. It is "
              "intended for laboratory research only."),
         ],
         research=[
@@ -1752,7 +1752,7 @@ PRODUCTS = [
             ("NNMT consumes nicotinamide and SAM to produce 1-methylnicotinamide, influencing both NAD+ "
              "metabolism and methylation capacity. 5-Amino-1MQ is used to probe that axis in metabolic "
              "research."),
-            ("The compound is supplied as the iodide salt, a yellow crystalline powder. Vivalr provides "
+            ("The compound is supplied as the iodide salt, a yellow crystalline powder. SR Biotek provides "
              "HPLC purity and MS identity for each batch."),
         ],
         research=[

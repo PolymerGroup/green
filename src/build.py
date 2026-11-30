@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build the Vivalr static site into ../public."""
+"""Build the SR Biotek static site into ../public."""
 import json
 import os
 import re
@@ -38,12 +38,12 @@ def clamp_desc(text, limit=155):
 
 def product_title(p):
     if p["slug"] == "thymalin":
-        return "Thymalin | Thymic Peptide Complex | Vivalr"
-    t = f'{p["title_name"]} Bulk Supplier | ≥99% HPLC | Vivalr'
+        return "Thymalin | Thymic Peptide Complex | SR Biotek"
+    t = f'{p["title_name"]} Bulk Supplier | ≥99% HPLC | SR Biotek'
     if len(t) > 60:
-        t = f'{p["title_name"]} | Bulk Supplier | Vivalr'
+        t = f'{p["title_name"]} | Bulk Supplier | SR Biotek'
     if len(t) > 60:
-        t = f'{p["title_name"]} | Vivalr'
+        t = f'{p["title_name"]} | SR Biotek'
     return t
 
 
@@ -86,7 +86,7 @@ def org_node():
         "@type": "Organization",
         "@id": SITE + "/#organization",
         "name": COMPANY,
-        "alternateName": "Vivalr",
+        "alternateName": "SR Biotek",
         "url": SITE + "/",
         "logo": {
             "@type": "ImageObject",
@@ -154,10 +154,10 @@ def page(title, desc, path, body, schema, active="", og_type="website",
 # HOME
 # ---------------------------------------------------------------------------
 HOME_FAQS = [
-    ("Are Vivalr products intended for human use?",
+    ("Are SR Biotek products intended for human use?",
      "No. Every product is supplied strictly for laboratory research and formulation evaluation, and is not for human or veterinary use. We do not provide dosage guidance, medical advice or retail-ready finished products."),
     ("Are you a manufacturer or a trading company?",
-     "Vivalr is the research-peptide brand of Shandong Green International Trade Co., Ltd. We are not just an export-focused trading company — we are also a contract manufacturer, managing synthesis, purification, fill-finish and batch documentation through a qualified production network based in Shandong, China."),
+     "SR Biotek is the research-peptide brand of SR biotek Inc. We are not just an export-focused trading company — we are also a contract manufacturer, managing synthesis, purification, fill-finish and batch documentation through a qualified production network based in Shandong, China."),
     ("Can I review a COA or request a sample before ordering?",
      "Yes. Send the molecule, pack size and intended application and we will share the current batch COA, MS spectrum and SDS. Paid samples are available for most catalogue items; sample freight is quoted separately."),
     ("What is the minimum order quantity?",
@@ -193,7 +193,7 @@ def build_home():
         <span class="pill">Jinan, China · worldwide</span>
       </div>
       <h1 class="hero-title">Research peptides and NAD<sup>+</sup>, <span class="accent">documented batch by batch.</span></h1>
-      <p class="hero-sub">Vivalr supplies ≥99% HPLC-purified cosmetic, repair and longevity peptides to laboratories, formulators and ingredient buyers. COA and MS data with every batch. Transparent USD pricing, low minimums, English-language support.</p>
+      <p class="hero-sub">SR Biotek supplies ≥99% HPLC-purified cosmetic, repair and longevity peptides to laboratories, formulators and ingredient buyers. COA and MS data with every batch. Transparent USD pricing, low minimums, English-language support.</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="/products/">Browse the catalogue {icon("arrow", "arrow")}</a>
         <a class="btn btn-ghost btn-lg" href="/contact#rfq">Request a quote</a>
@@ -290,7 +290,7 @@ def build_home():
     <div class="split-media">{molecule_svg()}</div>
     <div class="split-copy">
       <div class="section-head">
-        <div class="eyebrow">Why Vivalr</div>
+        <div class="eyebrow">Why SR Biotek</div>
         <h2 class="section-title">Built around the way research buyers actually purchase.</h2>
         <p class="section-sub">Not a marketplace listing. A documentation-first supplier with a named contact, a written spec and a dispatch date.</p>
       </div>
@@ -332,7 +332,7 @@ def build_home():
             "@type": "WebPage",
             "@id": SITE + "/#webpage",
             "url": SITE + "/",
-            "name": "Research Peptides & NAD+ Bulk Supplier | Vivalr",
+            "name": "Research Peptides & NAD+ Bulk Supplier | SR Biotek",
             "description": clamp_desc("Bulk research peptides and NAD+ precursors from Jinan, China. ≥99% HPLC, MS verified, COA per batch, low MOQ, worldwide shipping. Request a quote."),
             "isPartOf": {"@id": SITE + "/#website"},
             "about": {"@id": SITE + "/#organization"},
@@ -341,7 +341,7 @@ def build_home():
         },
         faq_schema(faqs, SITE + "/#faq"),
     ]
-    title = "Research Peptides & NAD+ Bulk Supplier | Vivalr"
+    title = "Research Peptides & NAD+ Bulk Supplier | SR Biotek"
     desc = "Bulk research peptides and NAD+ precursors from Jinan, China. ≥99% HPLC, MS verified, COA per batch, low MOQ, worldwide shipping. Request a quote."
     html = page(title, desc, "/", body, schema, active="home", og_image="/assets/img/og/home.png")
     write("index.html", html)
@@ -403,7 +403,7 @@ def build_products_index():
             "@type": "CollectionPage",
             "@id": SITE + "/products/#webpage",
             "url": SITE + "/products/",
-            "name": "Research Peptide Catalog — Bulk Supplier | Vivalr",
+            "name": "Research Peptide Catalog — Bulk Supplier | SR Biotek",
             "description": clamp_desc("Browse 34 bulk research peptides: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, Pinealon, NAD+ and NMN."),
             "isPartOf": {"@id": SITE + "/#website"},
             "inLanguage": "en",
@@ -411,7 +411,7 @@ def build_products_index():
         {
             "@type": "ItemList",
             "@id": SITE + "/products/#list",
-            "name": "Vivalr research peptide catalogue",
+            "name": "SR Biotek research peptide catalogue",
             "numberOfItems": len(PRODUCTS),
             "itemListElement": [
                 {"@type": "ListItem", "position": i + 1, "url": p["url"], "name": p["full_name"]}
@@ -420,7 +420,7 @@ def build_products_index():
         },
         breadcrumb_schema([("Home", "/"), ("Products", "/products/")]),
     ]
-    title = "Research Peptide Catalog — Bulk Supplier | Vivalr"
+    title = "Research Peptide Catalog — Bulk Supplier | SR Biotek"
     desc = "Browse 34 bulk research peptides: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, Pinealon, NAD+ and NMN."
     write("products/index.html", page(title, desc, "/products/", body, schema, active="products",
                                      og_image="/assets/img/og/products.png", keywords="bulk research peptides, peptide catalog, cosmetic peptides, BPC-157, GHK-Cu, NAD+, NMN"))
@@ -480,13 +480,13 @@ def build_product(p):
 </a>''' for r in p["related"] if r in BY_SLUG
     )
 
-    glance = (f'{p["name"]} is supplied by Vivalr ({COMPANY}) as a {p["purity"]} {p["form"].lower()} '
+    glance = (f'{p["name"]} is supplied by SR Biotek ({COMPANY}) as a {p["purity"]} {p["form"].lower()} '
               f'in {p["spec_summary"]} packs, CAS {p["cas"]}. Each batch ships with a certificate of analysis '
               f'and MS identity data. Listed from {money(p["price_from"])} per {p["unit"]}; MOQ {p["moq"]}; '
               f'worldwide express shipping from Jinan, China.')
 
     if p["cat"] == "blend":
-        glance = (f'{p["name"]} is a fixed-ratio research blend supplied by Vivalr ({COMPANY}): '
+        glance = (f'{p["name"]} is a fixed-ratio research blend supplied by SR Biotek ({COMPANY}): '
                   f'{p["seq"]}. It is prepared from independently synthesized and purified components and '
                   f'ships with a component-level COA and MS data. Listed from {money(p["price_from"])} per '
                   f'{p["unit"]}; MOQ {p["moq"]}.')
@@ -743,7 +743,7 @@ def build_synthesis():
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("Synthesis & Stability", None)])}
     <h1>Peptide synthesis, purification and stability — the technical file.</h1>
-    <p>How Vivalr peptides are made, what ≥99% HPLC means in practice, and how to store, formulate and ship them without losing the specification you paid for.</p>
+    <p>How SR Biotek peptides are made, what ≥99% HPLC means in practice, and how to store, formulate and ship them without losing the specification you paid for.</p>
   </div>
 </section>
 
@@ -851,7 +851,7 @@ def build_synthesis():
             "@type": "TechArticle",
             "@id": SITE + "/synthesis-stability#article",
             "headline": "Peptide Synthesis, HPLC Purity and Stability — Technical File",
-            "description": clamp_desc("How Vivalr peptides are synthesized by Fmoc SPPS, purified to ≥99% by HPLC, verified by MS, and stored and shipped for stability."),
+            "description": clamp_desc("How SR Biotek peptides are synthesized by Fmoc SPPS, purified to ≥99% by HPLC, verified by MS, and stored and shipped for stability."),
             "url": SITE + "/synthesis-stability",
             "mainEntityOfPage": SITE + "/synthesis-stability",
             "image": SITE + "/assets/img/og/synthesis.png",
@@ -865,8 +865,8 @@ def build_synthesis():
         faq_schema(SYNTH_FAQS, SITE + "/synthesis-stability#faq"),
         breadcrumb_schema([("Home", "/"), ("Synthesis & Stability", "/synthesis-stability")]),
     ]
-    title = "Peptide Synthesis, HPLC & Stability | Vivalr"
-    desc = "How Vivalr peptides are made: Fmoc SPPS, ≥99% HPLC purification, MS identity, stress-stability data and storage/shipping guidance for research buyers."
+    title = "Peptide Synthesis, HPLC & Stability | SR Biotek"
+    desc = "How SR Biotek peptides are made: Fmoc SPPS, ≥99% HPLC purification, MS identity, stress-stability data and storage/shipping guidance for research buyers."
     write("synthesis-stability.html", page(title, desc, "/synthesis-stability", body, schema,
                                           active="synthesis", og_image="/assets/img/og/synthesis.png",
                                           keywords="peptide synthesis, SPPS, HPLC purity, peptide stability, lyophilization, QC"))

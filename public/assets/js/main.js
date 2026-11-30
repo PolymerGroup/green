@@ -1,10 +1,10 @@
-/* Vivalr — navigation, catalogue, inquiry cart and RFQ form */
+/* SR Biotek — navigation, catalogue, inquiry cart and RFQ form */
 (function () {
   'use strict';
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
-  var CART_KEY = 'vivalr_cart_v1';
+  var CART_KEY = 'srbiotek_cart_v1';
   var TRASH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v5M14 11v5"/></svg>';
 
   function escapeHtml(s) {
@@ -149,7 +149,7 @@
 
   function messageForCart() {
     var lines = [
-      'Hello Vivalr,',
+      'Hello SR Biotek,',
       '',
       'I would like a quotation for the following items:',
       ''
@@ -176,7 +176,7 @@
       if (cartTotalEl) cartTotalEl.textContent = '$0';
       if (cartSummaryEl) cartSummaryEl.textContent = '0 items';
       if (cartWa) { cartWa.href = '#'; cartWa.classList.add('is-disabled'); cartWa.setAttribute('aria-disabled', 'true'); }
-      if (cartEmail) { cartEmail.href = 'mailto:info@vivalr.com'; cartEmail.classList.add('is-disabled'); cartEmail.setAttribute('aria-disabled', 'true'); }
+      if (cartEmail) { cartEmail.href = 'mailto:info@cloudflare.com'; cartEmail.classList.add('is-disabled'); cartEmail.setAttribute('aria-disabled', 'true'); }
       if (cartClear) { cartClear.classList.add('is-disabled'); cartClear.setAttribute('aria-disabled', 'true'); }
       return;
     }
@@ -204,7 +204,7 @@
       cartWa.removeAttribute('aria-disabled');
     }
     if (cartEmail) {
-      cartEmail.href = 'mailto:info@vivalr.com?subject=' + encodeURIComponent('Quotation request — Vivalr cart') +
+      cartEmail.href = 'mailto:info@cloudflare.com?subject=' + encodeURIComponent('Quotation request — SR Biotek cart') +
         '&body=' + encodeURIComponent(msg);
       cartEmail.classList.remove('is-disabled');
       cartEmail.removeAttribute('aria-disabled');
@@ -374,7 +374,7 @@
     var get = function (name) { var el = rfqForm.elements[name]; return el ? String(el.value || '').trim() : ''; };
     function formMessage() {
       return [
-        'New quotation request — vivalr.com',
+        'New quotation request — srbiotek.org',
         '',
         'Name: ' + get('name'),
         'Company / institution: ' + (get('company') || '—'),
@@ -406,9 +406,9 @@
     rfqForm.addEventListener('submit', function (e) {
       if (!validate()) { e.preventDefault(); return; }
       e.preventDefault();
-      var subject = 'Quotation request — ' + (get('interest') || 'Vivalr products');
-      window.location.href = 'mailto:info@vivalr.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(formMessage());
-      if (formStatus) formStatus.textContent = 'Your email draft is opening. If nothing happens, email info@vivalr.com directly.';
+      var subject = 'Quotation request — ' + (get('interest') || 'SR Biotek products');
+      window.location.href = 'mailto:info@cloudflare.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(formMessage());
+      if (formStatus) formStatus.textContent = 'Your email draft is opening. If nothing happens, email info@cloudflare.com directly.';
     });
   }
 

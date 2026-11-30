@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Final launch audit for the Vivalr build."""
+"""Final launch audit for the SR Biotek build."""
 import json
 import re
 import sys
@@ -13,7 +13,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
-SITE = "https://vivalr.com"
+SITE = "https://srbiotek.org"
 errors, warnings = [], []
 
 pages = sorted(PUB.rglob("*.html"))
@@ -56,7 +56,7 @@ for path in pages:
             errors.append(f"{r}: old inquiry panel still present")
         if "wa-float" in raw:
             errors.append(f"{r}: floating WhatsApp still present")
-        if "Shandong Green International Trade Co., Ltd." not in raw:
+        if "SR biotek Inc." not in raw:
             errors.append(f"{r}: supplier missing")
         if "Key Technical &amp; Supplier Summary" not in raw and "Key Technical & Supplier Summary" not in raw:
             errors.append(f"{r}: summary missing")
@@ -96,17 +96,17 @@ if any(".pages.dev" in x for x in locs):
 
 # robots
 robots = (PUB / "robots.txt").read_text(encoding="utf-8")
-for bot in ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "Sitemap: https://vivalr.com/sitemap.xml"):
+for bot in ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "Sitemap: https://srbiotek.org/sitemap.xml"):
     if bot not in robots:
         errors.append(f"robots missing {bot}")
 
 # llms
 llms = (PUB / "llms.txt").read_text(encoding="utf-8")
-if llms.count("https://vivalr.com/products/") < 34:
+if llms.count("https://srbiotek.org/products/") < 34:
     errors.append("llms.txt product links < 34")
-if "Shandong Green International Trade Co., Ltd." not in llms:
+if "SR biotek Inc." not in llms:
     errors.append("llms missing company")
-if "info@vivalr.com" not in llms:
+if "info@cloudflare.com" not in llms:
     errors.append("llms missing email")
 
 # images
@@ -114,7 +114,7 @@ for png in (PUB / "assets" / "img" / "og").glob("*.png"):
     im = Image.open(png)
     if im.size != (1200, 630):
         errors.append(f"{png.name}: {im.size}")
-required_imgs = ["favicon.svg", "favicon-32.png", "favicon-192.png", "favicon-512.png",
+required_imgs = ["favicon-32.png", "favicon-192.png", "favicon-512.png",
                  "apple-touch-icon.png", "logo-512.png"]
 for name in required_imgs:
     if not (PUB / "assets" / "img" / name).exists():
@@ -124,12 +124,12 @@ for name in required_imgs:
 for path in pages:
     raw = path.read_text(encoding="utf-8")
     r = str(path.relative_to(PUB)).replace("\\", "/")
-    for bad in ("Fousi", ".pages.dev", "http://vivalr.com"):
+    for bad in ("Fousi", ".pages.dev", "http://srbiotek.org"):
         if bad in raw:
             errors.append(f"{r}: forbidden {bad}")
     if "For Laboratory Research and Formulation Evaluation Use Only. Not for Human or Veterinary Use." not in raw:
         errors.append(f"{r}: disclaimer")
-    if "info@vivalr.com" not in raw:
+    if "info@cloudflare.com" not in raw:
         errors.append(f"{r}: email")
     if "cart-toggle" not in raw or "cart-drawer" not in raw:
         errors.append(f"{r}: cart shell missing")

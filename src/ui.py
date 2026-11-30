@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Shared HTML components for the Vivalr static site."""
+"""Shared HTML components for the SR Biotek static site."""
 import html
 import json
 import re
@@ -9,7 +9,7 @@ from data import (
     EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, PRODUCTS, BY_SLUG,
 )
 
-WA_TEXT = "Hello%20Vivalr%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
+WA_TEXT = "Hello%20SR Biotek%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
 
 
 def e(value):
@@ -86,12 +86,13 @@ def logo_svg(cls="brand-mark"):
     )
 
 
-def brand(link="/"):
+def brand(link="/", light=False):
+    src = "/assets/img/brand/sr-biotek-logo-white.png" if light else "/assets/img/brand/sr-biotek-logo.png"
     return (
-        '<a class="brand" href="%s" aria-label="Vivalr home">%s'
-        '<span class="brand-word"><span class="brand-name">VIVALR</span>'
-        '<span class="brand-sub">Research Peptides</span></span></a>'
-    ) % (e(link), logo_svg())
+        '<a class="brand" href="%s" aria-label="SR Biotek home">'
+        '<img class="brand-logo" src="%s" alt="SR Biotek" width="183" height="36" loading="eager" decoding="async">'
+        '<span class="brand-sub">Research Peptides</span></a>'
+    ) % (e(link), src)
 
 
 def wrap_label(text, width=16, max_lines=2):
@@ -137,7 +138,7 @@ def vial_svg(p, hero=False):
         'font-size="%s" font-weight="700" fill="#0a3a52">%s</text>'
         % (178 + i * 12, name_size, e(line)) for i, line in enumerate(name_lines)
     )
-    return f'''<svg class="vial-svg" viewBox="0 0 240 360" role="img" aria-label="{e(p['name'] if not hero else 'Vivalr research peptide vial')} — {e(spec)}">
+    return f'''<svg class="vial-svg" viewBox="0 0 240 360" role="img" aria-label="{e(p['name'] if not hero else 'SR Biotek research peptide vial')} — {e(spec)}">
 <defs>
   <linearGradient id="glass-{slug}" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset=".22" stop-color="#e9f6f8" stop-opacity=".55"/>
@@ -172,7 +173,7 @@ def vial_svg(p, hero=False):
   <rect x="88" y="143" width="64" height="98" rx="4" fill="#ffffff" stroke="#d3e2e6" stroke-width="1"/>
   <rect x="88" y="143" width="64" height="17" rx="4" fill="#0a3a52"/>
   <text x="120" y="155" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" font-size="6.2"
-        letter-spacing="1.4" fill="#7fe0d9">VIVALR</text>
+        letter-spacing="1.4" fill="#7fe0d9">SR BIOTEK</text>
   {name_el}
   <text id="vial-spec" x="120" y="212" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" font-size="7.6"
         fill="#3f6572">{e(spec)}</text>
@@ -250,7 +251,6 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <meta name="robots" content="{robots}">
 <meta name="theme-color" content="#0a3a52">
 <meta name="format-detection" content="telephone=no">
-<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -376,7 +376,7 @@ def footer():
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          {brand("/")}
+          {brand("/", light=True)}
           <p>Research-grade peptides, cosmetic actives and NAD+ precursors from Jinan, China. Documented batch by batch for laboratories, formulators and ingredient buyers worldwide.</p>
           <div class="research-notice"><strong>For Laboratory Research and Formulation Evaluation Use Only. Not for Human or Veterinary Use.</strong></div>
         </div>
@@ -390,7 +390,7 @@ def footer():
         <div class="footer-col">
           <h4>Company</h4>
           <ul>
-            <li><a href="/about">About Vivalr</a></li>
+            <li><a href="/about">About SR Biotek</a></li>
             <li><a href="/synthesis-stability">Synthesis &amp; stability</a></li>
             <li><a href="/contact">Contact</a></li>
             <li><a href="/privacy">Privacy policy</a></li>
@@ -412,7 +412,7 @@ def footer():
   </div>
   <div class="footer-bottom">
     <div class="wrap">
-      <span>&copy; <span data-year>2026</span> {e(COMPANY)}. All rights reserved.</span>
+      <span>&copy; <span data-year>2026</span> {e(COMPANY)} All rights reserved.</span>
       <div class="legal">
         <a href="/privacy">Privacy</a><a href="/terms">Terms</a>
         <a href="/sitemap.xml">Sitemap</a><a href="/llms.txt">llms.txt</a>
@@ -552,7 +552,7 @@ def product_visual_label(p):
 
 def cite_box(title, path):
     return f'''<div class="cite-box"><strong>Cite this page</strong>
-Vivalr. “{e(title)}.” {SITE}{path} (accessed {UPDATED_HUMAN}).</div>'''
+SR Biotek. “{e(title)}.” {SITE}{path} (accessed {UPDATED_HUMAN}).</div>'''
 
 
 def disclaimer():
