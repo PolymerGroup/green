@@ -156,13 +156,20 @@
     ];
     cart.forEach(function (item, i) {
       lines.push((i + 1) + '. ' + item.name + ' — ' + item.spec);
-      lines.push('   Qty: ' + item.qty + ' ' + unitLabel(item.unit, item.qty) +
+      lines.push('   Quantity: ' + item.qty + ' ' + unitLabel(item.unit, item.qty) +
         ' × ' + formatMoney(item.price) + ' = ' + formatMoney(item.price * item.qty));
+      if (i < cart.length - 1) lines.push('');
     });
     lines.push('');
     lines.push('Estimated total: ' + formatMoney(cartTotal()));
-    lines.push('Prices are in USD. Please confirm availability, COA, lead time and shipping to my country.');
-    return lines.join('\n');
+    lines.push('');
+    lines.push('All prices are in USD.');
+    lines.push('');
+    lines.push('Please confirm availability, COA, lead time, and shipping to my country.');
+    lines.push('');
+    lines.push('Thank you,');
+    lines.push('');
+    return lines.join('\r\n');
   }
 
   function renderCart() {
@@ -385,7 +392,7 @@
         '',
         'Requirements:',
         (get('message') || '—')
-      ].join('\n');
+      ].join('\r\n');
     }
     function validate() { return rfqForm.reportValidity(); }
     var waFormBtn = $('#wa-form');
