@@ -374,6 +374,46 @@ def main():
         ["IMPACT", "RESEARCH", "CAREERS"],
         vial=("GHK-Cu", "50 mg · 10 vials", (47, 111, 158)),
     )
+    make_generic(
+        "quality.png",
+        "QUALITY & DOCUMENTATION",
+        "Quality is a chain of custody.",
+        "COA, HPLC, MS, SDS and a release sequence tied to the lot.",
+        ["COA PER BATCH", "HPLC TRACE", "MS IDENTITY"],
+        vial=("GHK-Cu", "50 mg · 10 vials", (47, 111, 158)),
+    )
+    make_generic(
+        "cat-cosmetic.png",
+        "COSMETIC & ANTI-AGING ACTIVES",
+        "Peptides and actives for skin and formulation research.",
+        "Copper peptides, expression-line peptides, antioxidants and small molecules.",
+        ["≥99% HPLC", "COA PER BATCH", "BULK PACKS"],
+        vial=("GHK-Cu", "50 mg · 10 vials", (47, 111, 158)),
+    )
+    make_generic(
+        "cat-repair.png",
+        "REPAIR & BIOREGULATOR PEPTIDES",
+        "Short peptides for preclinical and cellular research.",
+        "Tissue-repair, immune-signalling and bioregulator research molecules.",
+        ["≥99% HPLC", "MS VERIFIED", "COA PER BATCH"],
+        vial=("BPC-157", "10 mg · 10 vials", (207, 233, 228)),
+    )
+    make_generic(
+        "cat-blend.png",
+        "GLOW & KLOW BLEND KITS",
+        "Fixed-ratio research blends with component-level COA.",
+        "GHK-Cu, BPC-157, TB-500 and KPV in single-vial research kits.",
+        ["COMPONENT COA", "HPLC PURITY", "RESEARCH USE ONLY"],
+        vial=("GLOW", "70 mg blend", (207, 233, 228)),
+    )
+    make_generic(
+        "cat-nad.png",
+        "NAD+ & NMN RAW MATERIALS",
+        "Coenzymes and precursors for metabolic research.",
+        "NAD+, NMN, AICAR and 5-Amino-1MQ in bulk research packs.",
+        ["HPLC ASSAY", "COA PER BATCH", "10 g–1 kg"],
+        vial=("NMN", "100 g", (207, 233, 228)),
+    )
     for p in PRODUCTS:
         spec = p["variants"][0]["label"].split(" ×")[0]
         if p["cat"] == "blend":

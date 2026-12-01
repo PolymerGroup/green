@@ -5,7 +5,7 @@ from pathlib import Path
 
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
-    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, PRODUCTS, BY_SLUG,
+    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG,
 )
 from ui import e, money, icon, breadcrumb, cta_band, faq_block
 from build import (
@@ -226,6 +226,103 @@ def build_impact():
     write("impact-careers.html", page(title, desc, "/impact-careers", body, schema, active="impact",
                                       og_image="/assets/img/og/impact-careers.png",
                                       keywords="SR Biotek impact, careers, corporate giving, research support, environmental responsibility"))
+
+
+def build_quality():
+    faqs = [
+        ("Can I review a COA before ordering?",
+         "Yes. Send the molecule and pack size. We share the current batch COA, HPLC chromatogram and MS spectrum before you commit to an order."),
+        ("Is every batch tested?",
+         "Every lot is released against a written specification with identity, assay and purity results. The COA reports the measured values for that lot, not catalogue targets."),
+        ("Do you offer third-party testing?",
+         "Yes. Independent HPLC, MS, endotoxin, heavy-metal or custom panels can be arranged before shipment and are quoted separately."),
+        ("Are you GMP or ISO certified?",
+         "We do not make a blanket certification claim on this website. Current supplier and facility documents are shared during vendor qualification under NDA, so buyers can verify what applies to the specific material and site."),
+    ]
+    body = f'''<section class="page-hero">
+  <div class="wrap">
+    {breadcrumb([("Home", "/"), ("Quality & Documentation", None)])}
+    <div class="eyebrow">Quality &amp; Documentation</div>
+    <h1>Quality is a chain of custody, not a certificate.</h1>
+    <p>Every batch is released against a written specification, with identity, assay, purity and handling data attached to the lot. This page explains what ships, how to verify it, and what we will not claim without evidence.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow center">The release package</div>
+      <h2 class="section-title">What ships with every batch.</h2>
+      <p class="section-sub">Documentation is part of the product, not an afterthought. If a number is not on the certificate, ask — we would rather provide the data than defend a claim.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature"><div class="feature-icon">{icon("file")}</div><h3>Certificate of Analysis</h3><p>Lot-specific COA with identity, assay, purity, appearance and the specification used for release.</p></div>
+      <div class="feature"><div class="feature-icon">{icon("chart")}</div><h3>HPLC chromatogram</h3><p>The actual trace for the lot, with integration method and purity result. Not a representative catalogue image.</p></div>
+      <div class="feature"><div class="feature-icon">{icon("flask")}</div><h3>MS identity</h3><p>ESI-MS spectrum confirming the expected molecular ion and, where relevant, the counter-ion form.</p></div>
+      <div class="feature"><div class="feature-icon">{icon("shield")}</div><h3>SDS &amp; handling</h3><p>Safety data, storage guidance and research-use statement supplied with the batch documentation pack.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Release sequence</div>
+      <h2 class="section-title">A lot is released in four controlled steps.</h2>
+    </div>
+    <div class="process">
+      <div class="step"><div class="step-num">01</div><h3>Specification</h3><p>Identity, assay, purity, appearance, counter-ion and pack size are written down before production.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>Analytical release</h3><p>The lot is tested against the specification. Results are reviewed against the batch record, not a catalogue target.</p></div>
+      <div class="step"><div class="step-num">03</div><h3>Documentation</h3><p>COA, HPLC, MS, SDS and packing information are assembled and checked against the lot number.</p></div>
+      <div class="step"><div class="step-num">04</div><h3>Dispatch</h3><p>The sealed pack, lot identity and tracking are recorded. Documentation travels with the shipment.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Verification</div>
+      <h2 class="section-title">How to check a COA in five minutes.</h2>
+      <p class="section-sub">A COA is only useful if it can be tied to the material in front of you. Use this checklist before accepting a batch.</p>
+    </div>
+    <div class="process">
+      <div class="step"><div class="step-num">01</div><h3>Match the lot</h3><p>The lot number on the COA must match the vial label, outer pack and packing list.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>Check the method</h3><p>HPLC method, wavelength and integration should be stated. A purity number without a trace is not verifiable.</p></div>
+      <div class="step"><div class="step-num">03</div><h3>Read the assay</h3><p>Distinguish purity (area %) from assay (content %). They answer different questions.</p></div>
+      <div class="step"><div class="step-num">04</div><h3>Confirm identity</h3><p>Mass, formula and counter-ion should agree with the product specification and the MS spectrum.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section tight" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="callout" style="max-width:860px;margin:0 auto">{icon("info")}<div><strong>What we do not claim.</strong> We do not publish GMP, ISO or facility certifications that we cannot substantiate for the specific site and material. Current supplier-qualification documents are shared under NDA so your quality team can verify the scope before approval.</div></div>
+    {faq_block(faqs, heading="Quality questions buyers ask", eyebrow="Documentation FAQ", intro="Direct answers on COAs, testing and certification scope.")}
+  </div>
+</section>
+
+{cta_band("Need a batch COA before you order?", "Send the molecule, pack size and destination. We will share the current COA, HPLC trace and MS spectrum for the lot.", primary=("Request COA", "/contact#rfq"))}
+'''
+    schema = [
+        {
+            "@type": "AboutPage",
+            "@id": SITE + "/quality#webpage",
+            "url": SITE + "/quality",
+            "name": "Quality & Documentation | SR Biotek",
+            "description": clamp_desc("How SR Biotek releases each batch: COA, HPLC, MS, SDS, release sequence and how buyers can verify a certificate."),
+            "isPartOf": {"@id": SITE + "/#website"},
+            "mainEntity": org_node(),
+            "inLanguage": "en",
+        },
+        faq_schema(faqs, SITE + "/quality#faq"),
+        breadcrumb_schema([("Home", "/"), ("Quality & Documentation", "/quality")]),
+    ]
+    title = "Quality & Documentation | SR Biotek"
+    desc = "How SR Biotek releases each batch: COA, HPLC, MS, SDS, release sequence and how buyers can verify a certificate."
+    write("quality.html", page(title, desc, "/quality", body, schema, active="quality",
+                              og_image="/assets/img/og/quality.png",
+                              keywords="peptide COA, HPLC documentation, MS identity, research peptide quality, batch release"))
 
 
 def build_contact():
@@ -496,7 +593,10 @@ def build_sitemap():
         ("/about", "0.6", "monthly"),
         ("/impact-careers", "0.6", "monthly"),
         ("/contact", "0.7", "monthly"),
+        ("/quality", "0.7", "monthly"),
     ]
+    for meta in CATEGORY_PAGES.values():
+        pages.append(("/categories/" + meta["slug"], "0.7", "monthly"))
     for p in PRODUCTS:
         pages.append((p["path"], "0.8", "monthly"))
     pages += [("/privacy", "0.3", "yearly"), ("/terms", "0.3", "yearly")]
@@ -603,10 +703,16 @@ def build_llms():
     lines += [
         "",
         "## Technical resources",
+        f"- [Cosmetic & Anti-Aging Actives]({SITE}/categories/cosmetic-actives): copper peptides, expression-line peptides, antioxidants and small-molecule actives.",
+        f"- [Repair & Bioregulator Peptides]({SITE}/categories/repair-peptides): tissue-repair, immune-signalling and bioregulator research peptides.",
+        f"- [GLOW & KLOW Blend Kits]({SITE}/categories/blend-kits): fixed-ratio research blends with component-level COA.",
+        f"- [NAD+ & NMN Raw Materials]({SITE}/categories/nad-nmn): NAD+, NMN, AICAR and 5-Amino-1MQ in bulk research packs.",
+        f"- [Quality & documentation]({SITE}/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.",
         f"- [Synthesis & stability file]({SITE}/synthesis-stability): Fmoc SPPS, HPLC/MS release, stress stability, formulation compatibility, storage and shipping.",
         f"- [Product catalogue]({SITE}/products/): filterable index of all {len(PRODUCTS)} molecules.",
         f"- [About SR Biotek]({SITE}/about): legal entity, address and operating model.",
         f"- [Impact & Careers]({SITE}/impact-careers): corporate giving, research access, environmental responsibility, community and open applications.",
+        f"- [Quality & documentation]({SITE}/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.",
         f"- [Contact]({SITE}/contact): WhatsApp, email and RFQ form.",
         f"- [Full product reference]({SITE}/llms-full.txt): machine-readable specifications for all {len(PRODUCTS)} molecules.",
         "",
@@ -668,6 +774,7 @@ def build_site_files():
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=()
   Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
@@ -684,13 +791,15 @@ def build_site_files():
 
 
 def build_all():
-    from build import build_home, build_products_index, build_products, build_synthesis
+    from build import build_home, build_products_index, build_products, build_synthesis, build_categories
     build_home()
     build_products_index()
+    build_categories()
     build_products()
     build_synthesis()
     build_about()
     build_impact()
+    build_quality()
     build_contact()
     build_privacy()
     build_terms()

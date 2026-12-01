@@ -45,6 +45,41 @@ CATEGORIES = {
     },
 }
 
+CATEGORY_PAGES = {
+    "cosmetic": {
+        "slug": "cosmetic-actives",
+        "h1": "Cosmetic & Anti-Aging Actives",
+        "intro": ("Copper peptides, expression-line peptides, antioxidants and small-molecule actives for skin, "
+                  "scalp and formulation research. Every molecule is supplied with a batch COA, HPLC data and MS identity."),
+        "meta_desc": ("Bulk cosmetic and anti-aging actives: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, glutathione, "
+                      "ergothioneine, R-lipoic acid, curcumin, CoQ10 and more. COA per batch."),
+    },
+    "repair": {
+        "slug": "repair-peptides",
+        "h1": "Repair & Bioregulator Peptides",
+        "intro": ("Tissue-repair, immune-signalling and short bioregulator peptides for preclinical and cellular "
+                  "research. Pack sizes are aggregated per molecule, with COA, HPLC and MS documentation."),
+        "meta_desc": ("Bulk repair and bioregulator peptides: BPC-157, TB-500, Epithalon, KPV, LL-37, SS-31, "
+                      "MOTS-c and more. Research-grade, COA per batch, worldwide shipping."),
+    },
+    "blend": {
+        "slug": "blend-kits",
+        "h1": "GLOW & KLOW Blend Kits",
+        "intro": ("Pre-formulated research blends supplied as single-vial kits. Each component is independently "
+                  "synthesized and released, with a component-level COA and MS data."),
+        "meta_desc": ("GLOW and KLOW research blend kits with GHK-Cu, BPC-157, TB-500 and KPV. Component-level COA, "
+                      "HPLC purity and worldwide express shipping."),
+    },
+    "nad": {
+        "slug": "nad-nmn",
+        "h1": "NAD+ & NMN Raw Materials",
+        "intro": ("NAD+ precursors, coenzymes and longevity small molecules for metabolic, epigenetic and "
+                  "cellular-aging research. Bulk packs from 10 g with HPLC assay and batch documentation."),
+        "meta_desc": ("Bulk NAD+, NMN, AICAR and 5-Amino-1MQ for metabolic and longevity research. HPLC assay, "
+                      "COA per batch, 10 g to 1 kg packs, worldwide shipping."),
+    },
+}
+
 DEFAULT_PURITY = "≥99% (HPLC)"
 DEFAULT_FORM = "Lyophilized powder"
 DEFAULT_APPEARANCE = "White to off-white powder"

@@ -4,10 +4,11 @@ import json
 import os
 import re
 from pathlib import Path
+from urllib.parse import quote
 
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
-    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, PRODUCTS, BY_SLUG, DEFAULT_MOQ,
+    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, DEFAULT_MOQ,
     NON_SPPS_SLUGS,
 )
 from ui import (
@@ -52,8 +53,24 @@ def short_spec(p):
     return p["variants"][0]["label"].split(" ×")[0]
 
 
-def faq_schema(faqs, fid):
-    return {
+def verify_box(p):
+    valid_cas = bool(re.match(r"^\d{2,7}-\d{2}-\d$", p["cas"]))
+    key = p["cas"] if valid_cas else p["full_name"]
+    pubchem = "https://pubchem.ncbi.nlm.nih.gov/#query=" + quote(key)
+    cas_search = "https://commonchemistry.cas.org/results?q=" + quote(p["cas"] if valid_cas else p["full_name"])
+    scholar = "https://scholar.google.com/scholar?q=%22" + quote(p["full_name"]) + "%22"
+    return f'''<div class="callout verify-box" style="display:block">
+  <strong>Verify this molecule</strong>
+  <p style="margin:6px 0 0;font-size:12px">Check the public chemical record and current literature before you specify the material. External links open in a new tab.</p>
+  <div class="verify-links">
+    <a href="{e(pubchem)}" target="_blank" rel="noopener">PubChem record {icon("arrow-up")}</a>
+    <a href="{e(cas_search)}" target="_blank" rel="noopener">CAS Common Chemistry {icon("arrow-up")}</a>
+    <a href="{e(scholar)}" target="_blank" rel="noopener">Literature search {icon("arrow-up")}</a>
+  </div>
+</div>'''
+
+
+def faq_schema(faqs, fid):    return {
         "@type": "FAQPage",
         "@id": fid,
         "mainEntity": [
@@ -101,6 +118,8 @@ def org_node():
                         "headquartered in Seongnam."),
         "email": EMAIL,
         "telephone": PHONE_TEL,
+        "sameAs": ["http://www.srbiotek.com/"],
+        "areaServed": "Worldwide",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "B101, B101-1~3 Sicox Tower, 484 Dunchon-daero",
@@ -137,6 +156,11 @@ def website_node():
         "inLanguage": "en",
         "description": ("Bulk research peptides, cosmetic actives and NAD+/NMN raw materials with "
                         "batch COA, HPLC and MS documentation."),
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": SITE + "/products/?q={search_term_string}",
+            "query-input": "required name=search_term_string",
+        },
     }
 
 
@@ -174,7 +198,7 @@ def build_home():
     counts = {k: sum(1 for p in PRODUCTS if p["cat"] == k) for k in CATEGORIES}
     cat_cards = ""
     for key, cat in CATEGORIES.items():
-        cat_cards += f'''<a class="cat-card" href="/products/?category={key}">
+        cat_cards += f'''<a class="cat-card" href="/categories/{CATEGORY_PAGES[key]['slug']}">
   <span class="cat-num">0{list(CATEGORIES).index(key) + 1}</span>
   <span class="cat-icon">{icon(cat["icon"])}</span>
   <h3>{e(cat["label"])}</h3>
@@ -356,6 +380,120 @@ def build_home():
 # ---------------------------------------------------------------------------
 # PRODUCTS INDEX
 # ---------------------------------------------------------------------------
+def build_categories():
+    category_faqs = {
+        "cosmetic": [
+            ("Are these peptides supplied for human use?",
+             "No. Every product in this category is supplied for laboratory research and formulation evaluation only. We do not provide dosage guidance or finished cosmetic products."),
+            ("Can I request a COA and sample before ordering?",
+             "Yes. Send the molecule, pack size and destination. We share the current batch COA, HPLC data and MS spectrum, and can quote a paid evaluation sample for most catalogue items."),
+            ("What is the minimum order?",
+             "Most peptides start at one 10-vial kit. Bulk actives such as TMG, ergothioneine, R-lipoic acid, curcumin and CoQ10 start at 10 g or 100 g depending on the molecule."),
+            ("Do you support custom fill or labelling?",
+             "Yes. Custom fill weights, salt forms, labelling and kit assembly are available from modest minimums, subject to a technical and documentation review."),
+        ],
+        "repair": [
+            ("What is a bioregulator peptide?",
+             "In this catalogue, the term describes short synthetic peptides studied in tissue-specific and cellular-research models. It is a research classification, not a therapeutic claim."),
+            ("Which pack sizes are available?",
+             "Most repair and bioregulator peptides are supplied as 10-vial kits from 2 mg to 50 mg per vial. Every listed size is aggregated on the molecule page with its own SKU."),
+            ("Do you provide batch documentation?",
+             "Yes. Each batch is released with a COA, HPLC chromatogram, MS identity and SDS. Third-party testing can be arranged before shipment."),
+            ("Are these products intended for human use?",
+             "No. They are supplied strictly for laboratory research and are not medicines, foods, cosmetics for retail sale or veterinary products."),
+        ],
+        "blend": [
+            ("What is inside GLOW and KLOW?",
+             "GLOW combines GHK-Cu, BPC-157 and TB-500. KLOW adds KPV to the same three components. Each component is independently synthesized and released."),
+            ("Can I order a custom blend?",
+             "Yes. We can quote custom ratios, component combinations and fill weights from modest minimums after a feasibility and compatibility review."),
+            ("How is the blend documented?",
+             "The kit ships with a component-level COA, HPLC data for each peptide and MS identity. Blend homogeneity and fill are stated on the batch record."),
+            ("Are blend kits ready for human use?",
+             "No. They are research materials for laboratory and formulation evaluation only, not finished pharmaceutical or cosmetic products."),
+        ],
+        "nad": [
+            ("Do you supply NAD+ and NMN in bulk?",
+             "Yes. NAD+ is listed in 100 mg, 500 mg and 1000 mg kits; NMN starts at 10 g and scales to 1 kg. Bulk packs are quoted per batch."),
+            ("What documentation is provided?",
+             "Each lot ships with a COA, HPLC assay, MS identity and SDS. Third-party testing and custom analytical panels are available on request."),
+            ("How are NAD+ and NMN shipped?",
+             "Standard express shipping is at ambient temperature. The solid material is stable in transit for normal 3–7 day delivery; no cold chain is required."),
+            ("Are these products for human consumption?",
+             "No. They are supplied for laboratory research only and are not medicines, foods or retail supplements."),
+        ],
+    }
+    for key, cat in CATEGORIES.items():
+        meta = CATEGORY_PAGES[key]
+        items = [p for p in PRODUCTS if p["cat"] == key]
+        cards = "".join(product_card(p) for p in items)
+        faqs = category_faqs[key]
+        others = "".join(
+            '<a class="btn btn-ghost" href="/categories/%s">%s</a>' % (CATEGORY_PAGES[k]["slug"], e(CATEGORIES[k]["short"]))
+            for k in CATEGORIES if k != key
+        )
+        body = f'''<section class="page-hero">
+  <div class="wrap">
+    {breadcrumb([("Home", "/"), ("Business", "/products/"), (meta["h1"], None)])}
+    <div class="eyebrow">{e(cat["short"])}</div>
+    <h1>{meta["h1"]}</h1>
+    <p>{meta["intro"]}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="/products/">All {len(PRODUCTS)} products</a>
+      <a class="btn btn-ghost" href="/contact#rfq">Request Quote</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Products</div>
+      <h2 class="section-title">{len(items)} molecules in this category.</h2>
+      <p class="section-sub">Every pack size is aggregated on one technical page with SKUs, MOQ, batch COA and current USD pricing.</p>
+    </div>
+    <div class="product-grid catalog-grid">{cards}</div>
+  </div>
+</section>
+
+<section class="section tight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    {faq_block(faqs, heading="Questions buyers ask first", eyebrow="Category FAQ", intro="Direct answers on use restrictions, documentation, pack sizes and shipping.")}
+    <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:26px">{others}<a class="btn btn-primary" href="/products/">All products</a></div>
+  </div>
+</section>
+
+{cta_band("Need a specification sheet or a bulk quote?", "Send the molecule, pack size and destination. We reply with pricing, COA and lead time within one business day.", primary=("Inquire", "/contact#rfq"))}
+'''
+        title = meta["h1"] + " | SR Biotek"
+        desc = meta["meta_desc"]
+        schema = [
+            {
+                "@type": "CollectionPage",
+                "@id": SITE + "/categories/" + meta["slug"] + "#webpage",
+                "url": SITE + "/categories/" + meta["slug"],
+                "name": title,
+                "description": desc,
+                "isPartOf": {"@id": SITE + "/#website"},
+                "mainEntity": {
+                    "@type": "ItemList",
+                    "numberOfItems": len(items),
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": i + 1, "url": p["url"], "name": p["full_name"]}
+                        for i, p in enumerate(items)
+                    ],
+                },
+                "inLanguage": "en",
+            },
+            faq_schema(faqs, SITE + "/categories/" + meta["slug"] + "#faq"),
+            breadcrumb_schema([("Home", "/"), ("Business", "/products/"), (meta["h1"], "/categories/" + meta["slug"])]),
+        ]
+        write("categories/" + meta["slug"] + ".html",
+              page(title, desc, "/categories/" + meta["slug"], body, schema, active="products",
+                   og_image="/assets/img/og/cat-" + key + ".png",
+                   keywords=", ".join([cat["label"], "bulk supplier", "research grade", "COA", "HPLC"])))
+
+
 def build_products_index():
     cards = "".join(product_card(p) for p in PRODUCTS)
     counts = {k: sum(1 for p in PRODUCTS if p["cat"] == k) for k in CATEGORIES}
@@ -557,7 +695,7 @@ def build_product(p):
     <div class="product-hero-grid">
       {product_visual_label(p)}
       <div class="product-intro">
-        <div class="eyebrow">{e(p["cat_label"])}</div>
+        <div class="eyebrow"><a href="/categories/{CATEGORY_PAGES[p['cat']]['slug']}">{e(p["cat_label"])}</a></div>
         <h1>{e(p["full_name"])}</h1>
         <p class="product-sub">{e(p["tagline"])}</p>
         {cbd_notice}
@@ -581,6 +719,7 @@ def build_product(p):
 {buy_bar}
 
 <div class="wrap">{summary_card(p)}</div>
+<div class="wrap">{verify_box(p)}</div>
 
 <section class="wrap">
   <div class="product-main">
@@ -627,7 +766,7 @@ def build_product(p):
         <p class="small muted" style="margin-top:10px">Prices are per {unit} in USD and exclude shipping, taxes and optional third-party testing. Custom fill weights, salt forms, labelling and kit assembly are available from modest minimums.</p>
 
         <h2 id="qc">Quality control &amp; documentation</h2>
-        <p>Each batch is released against the specification below. The COA reports the actual measured values for the lot, not catalogue targets. Third-party HPLC/MS testing and custom analytical panels can be arranged before shipment.</p>
+        <p>Each batch is released against the specification below. The COA reports the actual measured values for the lot, not catalogue targets. Third-party HPLC/MS testing and custom analytical panels can be arranged before shipment. <a href="/quality">How we release and document a batch →</a></p>
         <div class="table-wrap">
           <table class="data-table">
             <thead><tr><th>Test</th><th>Method</th><th>Specification</th></tr></thead>

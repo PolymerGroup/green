@@ -6,7 +6,7 @@ import re
 
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
-    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, PRODUCTS, BY_SLUG, NON_SPPS_SLUGS,
+    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, NON_SPPS_SLUGS,
 )
 
 WA_TEXT = "Hello%20SR%20Biotek%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
@@ -248,13 +248,15 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <meta name="description" content="{e(desc)}">
 {kw}
 <link rel="canonical" href="{e(canonical)}">
+<link rel="alternate" hreflang="en" href="{e(canonical)}">
+<link rel="alternate" hreflang="x-default" href="{e(canonical)}">
 <meta name="robots" content="{robots}">
 <meta name="theme-color" content="#0a3a52">
 <meta name="format-detection" content="telephone=no">
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261201c">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261201d">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title)}">
@@ -320,10 +322,10 @@ def header(active=""):
   <ul>
     <li><a href="/">Home</a></li>
     <li><a href="/products/">Business</a></li>
-    <li><a href="/products/?category=cosmetic">Cosmetic &amp; Anti-Aging</a></li>
-    <li><a href="/products/?category=repair">Repair &amp; Bioregulator</a></li>
-    <li><a href="/products/?category=blend">Blend Kits</a></li>
-    <li><a href="/products/?category=nad">NAD+ &amp; NMN</a></li>
+    <li><a href="/categories/cosmetic-actives">Cosmetic &amp; Anti-Aging</a></li>
+    <li><a href="/categories/repair-peptides">Repair &amp; Bioregulator</a></li>
+    <li><a href="/categories/blend-kits">Blend Kits</a></li>
+    <li><a href="/categories/nad-nmn">NAD+ &amp; NMN</a></li>
     <li><a href="/synthesis-stability">Synthesis &amp; Stability</a></li>
     <li><a href="/about">About</a></li>
     <li><a href="/impact-careers">Impact &amp; Careers</a></li>
@@ -370,7 +372,7 @@ def cart_drawer():
 
 def footer():
     cats = "".join(
-        '<li><a href="/products/?category=%s">%s</a></li>' % (k, e(v["short"]))
+        '<li><a href="/categories/%s">%s</a></li>' % (CATEGORY_PAGES[k]["slug"], e(v["short"]))
         for k, v in CATEGORIES.items()
     )
     return f'''</main>
@@ -396,6 +398,7 @@ def footer():
             <li><a href="/about">About SR Biotek</a></li>
             <li><a href="/impact-careers">Impact &amp; Careers</a></li>
             <li><a href="/synthesis-stability">Synthesis &amp; stability</a></li>
+            <li><a href="/quality">Quality &amp; documentation</a></li>
             <li><a href="/contact">Contact</a></li>
             <li><a href="/privacy">Privacy policy</a></li>
             <li><a href="/terms">Terms &amp; research-use policy</a></li>
@@ -425,7 +428,7 @@ def footer():
   </div>
 </footer>
 {cart_drawer()}
-<script src="/assets/js/main.js?v=20261201c" defer></script>
+<script src="/assets/js/main.js?v=20261201d" defer></script>
 </body>
 </html>'''
 
