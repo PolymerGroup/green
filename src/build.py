@@ -199,6 +199,11 @@ def build_home():
         <a class="btn btn-primary btn-lg" href="/products/">Browse Catalogue</a>
         <a class="btn btn-ghost btn-lg" href="/contact#rfq">Request Quote</a>
       </div>
+      <form class="hero-search" action="/products/" method="get" role="search">
+        <label class="sr-only" for="home-search">Search products</label>
+        <div class="search-box">{icon("search")}<input id="home-search" name="q" type="search" placeholder="Search products, CAS or application…" autocomplete="off"></div>
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
       <div class="hero-stats">
         <div class="hero-stat"><b>{len(PRODUCTS)}</b><span>molecules</span></div>
         <div class="hero-stat"><b>≥99%</b><span>HPLC purity</span></div>
@@ -363,6 +368,11 @@ def build_products_index():
     {breadcrumb([("Home", "/"), ("Products", None)])}
     <h1>Bulk research peptides, organised by what you are formulating.</h1>
     <p>{len(PRODUCTS)} molecules across cosmetic and anti-aging actives, tissue-repair and bioregulator peptides, GLOW/KLOW blends, and NAD+/NMN raw materials. Every size of a molecule is aggregated on one page, with SKUs, MOQ and a batch COA.</p>
+    <form class="hero-search" action="/products/" method="get" role="search">
+      <label class="sr-only" for="catalog-search">Search products</label>
+      <div class="search-box">{icon("search")}<input id="catalog-search" name="q" type="search" placeholder="Search name, CAS or application…" autocomplete="off"></div>
+      <button class="btn btn-primary" type="submit">Search</button>
+    </form>
   </div>
 </section>
 
@@ -370,7 +380,6 @@ def build_products_index():
   <div class="wrap">
     <div class="catalog-toolbar">
       <div class="filter-group" role="group" aria-label="Filter by research direction">{filters}</div>
-      <div class="search-box">{icon("search")}<input id="catalog-search" type="search" placeholder="Search name, CAS or application…" aria-label="Search products"></div>
       <div class="catalog-count" id="catalog-count"><b>{len(PRODUCTS)}</b> of {len(PRODUCTS)} products</div>
     </div>
     <div class="product-grid catalog-grid" id="catalog-grid">{cards}</div>

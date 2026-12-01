@@ -450,7 +450,10 @@
         if (e.key === 'Escape') { search.value = ''; apply(); }
       });
     }
-    var initial = new URLSearchParams(window.location.search).get('category');
+    var params = new URLSearchParams(window.location.search);
+    var initialQ = params.get('q');
+    if (initialQ && search) search.value = initialQ;
+    var initial = params.get('category');
     if (initial) {
       var target = buttons.filter(function (b) { return b.getAttribute('data-filter') === initial; })[0];
       if (target) target.click();

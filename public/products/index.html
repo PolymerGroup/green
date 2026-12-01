@@ -13,7 +13,7 @@
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261201b">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261201c">
 <meta property="og:site_name" content="SR Biotek">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Research Peptide &amp; Active Catalog | SR Biotek">
@@ -79,6 +79,11 @@
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><span aria-current="page">Products</span></nav>
     <h1>Bulk research peptides, organised by what you are formulating.</h1>
     <p>40 molecules across cosmetic and anti-aging actives, tissue-repair and bioregulator peptides, GLOW/KLOW blends, and NAD+/NMN raw materials. Every size of a molecule is aggregated on one page, with SKUs, MOQ and a batch COA.</p>
+    <form class="hero-search" action="/products/" method="get" role="search">
+      <label class="sr-only" for="catalog-search">Search products</label>
+      <div class="search-box"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="catalog-search" name="q" type="search" placeholder="Search name, CAS or application…" autocomplete="off"></div>
+      <button class="btn btn-primary" type="submit">Search</button>
+    </form>
   </div>
 </section>
 
@@ -86,7 +91,6 @@
   <div class="wrap">
     <div class="catalog-toolbar">
       <div class="filter-group" role="group" aria-label="Filter by research direction"><button class="filter-btn" data-filter="all" aria-pressed="true">All <span style="opacity:.6">40</span></button><button class="filter-btn" data-filter="cosmetic" aria-pressed="false">Cosmetic &amp; Anti-Aging <span style="opacity:.6">11</span></button><button class="filter-btn" data-filter="repair" aria-pressed="false">Repair &amp; Bioregulator <span style="opacity:.6">22</span></button><button class="filter-btn" data-filter="blend" aria-pressed="false">Blend Kits <span style="opacity:.6">3</span></button><button class="filter-btn" data-filter="nad" aria-pressed="false">NAD+ &amp; NMN <span style="opacity:.6">4</span></button></div>
-      <div class="search-box"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="catalog-search" type="search" placeholder="Search name, CAS or application…" aria-label="Search products"></div>
       <div class="catalog-count" id="catalog-count"><b>40</b> of 40 products</div>
     </div>
     <div class="product-grid catalog-grid" id="catalog-grid"><article class="pcard" data-cat="cosmetic" data-search="ghk-cu ghk-cu (copper tripeptide-1) 89030-95-5 cosmetic &amp; anti-aging 50 mg · 100 mg copper peptide collagen skin repair anti-aging cosmetic">
@@ -686,6 +690,6 @@
     <p class="cart-foot-note">The message is written for you — product, pack size, quantity and total are included.</p>
   </div>
 </aside>
-<script src="/assets/js/main.js?v=20261201b" defer></script>
+<script src="/assets/js/main.js?v=20261201c" defer></script>
 </body>
 </html>
