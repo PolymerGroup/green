@@ -14,6 +14,20 @@ Last updated: 2026-12-01
 - Minimum order: one 10-vial kit (peptides); 10 g (bulk NMN)
 - Documentation: batch COA, HPLC chromatogram, ESI-MS, SDS; third-party testing on request
 
+## Verified facts
+Last verified: 2026-12-01
+- Catalogue size: 40 molecules and 87 listed pack configurations (source: https://srbiotek.org/products/ and https://srbiotek.org/sitemap.xml).
+- Pricing: USD, per kit or per bulk pack; shipping, taxes and optional testing are quoted separately (source: https://srbiotek.org/products/).
+- Batch documentation: COA, HPLC chromatogram, ESI-MS identity and SDS travel with each lot; third-party testing is available on request (source: https://srbiotek.org/quality).
+- Shipping: ambient express for normal 3–7 day transit; no cold chain is required for the solid material (source: https://srbiotek.org/quality).
+- Use restriction: laboratory research and formulation evaluation only; not for human or veterinary use (source: https://srbiotek.org/terms).
+- Identity verification: each product page links to PubChem, CAS Common Chemistry and Google Scholar (source: https://srbiotek.org/quality).
+- Source pages: https://srbiotek.org/quality, https://srbiotek.org/products/ and https://srbiotek.org/terms.
+
+## Update log
+- 2026-12-01: added six specialty actives, refreshed public prices, added four category pages, the Quality & Documentation page and per-product identity sources.
+- 2026-11-27: rebranded to SR Biotek and migrated the canonical domain to srbiotek.org.
+
 ## Product catalogue
 
 ### Cosmetic & Anti-Aging Actives

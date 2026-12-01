@@ -262,6 +262,7 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canonical)}">
+<meta property="og:updated_time" content="{UPDATED}">
 <meta property="og:image" content="{e(image)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -500,28 +501,38 @@ def product_card(p):
 
 
 def generic_faqs(p):
+    cas = p["cas"]
+    cas_phrase = cas if cas.startswith(("Not ", "—")) else "CAS " + cas
     return [
-        ("What purity and documentation come with %s?" % p["name"],
-         "%s is released against the specification stated on its batch COA, with ESI-MS identity confirmation, "
-         "and ships with a batch-specific COA and SDS. The COA reports appearance, assay, water content and "
-         "identity; third-party HPLC/MS testing can be arranged on request." % p["name"]),
-        ("What is the MOQ and how does bulk pricing work?" % (),
-         "The minimum order is %s. Listed prices cover standard pack sizes in USD; pricing steps down at "
-         "10+ kits and 100+ kits. The final quotation confirms the pack size, freight and any documentation "
-         "or testing you require." % p["moq"]),
-        ("How is %s packaged and shipped?" % p["name"],
-         "Material ships in sealed, tamper-evident vials or bulk containers with desiccant; standard express "
-         "transit is at ambient temperature. The lyophilized form protects the active ingredient, so no cold "
-         "chain is required for normal 3–7 day delivery. We use DHL, FedEx or UPS with tracking."),
-        ("What are the lead time and payment terms?" % (),
-         "Stock items usually dispatch in 2–3 business days; bulk or custom fill/finish takes 10–15 business "
-         "days. We issue a proforma invoice and accept bank transfer, T/T and Wise, with terms for repeat "
-         "buyers reviewed case by case."),
+        ("What is the CAS number, formula and molecular weight of %s?" % p["name"],
+         "%s. Molecular formula: %s. Molecular weight: %s. Sequence or composition: %s. "
+         "These are the identifiers printed on the batch COA; they are not a statement of biological activity."
+         % (cas_phrase, p["mol"], p["mw"], p["seq"])),
+        ("What purity and analytical method are used for %s?" % p["name"],
+         "The catalogue specification is %s, with HPLC used for purity and ESI-MS used for identity. "
+         "The batch COA reports the measured value for the lot, the integration method and the observed "
+         "molecular ion; it does not substitute a catalogue target for a measured result." % p["purity"]),
+        ("How should %s be stored and handled?" % p["name"],
+         "Recommended storage is %s. The stated shelf life is %s. Equilibrate sealed material to room "
+         "temperature before opening, keep it desiccated and protected from light, and avoid repeated "
+         "temperature cycling. Use the batch-specific handling guidance for solutions." % (p["storage"], p["shelf"])),
+        ("What is the minimum order and available pack configuration for %s?" % p["name"],
+         "The minimum order is %s. Available catalogue configurations are %s, supplied per %s. "
+         "Custom fill weights, counter-ions, labelling and kit assembly can be quoted from modest minimums "
+         "after a technical review." % (p["moq"], p["spec_summary"], p["unit"])),
+        ("How is %s shipped, and what documentation is included?" % p["name"],
+         "Standard express shipping is at ambient temperature for normal 3–7 day transit; the solid form is "
+         "stable in transit and no cold chain is required. Each shipment includes a batch COA, HPLC "
+         "chromatogram, ESI-MS identity data and SDS, with DHL, FedEx or UPS tracking."),
+        ("Can I verify %s against a public record?" % p["name"],
+         "Yes. The Identity sources block on this page links to the PubChem record, the CAS Common Chemistry "
+         "search and a Google Scholar literature search for the molecule. Those records verify identity and "
+         "published research context; they are not an efficacy claim or a substitute for your own evaluation."),
     ]
 
 
 def all_faqs(p):
-    return generic_faqs(p)[:4] + list(p["faqs"])[:2]
+    return generic_faqs(p) + list(p["faqs"])[:2]
 
 
 def summary_card(p):

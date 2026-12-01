@@ -5,7 +5,7 @@ from pathlib import Path
 
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
-    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG,
+    EMAIL, UPDATED, UPDATED_HUMAN, PUBLISHED, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG,
 )
 from ui import e, money, icon, breadcrumb, cta_band, faq_block
 from build import (
@@ -114,6 +114,8 @@ def build_about():
             "url": SITE + "/about",
             "name": "About SR Biotek — Peptide & Ingredient Supplier",
             "description": clamp_desc("Bulk research peptides, cosmetic actives and NAD+/NMN from Seongnam, Korea. COA, HPLC and MS data with every batch. Request a quote."),
+            "datePublished": PUBLISHED,
+            "dateModified": UPDATED,
             "isPartOf": {"@id": SITE + "/#website"},
             "mainEntity": org_node(),
             "inLanguage": "en",
@@ -215,6 +217,8 @@ def build_impact():
             "url": SITE + "/impact-careers",
             "name": "Impact & Careers — SR Biotek",
             "description": clamp_desc("SR Biotek's commitments to corporate giving, research access, environmental responsibility, community and careers in Seongnam, Korea."),
+            "datePublished": PUBLISHED,
+            "dateModified": UPDATED,
             "isPartOf": {"@id": SITE + "/#website"},
             "mainEntity": org_node(),
             "inLanguage": "en",
@@ -311,6 +315,8 @@ def build_quality():
             "url": SITE + "/quality",
             "name": "Quality & Documentation | SR Biotek",
             "description": clamp_desc("How SR Biotek releases each batch: COA, HPLC, MS, SDS, release sequence and how buyers can verify a certificate."),
+            "datePublished": PUBLISHED,
+            "dateModified": UPDATED,
             "isPartOf": {"@id": SITE + "/#website"},
             "mainEntity": org_node(),
             "inLanguage": "en",
@@ -689,6 +695,20 @@ def build_llms():
         "- Minimum order: one 10-vial kit (peptides); 10 g (bulk NMN)",
         "- Documentation: batch COA, HPLC chromatogram, ESI-MS, SDS; third-party testing on request",
         "",
+        "## Verified facts",
+        f"Last verified: {UPDATED}",
+        f"- Catalogue size: 40 molecules and 87 listed pack configurations (source: {SITE}/products/ and {SITE}/sitemap.xml).",
+        f"- Pricing: USD, per kit or per bulk pack; shipping, taxes and optional testing are quoted separately (source: {SITE}/products/).",
+        f"- Batch documentation: COA, HPLC chromatogram, ESI-MS identity and SDS travel with each lot; third-party testing is available on request (source: {SITE}/quality).",
+        f"- Shipping: ambient express for normal 3–7 day transit; no cold chain is required for the solid material (source: {SITE}/quality).",
+        f"- Use restriction: laboratory research and formulation evaluation only; not for human or veterinary use (source: {SITE}/terms).",
+        f"- Identity verification: each product page links to PubChem, CAS Common Chemistry and Google Scholar (source: {SITE}/quality).",
+        f"- Source pages: {SITE}/quality, {SITE}/products/ and {SITE}/terms.",
+        "",
+        "## Update log",
+        f"- {UPDATED}: added six specialty actives, refreshed public prices, added four category pages, the Quality & Documentation page and per-product identity sources.",
+        "- 2026-11-27: rebranded to SR Biotek and migrated the canonical domain to srbiotek.org.",
+        "",
         "## Product catalogue",
     ]
     for key, cat in CATEGORIES.items():
@@ -731,6 +751,7 @@ def build_llms():
         "",
         f"Canonical: {SITE}  |  Updated: {UPDATED}",
         "Research use only. Not for human or veterinary use.",
+        "Source policy: product identity is linked to PubChem, CAS Common Chemistry and Google Scholar; batch claims are supported by the COA and HPLC/MS records described at /quality.",
         "",
     ]
     for p in PRODUCTS:

@@ -8,7 +8,7 @@ from urllib.parse import quote
 
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
-    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, DEFAULT_MOQ,
+    EMAIL, UPDATED, UPDATED_HUMAN, PUBLISHED, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, DEFAULT_MOQ,
     NON_SPPS_SLUGS,
 )
 from ui import (
@@ -67,6 +67,31 @@ def verify_box(p):
     <a href="{e(cas_search)}" target="_blank" rel="noopener">CAS Common Chemistry {icon("arrow-up")}</a>
     <a href="{e(scholar)}" target="_blank" rel="noopener">Literature search {icon("arrow-up")}</a>
   </div>
+</div>'''
+
+
+def series_context(p):
+    if p["cat"] != "repair":
+        return ""
+    related = [BY_SLUG[r] for r in p["related"] if r in BY_SLUG and BY_SLUG[r]["cat"] == "repair"]
+    if len(related) < 3:
+        related += [x for x in PRODUCTS if x["cat"] == "repair" and x["slug"] != p["slug"]
+                    and x["slug"] not in [r["slug"] for r in related]][:3 - len(related)]
+    rows = [p] + related[:3]
+    focus = p["research"][0][0] if p["research"] else "research use"
+    body_rows = "".join(
+        '<tr><td><a href="%s"><strong>%s</strong></a></td><td class="mono">%s</td><td>%s</td><td>%s</td></tr>'
+        % (e(x["path"]), e(x["name"]), e(x["seq"]), e(x["mw"]),
+           e(x["research"][0][0] if x["research"] else "Research use"))
+        for x in rows
+    )
+    return f'''<h2 id="series">Series context</h2>
+<p><strong>{e(p["name"])}</strong> is recorded as <span class="mono">{e(p["seq"])}</span> with a molecular weight of <strong>{e(p["mw"])}</strong>. Its primary research focus in this catalogue is <strong>{e(focus)}</strong>. The table below compares the sequence and molecular weight of this molecule with three related entries; those identifiers — not a generic “repair” label — are what distinguish the records.</p>
+<div class="table-wrap">
+  <table class="data-table">
+    <thead><tr><th>Molecule</th><th>Sequence / composition</th><th>Molecular weight</th><th>Primary research focus</th></tr></thead>
+    <tbody>{body_rows}</tbody>
+  </table>
 </div>'''
 
 
@@ -364,6 +389,8 @@ def build_home():
             "url": SITE + "/",
             "name": "Research Peptides & NAD+ Bulk Supplier | SR Biotek",
             "description": clamp_desc("Bulk research peptides and NAD+ precursors from Seongnam, Korea. ≥99% HPLC, MS verified, COA per batch, low MOQ, worldwide shipping. Request a quote."),
+            "datePublished": PUBLISHED,
+            "dateModified": UPDATED,
             "isPartOf": {"@id": SITE + "/#website"},
             "about": {"@id": SITE + "/#organization"},
             "primaryImageOfPage": SITE + "/assets/img/og/home.png",
@@ -474,6 +501,8 @@ def build_categories():
                 "url": SITE + "/categories/" + meta["slug"],
                 "name": title,
                 "description": desc,
+                "datePublished": PUBLISHED,
+                "dateModified": UPDATED,
                 "isPartOf": {"@id": SITE + "/#website"},
                 "mainEntity": {
                     "@type": "ItemList",
@@ -628,15 +657,15 @@ def build_product(p):
 </a>''' for r in p["related"] if r in BY_SLUG
     )
 
-    glance = (f'{p["name"]} is supplied by SR Biotek ({COMPANY}) as a {p["purity"]} {p["form"].lower()} '
-              f'in {p["spec_summary"]} packs, CAS {p["cas"]}. Each batch ships with a certificate of analysis '
-              f'and MS identity data. Listed from {money(p["price_from"])} per {p["unit"]}; MOQ {p["moq"]}; '
-              f'worldwide express shipping from Seongnam, Korea.')
+    cas_clause = "" if p["cas"].startswith(("Not ", "—")) else f', CAS {p["cas"]}'
+    glance = (f'{p["full_name"]}{cas_clause} is supplied by SR Biotec as a {p["purity"]} {p["form"].lower()} '
+              f'in {p["spec_summary"]} {p["unit"]}s. Listed from {money(p["price_from"])} per {p["unit"]}; '
+              f'MOQ {p["moq"]}. Each batch includes a COA, HPLC chromatogram and MS identity data.')
 
     if p["cat"] == "blend":
-        glance = (f'{p["name"]} is a fixed-ratio research blend supplied by SR Biotek ({COMPANY}): '
-                  f'{p["seq"]}. It is prepared from independently synthesized and purified components and '
-                  f'ships with a component-level COA and MS data. Listed from {money(p["price_from"])} per '
+        glance = (f'{p["name"]} is a fixed-ratio research blend supplied by SR Biotec ({COMPANY}): '
+                  f'{p["seq"]}. Each component is independently synthesized and released; the kit ships with '
+                  f'a component-level COA, HPLC data and MS identity. Listed from {money(p["price_from"])} per '
                   f'{p["unit"]}; MOQ {p["moq"]}.')
 
     synthetic = p["cat"] != "nad" and p["slug"] not in NON_SPPS_SLUGS
@@ -723,8 +752,10 @@ def build_product(p):
 
 <section class="wrap">
   <div class="product-main">
-      <div class="at-a-glance"><div class="label">At a glance · quotable summary</div><p>{e(glance)}</p></div>
+      <div class="at-a-glance" id="glance"><div class="label">At a glance · quotable summary</div><p>{e(glance)}</p></div>
+      <p class="small muted" style="margin-top:-6px">Published {PUBLISHED} · Last reviewed {UPDATED}</p>
       <div class="prose">
+        {series_context(p)}
         <h2 id="overview">Research overview</h2>
         {''.join('<p>' + e(x) + '</p>' for x in p["overview"])}
 
@@ -810,11 +841,26 @@ def build_product(p):
 
     schema = [
         {
+            "@type": "WebPage",
+            "@id": p["url"] + "#webpage",
+            "url": p["url"],
+            "name": product_title(p),
+            "description": p["meta_desc"],
+            "datePublished": PUBLISHED,
+            "dateModified": UPDATED,
+            "isPartOf": {"@id": SITE + "/#website"},
+            "mainEntity": {"@id": p["url"] + "#product"},
+            "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["#glance"]},
+            "inLanguage": "en",
+        },
+        {
             "@type": "Product",
             "@id": p["url"] + "#product",
             "name": p["full_name"],
             "sku": v0["sku"],
             "mpn": v0["sku"],
+            "datePublished": PUBLISHED,
+            "dateModified": UPDATED,
             "description": p["intro"],
             "image": [p["og_image"]],
             "url": p["url"],

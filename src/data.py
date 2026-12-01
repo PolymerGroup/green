@@ -17,6 +17,7 @@ WHATSAPP = "https://wa.me/8615866781826"
 EMAIL = "info@srbiotek.org"
 UPDATED = "2026-12-01"
 UPDATED_HUMAN = "1 December 2026"
+PUBLISHED = "2026-11-27"
 
 CATEGORIES = {
     "cosmetic": {

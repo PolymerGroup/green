@@ -2,6 +2,7 @@
 
 Canonical: https://srbiotek.org  |  Updated: 2026-12-01
 Research use only. Not for human or veterinary use.
+Source policy: product identity is linked to PubChem, CAS Common Chemistry and Google Scholar; batch claims are supported by the COA and HPLC/MS records described at /quality.
 
 ## GHK-Cu (Copper Tripeptide-1)
 URL: https://srbiotek.org/products/ghk-cu
