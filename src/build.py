@@ -690,9 +690,11 @@ def build_product(p):
       </div>
       <div class="buy-bar-grid">
         <div class="buy-field buy-field-variant">
-          <label for="variant-select">Pack size</label>
+          <div class="buy-label-row">
+            <label for="variant-select">Pack size</label>
+            <div class="buy-sku">SKU <b id="buy-sku">{e(v0["sku"])}</b> · {e(p["purity"])}</div>
+          </div>
           <select id="variant-select">{options}</select>
-          <div class="buy-sku">SKU <b id="buy-sku">{e(v0["sku"])}</b> · {e(p["purity"])}</div>
         </div>
         <div class="buy-field buy-field-qty">
           <label for="buy-qty">Quantity</label>
