@@ -6,7 +6,7 @@ import re
 
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
-    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, PRODUCTS, BY_SLUG,
+    EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, PRODUCTS, BY_SLUG, NON_SPPS_SLUGS,
 )
 
 WA_TEXT = "Hello%20SR%20Biotek%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
@@ -527,7 +527,7 @@ def all_faqs(p):
 
 def summary_card(p):
     synth = p["form"]
-    if p["cat"] != "nad" and p["slug"] not in ("glutathione", "thymalin"):
+    if p["cat"] != "nad" and p["slug"] not in NON_SPPS_SLUGS:
         synth = "SPPS; " + p["form"]
     rows = [
         ("Product name", p["full_name"]),

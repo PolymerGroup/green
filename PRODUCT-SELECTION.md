@@ -4,7 +4,9 @@ Source workbook: `多肽产品价格汇总_USD.xlsx` (sheets: 汇总表(USD), �
 
 Filter: cosmetic/skincare, anti-aging, tissue or cellular repair, bioregulator, and NAD+/NMN raw materials. Non-target categories (metabolic/GLP-1, growth hormone, reproductive, injectable vitamins, fillers, sexual health, etc.) were excluded.
 
-**Result:** 34 molecules, 69 aggregated pack sizes, 4 research directions.
+**Result:** 40 molecules, 87 aggregated pack sizes, 4 research directions.
+
+> 2026-12-01 update: added TMG, ergothioneine, R-lipoic acid, curcumin, CoQ10 and CBD isolate. Public prices for the original 69 variants were adjusted by ±1–3 USD.
 
 | # | Product | Direction | Pack sizes aggregated | CAS | MW |
 |---|---|---|---|---|---|

@@ -279,7 +279,7 @@ def make_home():
     d.text((72, y), "Cosmetic, repair, GLOW/KLOW blends and NAD+/NMN.", font=font(F_REG, 20), fill=(174, 203, 209))
     d.text((72, y + 30), "≥99% HPLC · MS verified · COA per batch · worldwide.", font=font(F_REG, 20), fill=(174, 203, 209))
     draw_vial(canvas, 900, 120, 200, 400, "GHK-Cu", "50 mg · 10 vials", (47, 111, 158))
-    footer_line(canvas, ["34 MOLECULES", "COA + SDS", "MOQ 1 KIT"])
+    footer_line(canvas, [f"{len(PRODUCTS)} MOLECULES", "COA + SDS", "MOQ 1 KIT"])
     canvas.convert("RGB").save(OG / "home.png", "PNG", optimize=True)
 
 
@@ -337,7 +337,7 @@ def main():
     make_generic(
         "products.png",
         "THE CATALOGUE",
-        "34 research molecules. One documentation standard.",
+        f"{len(PRODUCTS)} research molecules. One documentation standard.",
         "Cosmetic actives, repair peptides, GLOW & KLOW blends, and NAD+/NMN.",
         ["HPLC ≥99%", "MS VERIFIED", "COA PER BATCH"],
         vial=("BPC-157", "10 mg · 10 vials", (207, 233, 228)),

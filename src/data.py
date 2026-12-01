@@ -15,14 +15,14 @@ PHONE = "+86 15866781826"
 PHONE_TEL = "+8615866781826"
 WHATSAPP = "https://wa.me/8615866781826"
 EMAIL = "info@srbiotek.org"
-UPDATED = "2026-11-27"
-UPDATED_HUMAN = "27 November 2026"
+UPDATED = "2026-12-01"
+UPDATED_HUMAN = "1 December 2026"
 
 CATEGORIES = {
     "cosmetic": {
-        "label": "Cosmetic & Anti-Aging Peptides",
+        "label": "Cosmetic & Anti-Aging Actives",
         "short": "Cosmetic & Anti-Aging",
-        "desc": "Copper peptides, expression-line peptides and matrix peptides for skin, scalp and formulation research.",
+        "desc": "Copper peptides, expression-line peptides, antioxidants and small-molecule actives for skin, scalp and formulation research.",
         "icon": "spark",
     },
     "repair": {
@@ -51,6 +51,10 @@ DEFAULT_APPEARANCE = "White to off-white powder"
 DEFAULT_STORAGE = "-20 °C, desiccated, protected from light"
 DEFAULT_SHELF = "24 months at -20 °C"
 DEFAULT_MOQ = "1 kit (10 vials)"
+NON_SPPS_SLUGS = {
+    "glutathione", "thymalin", "tmg", "ergothioneine", "r-lipoic-acid",
+    "curcumin", "coq10", "cbd",
+}
 
 
 def V(label, sku):
@@ -1783,6 +1787,289 @@ PRODUCTS = [
         tags=["5-Amino-1MQ", "NNMT", "metabolism", "adipocyte", "NAD+"],
         meta_desc="Bulk 5-Amino-1MQ (NNMT inhibitor), CAS 42464-96-0, ≥99% HPLC. 5/10/50 mg kits, COA and MS verification. Request a quote.",
     ),
+    P(
+        slug="tmg",
+        name="TMG",
+        full_name="TMG (Trimethylglycine)",
+        title_name="TMG",
+        cat="cosmetic",
+        cas="107-43-7",
+        seq="Trimethylglycine (betaine)",
+        mol="C5H11NO2",
+        mw="117.15 Da",
+        purity="≥99% (HPLC)",
+        form="Crystalline powder",
+        appearance="White crystalline powder",
+        moq="100 g",
+        tagline="A methyl-donor osmolyte for methylation, hydration and formulation research.",
+        intro="TMG (trimethylglycine), also known as betaine anhydrous, is a naturally occurring osmolyte and methyl donor. It is supplied as a high-purity crystalline powder for cosmetic formulation, methylation and cellular-osmolyte research.",
+        overview=[
+            "TMG is a zwitterionic osmolyte that accumulates in cells exposed to osmotic stress. In formulation research it is studied as a humectant and skin-conditioning agent; in biochemical research it is used as a methyl-group donor in the methionine cycle.",
+            "SR Biotek supplies the anhydrous form with HPLC assay, moisture data and batch-specific COA. The powder is highly water-soluble and is typically used in aqueous gels, serums and electrolyte systems.",
+        ],
+        synthesis=("TMG is produced by reductive methylation of glycine or by isolation from sugar-beet molasses, "
+                   "then purified and dried. Each lot is assayed by HPLC and checked for moisture, chloride content "
+                   "and residual solvents."),
+        handling=("Store sealed at -20 °C, desiccated and protected from light. Equilibrate to room temperature "
+                  "before opening to avoid condensation. Aqueous stocks should be filtered and used promptly."),
+        formulation=("TMG is highly water-soluble and compatible with most aqueous cosmetic systems. It is used as a "
+                     "humectant and osmolyte; confirm the final electrolyte balance and preservative compatibility in "
+                     "your own formulation."),
+        applications=["Hydrating serums", "Osmolyte research", "Methylation studies", "Aqueous gels"],
+        research=[
+            ("Methyl donation", "TMG donates a methyl group to homocysteine in the methionine cycle, regenerating methionine and SAM."),
+            ("Cellular osmolyte", "Studied for its role in cell-volume regulation and protection against osmotic stress."),
+            ("Formulation hydration", "Used as a humectant and skin-conditioning agent in aqueous cosmetic systems."),
+            ("Homocysteine research", "Investigated as a methyl-donor intervention in biochemical and metabolic models."),
+        ],
+        risks=[
+            ("Hygroscopicity", "medium", "The anhydrous powder picks up moisture; keep sealed with desiccant and minimise open time."),
+            ("Deliquescence", "medium", "At high humidity the powder can become sticky. Weigh in a low-humidity environment."),
+            ("Chloride content", "low", "Betaine hydrochloride is a different salt. Confirm the anhydrous grade and chloride specification on the COA."),
+        ],
+        faqs=[
+            ("Is this betaine anhydrous or betaine HCl?", "This is the anhydrous free-base form (trimethylglycine), not betaine hydrochloride. The COA reports the salt form and chloride content."),
+            ("Is TMG the same as betaine?", "Yes. TMG and betaine anhydrous refer to the same molecule, trimethylglycine. Betaine HCl is the hydrochloride salt."),
+        ],
+        related=["nad-plus", "glutathione", "nmn"],
+        tags=["TMG", "trimethylglycine", "betaine", "methyl donor", "osmolyte", "cosmetic"],
+        meta_desc="Bulk TMG (trimethylglycine/betaine anhydrous), CAS 107-43-7, ≥99% HPLC. 100 g–1 kg packs, COA and worldwide shipping. Request a quote.",
+    ),
+    P(
+        slug="ergothioneine",
+        name="Ergothioneine",
+        full_name="L-Ergothioneine",
+        title_name="Ergothioneine",
+        cat="cosmetic",
+        cas="497-30-3",
+        seq="L-Ergothioneine",
+        mol="C9H15N3O2S",
+        mw="229.30 Da",
+        purity="≥99% (HPLC)",
+        form="Crystalline powder",
+        appearance="White to off-white powder",
+        moq="10 g",
+        tagline="A sulfur-containing antioxidant for skin, redox and formulation research.",
+        intro="L-Ergothioneine is a naturally occurring sulfur-containing amino acid with antioxidant properties. It is supplied as a high-purity powder for cosmetic, redox-biology and formulation research.",
+        overview=[
+            "Ergothioneine is accumulated by cells through the OCTN1 transporter and is studied for its ability to scavenge reactive oxygen species without participating in redox cycling. Its stability and low toxicity make it a candidate active in skin-care and preservation research.",
+            "SR Biotek supplies the L-form with HPLC assay and identity data. The powder is water-soluble and is typically evaluated in aqueous serums, essences and antioxidant blends.",
+        ],
+        synthesis=("Ergothioneine is produced by fermentation or controlled chemical synthesis, then purified by "
+                   "chromatography and dried. Each lot is assayed by HPLC and checked for identity, moisture and "
+                   "residual solvents."),
+        handling=("Store sealed at -20 °C, desiccated and protected from light. Protect aqueous stocks from prolonged "
+                  "air exposure; prepare fresh solutions for bench work."),
+        formulation=("Ergothioneine is water-soluble and can be evaluated in aqueous serums and essences. Confirm "
+                     "compatibility with preservatives, chelators and pH targets in your own formulation."),
+        applications=["Antioxidant serums", "Skin-care essences", "Redox research", "Formulation stability"],
+        research=[
+            ("Antioxidant activity", "Studied as a scavenger of reactive oxygen species and singlet oxygen in cellular and formulation models."),
+            ("Skin-cell research", "Evaluated for oxidative-stress protection in keratinocyte and fibroblast models."),
+            ("Mitochondrial protection", "Investigated for its accumulation in cells and effects on mitochondrial oxidative stress."),
+            ("Formulation stability", "Used as an antioxidant candidate in aqueous cosmetic systems; compatibility with preservatives should be tested."),
+        ],
+        risks=[
+            ("Oxidation", "medium", "Aqueous solutions can oxidise under light and air. Use opaque packaging and minimise dissolved oxygen."),
+            ("Hygroscopicity", "medium", "The powder picks up moisture; store with desiccant and equilibrate before weighing."),
+            ("Metal interactions", "low", "Avoid prolonged contact with transition-metal equipment that can promote oxidation."),
+        ],
+        faqs=[
+            ("Is this natural or fermented ergothioneine?", "The material is produced by fermentation or controlled synthesis and purified to ≥99% HPLC. The COA states the production route for the batch."),
+            ("Is ergothioneine water-soluble?", "Yes. It is water-soluble and is typically evaluated in aqueous serum or essence formats. Confirm the final pH and preservative system."),
+        ],
+        related=["glutathione", "ghk-cu", "curcumin"],
+        tags=["ergothioneine", "EGT", "antioxidant", "amino acid", "cosmetic"],
+        meta_desc="Bulk L-ergothioneine, CAS 497-30-3, ≥99% HPLC. 10 g–100 g packs, COA and MS verification, worldwide shipping. Request a quote.",
+    ),
+    P(
+        slug="r-lipoic-acid",
+        name="R-Lipoic Acid",
+        full_name="R-(+)-α-Lipoic Acid",
+        title_name="R-Lipoic Acid",
+        cat="cosmetic",
+        cas="1200-22-2",
+        seq="R-(+)-α-Lipoic acid",
+        mol="C8H14O2S2",
+        mw="206.33 Da",
+        purity="≥95% (HPLC)",
+        form="Crystalline powder",
+        appearance="Pale yellow powder",
+        moq="10 g",
+        tagline="The R-enantiomer of lipoic acid for antioxidant and formulation research.",
+        intro="R-(+)-α-Lipoic acid is the naturally occurring enantiomer of lipoic acid, a sulfur-containing antioxidant and cofactor. It is supplied as a high-purity powder for cosmetic, redox and formulation research.",
+        overview=[
+            "Lipoic acid exists as R- and S-enantiomers; the R-form is the naturally occurring configuration and is studied for its antioxidant and metal-chelating properties. It is used in cosmetic research for redox protection and formulation stability.",
+            "SR Biotek supplies the R-enantiomer with chiral HPLC or optical-rotation data where required. The powder is light- and heat-sensitive and should be handled under controlled conditions.",
+        ],
+        synthesis=("R-lipoic acid is produced by chiral synthesis or enantioselective resolution, then purified by "
+                   "crystallisation and chromatography. Each lot is assayed for chemical purity and enantiomeric excess."),
+        handling=("Store sealed at -20 °C, protected from light and moisture. Avoid prolonged heating. Prepare "
+                  "solutions fresh and protect them from air and light."),
+        formulation=("R-lipoic acid is oil- and ethanol-soluble and only sparingly water-soluble. It is evaluated in "
+                     "anhydrous or emulsion systems; confirm compatibility with the base and packaging."),
+        applications=["Antioxidant serums", "Emulsion research", "Redox studies", "Formulation stability"],
+        research=[
+            ("Antioxidant activity", "Studied as a thiol antioxidant and regenerator of oxidised vitamin C and glutathione."),
+            ("Metal chelation", "Investigated for its ability to chelate transition metals relevant to oxidative stress."),
+            ("Enantiomer research", "The R-form is compared with the racemate in cell and formulation models."),
+            ("Formulation stability", "Evaluated in emulsions and anhydrous systems for colour, odour and potency retention."),
+        ],
+        risks=[
+            ("Light sensitivity", "high", "The powder and solutions degrade under light. Use opaque packaging and amber glass."),
+            ("Heat sensitivity", "medium", "Avoid prolonged heating during processing; add to the cool-down phase where possible."),
+            ("Polymerisation", "medium", "Lipoic acid can polymerise in the presence of heat, light and trace metals. Use chelators and inert handling."),
+        ],
+        faqs=[
+            ("Is this R-lipoic acid or racemic lipoic acid?", "This is the R-(+)-enantiomer, CAS 1200-22-2. Racemic lipoic acid is CAS 1077-28-7 and is a different specification."),
+            ("Is R-lipoic acid water-soluble?", "It is only sparingly soluble in water but soluble in ethanol and oils. It is usually evaluated in emulsion or anhydrous systems."),
+        ],
+        related=["glutathione", "coq10", "curcumin"],
+        tags=["R-lipoic acid", "alpha-lipoic acid", "antioxidant", "chiral", "cosmetic"],
+        meta_desc="Bulk R-(+)-α-lipoic acid, CAS 1200-22-2, ≥95% HPLC. 10 g–100 g packs with COA and optical data. Request a quote.",
+    ),
+    P(
+        slug="curcumin",
+        name="Curcumin",
+        full_name="Curcumin (95%)",
+        title_name="Curcumin",
+        cat="cosmetic",
+        cas="458-37-7",
+        seq="Curcumin (diferuloylmethane)",
+        mol="C21H20O6",
+        mw="368.38 Da",
+        purity="≥95% (HPLC)",
+        form="Fine powder",
+        appearance="Orange-yellow powder",
+        moq="100 g",
+        tagline="A plant-derived polyphenol for antioxidant, pigmentation and formulation research.",
+        intro="Curcumin is a yellow polyphenol obtained from turmeric (Curcuma longa). It is supplied as a high-purity extract for cosmetic, antioxidant and formulation research.",
+        overview=[
+            "Curcumin is studied for its antioxidant and anti-inflammatory signalling activity in cell and tissue models. In cosmetic research it is used as a colourant, antioxidant candidate and pigmentation-pathway tool.",
+            "The 95% extract is standardised by HPLC. Curcumin has low aqueous solubility and is light-sensitive, so formulation work usually starts with an oil, ethanol or solubilised system.",
+        ],
+        synthesis=("Curcumin is extracted from turmeric rhizomes, purified and standardised to ≥95% curcuminoids "
+                   "by HPLC. Each lot is checked for curcuminoid profile, moisture and residual solvents."),
+        handling=("Store sealed at -20 °C, protected from light and moisture. Weigh in a low-humidity environment. "
+                  "Prepare solutions fresh and protect them from light."),
+        formulation=("Curcumin is oil- and ethanol-soluble with low water solubility. Evaluate it in emulsions, "
+                     "anhydrous systems or solubilised formats, and confirm colour and pH stability."),
+        applications=["Antioxidant serums", "Colour cosmetics", "Emulsion research", "Pigmentation studies"],
+        research=[
+            ("Antioxidant signalling", "Studied for modulation of Nrf2 and other redox-sensitive pathways in cell models."),
+            ("Pigmentation research", "Investigated for effects on tyrosinase and melanin synthesis in skin models."),
+            ("Formulation colour", "Used as a natural yellow colorant and antioxidant in cosmetic systems."),
+            ("Solubility enhancement", "Frequently evaluated with solubilisers, emulsions or lipid carriers to improve dispersion."),
+        ],
+        risks=[
+            ("Light sensitivity", "high", "Curcumin degrades rapidly in light. Use opaque packaging and protect process streams."),
+            ("Low aqueous solubility", "high", "The powder is poorly water-soluble; use an oil, ethanol or solubilised system."),
+            ("pH-dependent colour", "medium", "Colour and stability change with pH. Confirm the target pH and packaging compatibility."),
+        ],
+        faqs=[
+            ("Is this 95% curcumin or a turmeric powder?", "This is a standardised extract with ≥95% curcuminoids by HPLC, not a whole turmeric powder. The COA reports the curcuminoid profile."),
+            ("How do I incorporate curcumin into a serum?", "Curcumin is not freely water-soluble. Use a solubiliser, emulsion or ethanol-containing system and confirm stability in your own base."),
+        ],
+        related=["r-lipoic-acid", "coq10", "ergothioneine"],
+        tags=["curcumin", "turmeric", "polyphenol", "antioxidant", "cosmetic"],
+        meta_desc="Bulk curcumin extract 95%, CAS 458-37-7, ≥95% curcuminoids by HPLC. 100 g–1 kg packs, COA, worldwide shipping. Request a quote.",
+    ),
+    P(
+        slug="coq10",
+        name="CoQ10",
+        full_name="Coenzyme Q10 (Ubiquinone)",
+        title_name="CoQ10",
+        cat="cosmetic",
+        cas="303-98-0",
+        seq="Coenzyme Q10 (ubiquinone)",
+        mol="C59H90O4",
+        mw="863.34 Da",
+        purity="≥98% (HPLC)",
+        form="Crystalline powder",
+        appearance="Yellow to orange powder",
+        moq="100 g",
+        tagline="The mitochondrial quinone for antioxidant, energy and formulation research.",
+        intro="Coenzyme Q10 (ubiquinone) is a lipid-soluble quinone that participates in mitochondrial electron transport and acts as an antioxidant. It is supplied as a high-purity crystalline powder for cosmetic and cellular-energy research.",
+        overview=[
+            "CoQ10 shuttles electrons between respiratory complexes I/II and III in the mitochondrial inner membrane. In its reduced form (ubiquinol) it also acts as a lipid-phase antioxidant.",
+            "The material is supplied as ubiquinone, the oxidised form, with HPLC assay. It is oil-soluble and is typically evaluated in emulsions, anhydrous systems and lipid carriers.",
+        ],
+        synthesis=("CoQ10 is produced by fermentation or semi-synthesis, then purified by chromatography and "
+                   "crystallisation. Each lot is assayed by HPLC and checked for identity, moisture and residual solvents."),
+        handling=("Store sealed at -20 °C, protected from light. The powder is stable but light-sensitive; "
+                  "equilibrate before opening and avoid repeated warming."),
+        formulation=("CoQ10 is lipid-soluble and practically insoluble in water. Evaluate it in emulsions, "
+                     "anhydrous systems or lipid carriers, and confirm compatibility with the oil phase."),
+        applications=["Antioxidant emulsions", "Lipid carriers", "Energy research", "Anhydrous serums"],
+        research=[
+            ("Mitochondrial electron transport", "Studied as an electron carrier between respiratory complexes I/II and III."),
+            ("Lipid antioxidant", "The reduced form (ubiquinol) is investigated as a membrane-phase antioxidant."),
+            ("Skin formulation", "Used in emulsions and lipid carriers for antioxidant and skin-conditioning research."),
+            ("Stability research", "Evaluated for photodegradation, crystallisation and compatibility with oil phases."),
+        ],
+        risks=[
+            ("Light sensitivity", "high", "CoQ10 degrades under light. Use opaque packaging and protect process streams."),
+            ("Heat sensitivity", "medium", "Avoid prolonged high-temperature exposure during formulation."),
+            ("Crystallisation", "medium", "The powder can crystallise in oil systems on storage; confirm the carrier and cooling profile."),
+        ],
+        faqs=[
+            ("Is this ubiquinone or ubiquinol?", "This is ubiquinone, the oxidised form of CoQ10. Ubiquinol is the reduced form and is a different specification."),
+            ("Is CoQ10 water-soluble?", "No. CoQ10 is lipid-soluble and practically insoluble in water. It is usually evaluated in emulsions or lipid carriers."),
+        ],
+        related=["r-lipoic-acid", "curcumin", "nad-plus"],
+        tags=["CoQ10", "coenzyme Q10", "ubiquinone", "antioxidant", "mitochondria", "cosmetic"],
+        meta_desc="Bulk coenzyme Q10 (ubiquinone), CAS 303-98-0, ≥98% HPLC. 100 g–1 kg packs with COA and MS verification. Request a quote.",
+    ),
+    P(
+        slug="cbd",
+        name="CBD",
+        full_name="CBD Isolate (Cannabidiol)",
+        title_name="CBD",
+        cat="cosmetic",
+        cas="13956-29-1",
+        seq="Cannabidiol",
+        mol="C21H30O2",
+        mw="314.46 Da",
+        purity="≥99% (HPLC)",
+        form="Crystalline powder",
+        appearance="White to off-white crystalline powder",
+        moq="10 g",
+        note=("CBD is regulated differently in every jurisdiction. This material is supplied for laboratory "
+              "research only; buyers must confirm import, licensing and research-use requirements before ordering. "
+              "We do not ship to destinations where CBD is prohibited."),
+        tagline="A phytocannabinoid for receptor, formulation and analytical research.",
+        intro="Cannabidiol (CBD) is a phytocannabinoid studied for its interactions with CB1/CB2 receptors and other targets. It is supplied as a high-purity isolate for laboratory and formulation research only.",
+        overview=[
+            "CBD is a non-psychoactive phytocannabinoid. Research interest centres on its interactions with the endocannabinoid system, TRP channels and other targets, as well as its formulation and analytical behaviour.",
+            "SR Biotek supplies a ≥99% isolate with HPLC assay and a cannabinoid profile. CBD is regulated differently across jurisdictions; buyers are responsible for confirming that import and research use are lawful.",
+        ],
+        synthesis=("CBD is extracted from hemp or produced by controlled synthesis, then purified by chromatography "
+                   "and crystallisation. Each lot is assayed by HPLC for cannabinoid profile, residual solvents and "
+                   "moisture."),
+        handling=("Store sealed at -20 °C, protected from light and moisture. Equilibrate before opening. "
+                  "Prepare solutions fresh and protect them from light and air."),
+        formulation=("CBD is oil- and ethanol-soluble and practically insoluble in water. Evaluate it in anhydrous "
+                     "systems, emulsions or lipid carriers, and confirm the regulatory status of the final product."),
+        applications=["Receptor research", "Formulation studies", "Analytical methods", "Lipid systems"],
+        research=[
+            ("CB1/CB2 pharmacology", "Studied for interactions with cannabinoid receptors and downstream signalling."),
+            ("TRP channel research", "Investigated for activity at TRPV1 and related ion channels."),
+            ("Formulation behaviour", "Evaluated for solubility, crystallisation and stability in lipid and emulsion systems."),
+            ("Analytical methods", "Used as a reference material for HPLC, LC-MS and cannabinoid-profile methods."),
+        ],
+        risks=[
+            ("Regulatory status", "high", "CBD is controlled or restricted in many jurisdictions. Confirm import, licensing and research-use requirements before ordering."),
+            ("Light sensitivity", "medium", "Protect the powder and solutions from light; use opaque packaging."),
+            ("Low aqueous solubility", "medium", "CBD is practically insoluble in water; use an oil, ethanol or solubilised system."),
+        ],
+        faqs=[
+            ("Is this CBD isolate THC-free?", "The isolate is ≥99% CBD by HPLC and the COA reports the cannabinoid profile. Confirm the THC limit required by your jurisdiction and application."),
+            ("Is CBD legal in my country?", "CBD is regulated differently in every country. We supply it for laboratory research only; buyers must confirm import, licensing and research-use requirements."),
+        ],
+        related=["curcumin", "coq10", "glutathione"],
+        tags=["CBD", "cannabidiol", "phytocannabinoid", "CB1", "CB2", "research use only"],
+        meta_desc="Research-grade CBD isolate, CAS 13956-29-1, ≥99% HPLC. Jurisdiction restrictions apply; buyers confirm import and research licensing. 10 g–1 kg.",
+    ),
 ]
 
 
@@ -1825,6 +2112,12 @@ VARIANTS = {
     "nmn": [V("10 g", "VVR-NMN-10G"), V("50 g", "VVR-NMN-50G"), V("100 g", "VVR-NMN-100G"), V("1 kg", "VVR-NMN-1KG")],
     "aicar": [V("50 mg" + KIT, "VVR-AIC-50"), V("100 mg" + KIT, "VVR-AIC-100")],
     "5-amino-1mq": [V("5 mg" + KIT, "VVR-5MQ-5"), V("10 mg" + KIT, "VVR-5MQ-10"), V("50 mg" + KIT, "VVR-5MQ-50")],
+    "tmg": [V("100 g", "VVR-TMG-100"), V("500 g", "VVR-TMG-500"), V("1 kg", "VVR-TMG-1KG")],
+    "ergothioneine": [V("10 g", "VVR-EGT-10"), V("50 g", "VVR-EGT-50"), V("100 g", "VVR-EGT-100")],
+    "r-lipoic-acid": [V("10 g", "VVR-RLA-10"), V("50 g", "VVR-RLA-50"), V("100 g", "VVR-RLA-100")],
+    "curcumin": [V("100 g", "VVR-CUR-100"), V("500 g", "VVR-CUR-500"), V("1 kg", "VVR-CUR-1KG")],
+    "coq10": [V("100 g", "VVR-COQ-100"), V("500 g", "VVR-COQ-500"), V("1 kg", "VVR-COQ-1KG")],
+    "cbd": [V("10 g", "VVR-CBD-10"), V("100 g", "VVR-CBD-100"), V("1 kg", "VVR-CBD-1KG")],
 }
 
 BY_SLUG = {p["slug"]: p for p in PRODUCTS}
@@ -1841,7 +2134,7 @@ for p in PRODUCTS:
     if p["slug"] in ("ghk-cu", "bpc-157", "glow", "klow", "nad-plus", "nmn", "snap-8", "tb-500", "epithalon"):
         p["featured_rank"] = 1
 
-assert len(PRODUCTS) == 34
+assert len(PRODUCTS) == 40
 assert all(p["variants"] for p in PRODUCTS)
 
 # ---------------------------------------------------------------------------
@@ -1850,79 +2143,99 @@ assert all(p["variants"] for p in PRODUCTS)
 # this repository.
 # ---------------------------------------------------------------------------
 PUBLIC_PRICES = {
-    "VVR-5MQ-10": 34.83,
-    "VVR-5MQ-5": 29.68,
-    "VVR-5MQ-50": 179.85,
-    "VVR-AHK-100": 122.33,
-    "VVR-AHK-50": 88.63,
-    "VVR-AIC-100": 107.95,
-    "VVR-AIC-50": 62.68,
-    "VVR-ARA-10": 98.55,
-    "VVR-ARA-16": 133.18,
-    "VVR-ARA-40": 350.00,
-    "VVR-BPC-10": 62.68,
-    "VVR-BPC-2": 33.85,
-    "VVR-BPC-20": 200.00,
-    "VVR-BPC-5": 44.40,
-    "VVR-BTB-10": 124.73,
-    "VVR-BTB-20": 234.15,
-    "VVR-BTB-30": 366.65,
-    "VVR-CAR-20": 127.10,
-    "VVR-CAT-20": 132.30,
-    "VVR-COR-20": 132.30,
-    "VVR-CRY-20": 88.35,
-    "VVR-EPI-10": 56.58,
-    "VVR-EPI-50": 183.68,
-    "VVR-FOX-10": 557.10,
-    "VVR-FOX-2": 132.30,
-    "VVR-GHK-100": 37.55,
-    "VVR-GHK-50": 33.08,
-    "VVR-GLW-70": 253.30,
-    "VVR-GSH-1500": 45.28,
-    "VVR-GSH-400": 26.98,
-    "VVR-GSH-600": 19.85,
-    "VVR-HUM-10": 360.38,
-    "VVR-KLW-80": 365.60,
-    "VVR-KPV-10": 62.68,
-    "VVR-KPV-5": 47.00,
-    "VVR-LIV-20": 132.30,
-    "VVR-LL37-10ML": 500.00,
-    "VVR-LL37-5": 131.35,
-    "VVR-LL37-5ML": 315.00,
-    "VVR-MOT-10": 93.15,
-    "VVR-MOT-15": 147.98,
-    "VVR-MOT-20": 169.75,
-    "VVR-MOT-40": 328.18,
-    "VVR-MTX-10": 52.23,
-    "VVR-NAD-100": 35.70,
-    "VVR-NAD-1000": 75.20,
-    "VVR-NAD-500": 56.05,
-    "VVR-NMN-100G": 500.00,
-    "VVR-NMN-10G": 75.00,
-    "VVR-NMN-1KG": 3750.00,
-    "VVR-NMN-50G": 300.00,
-    "VVR-PAN-20": 167.13,
-    "VVR-PIN-10": 80.08,
-    "VVR-PIN-20": 327.00,
-    "VVR-PIN-5": 48.75,
-    "VVR-PRO-20": 226.33,
-    "VVR-SNP-10": 47.00,
-    "VVR-SNP-100": 267.75,
-    "VVR-SS31-10": 107.08,
-    "VVR-SS31-5": 59.55,
-    "VVR-SS31-50": 412.60,
-    "VVR-TA1-10": 214.13,
-    "VVR-TA1-5": 127.95,
-    "VVR-TB5-10": 198.48,
-    "VVR-TB5-2": 57.03,
-    "VVR-TB5-5": 106.20,
-    "VVR-TES-20": 90.53,
-    "VVR-THY-10": 110.13,
-    "VVR-VES-10": 81.48,
+    "VVR-5MQ-10": 32.83,
+    "VVR-5MQ-5": 27.68,
+    "VVR-5MQ-50": 177.85,
+    "VVR-AHK-100": 120.33,
+    "VVR-AHK-50": 86.63,
+    "VVR-AIC-100": 105.95,
+    "VVR-AIC-50": 59.68,
+    "VVR-ARA-10": 95.55,
+    "VVR-ARA-16": 131.18,
+    "VVR-ARA-40": 348.00,
+    "VVR-BPC-10": 61.68,
+    "VVR-BPC-2": 30.85,
+    "VVR-BPC-20": 201.00,
+    "VVR-BPC-5": 42.40,
+    "VVR-BTB-10": 126.73,
+    "VVR-BTB-20": 237.15,
+    "VVR-BTB-30": 363.65,
+    "VVR-CAR-20": 126.10,
+    "VVR-CAT-20": 130.30,
+    "VVR-COR-20": 134.30,
+    "VVR-CRY-20": 90.35,
+    "VVR-EPI-10": 58.58,
+    "VVR-EPI-50": 186.68,
+    "VVR-FOX-10": 556.10,
+    "VVR-FOX-2": 134.30,
+    "VVR-GHK-100": 39.55,
+    "VVR-GHK-50": 36.08,
+    "VVR-GLW-70": 252.30,
+    "VVR-GSH-1500": 46.28,
+    "VVR-GSH-400": 27.98,
+    "VVR-GSH-600": 21.85,
+    "VVR-HUM-10": 362.38,
+    "VVR-KLW-80": 367.60,
+    "VVR-KPV-10": 59.68,
+    "VVR-KPV-5": 49.00,
+    "VVR-LIV-20": 131.30,
+    "VVR-LL37-10ML": 502.00,
+    "VVR-LL37-5": 132.35,
+    "VVR-LL37-5ML": 312.00,
+    "VVR-MOT-10": 96.15,
+    "VVR-MOT-15": 150.98,
+    "VVR-MOT-20": 168.75,
+    "VVR-MOT-40": 327.18,
+    "VVR-MTX-10": 50.23,
+    "VVR-NAD-100": 36.70,
+    "VVR-NAD-1000": 72.20,
+    "VVR-NAD-500": 57.05,
+    "VVR-NMN-100G": 502.00,
+    "VVR-NMN-10G": 74.00,
+    "VVR-NMN-1KG": 3748.00,
+    "VVR-NMN-50G": 299.00,
+    "VVR-PAN-20": 168.13,
+    "VVR-PIN-10": 77.08,
+    "VVR-PIN-20": 325.00,
+    "VVR-PIN-5": 50.75,
+    "VVR-PRO-20": 227.33,
+    "VVR-SNP-10": 50.00,
+    "VVR-SNP-100": 266.75,
+    "VVR-SS31-10": 110.08,
+    "VVR-SS31-5": 62.55,
+    "VVR-SS31-50": 413.60,
+    "VVR-TA1-10": 212.13,
+    "VVR-TA1-5": 125.95,
+    "VVR-TB5-10": 200.48,
+    "VVR-TB5-2": 55.03,
+    "VVR-TB5-5": 109.20,
+    "VVR-TES-20": 89.53,
+    "VVR-THY-10": 113.13,
+    "VVR-VES-10": 82.48,
+    "VVR-TMG-100": 15.00,
+    "VVR-TMG-500": 45.00,
+    "VVR-TMG-1KG": 75.00,
+    "VVR-EGT-10": 62.00,
+    "VVR-EGT-50": 220.00,
+    "VVR-EGT-100": 380.00,
+    "VVR-RLA-10": 200.00,
+    "VVR-RLA-50": 700.00,
+    "VVR-RLA-100": 1200.00,
+    "VVR-CUR-100": 65.00,
+    "VVR-CUR-500": 350.00,
+    "VVR-CUR-1KG": 650.00,
+    "VVR-COQ-100": 35.00,
+    "VVR-COQ-500": 140.00,
+    "VVR-COQ-1KG": 240.00,
+    "VVR-CBD-10": 25.00,
+    "VVR-CBD-100": 120.00,
+    "VVR-CBD-1KG": 800.00,
 }
 
+BULK_SLUGS = {"nmn", "tmg", "ergothioneine", "r-lipoic-acid", "curcumin", "coq10", "cbd"}
+
 for p in PRODUCTS:
-    p["unit"] = "pack" if p["slug"] == "nmn" else "kit"
+    p["unit"] = "pack" if p["slug"] in BULK_SLUGS else "kit"
     p["unit_plural"] = "packs" if p["unit"] == "pack" else "kits"
     for v in p["variants"]:
         v["price"] = PUBLIC_PRICES[v["sku"]]

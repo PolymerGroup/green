@@ -2,7 +2,7 @@
 
 Static B2B catalogue for **https://srbiotek.org**, built for GitHub + Cloudflare Pages.
 
-- 34 molecules, 69 aggregated pack sizes
+- 40 molecules, 87 aggregated pack sizes
 - Pure HTML5 + one CSS file + one vanilla JS file (no framework, no build step at deploy time)
 - Product, FAQ, Breadcrumb, Organization and WebSite JSON-LD
 - `sitemap.xml`, `robots.txt` (AI crawlers allowed), `llms.txt` and `llms-full.txt`
@@ -31,7 +31,7 @@ green/                        # GitHub repository root
 │   ├── index.html
 │   ├── products/
 │   │   ├── index.html
-│   │   └── [34 product pages].html
+│   │   └── [40 product pages].html
 │   ├── synthesis-stability.html
 │   ├── about.html
 │   ├── contact.html

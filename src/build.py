@@ -8,6 +8,7 @@ from pathlib import Path
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
     EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, PRODUCTS, BY_SLUG, DEFAULT_MOQ,
+    NON_SPPS_SLUGS,
 )
 from ui import (
     e, money, jsonld, icon, logo_svg, brand, head, header, footer, breadcrumb,
@@ -403,8 +404,8 @@ def build_products_index():
             "@type": "CollectionPage",
             "@id": SITE + "/products/#webpage",
             "url": SITE + "/products/",
-            "name": "Research Peptide Catalog — Bulk Supplier | SR Biotek",
-            "description": clamp_desc("Browse 34 bulk research peptides: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, Pinealon, NAD+ and NMN."),
+            "name": "Research Peptide & Active Catalog | SR Biotek",
+            "description": clamp_desc(f"Browse {len(PRODUCTS)} bulk research peptides and specialty actives: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, NAD+, NMN, TMG and CoQ10."),
             "isPartOf": {"@id": SITE + "/#website"},
             "inLanguage": "en",
         },
@@ -420,8 +421,8 @@ def build_products_index():
         },
         breadcrumb_schema([("Home", "/"), ("Products", "/products/")]),
     ]
-    title = "Research Peptide Catalog — Bulk Supplier | SR Biotek"
-    desc = "Browse 34 bulk research peptides: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, Pinealon, NAD+ and NMN."
+    title = "Research Peptide & Active Catalog | SR Biotek"
+    desc = f"Browse {len(PRODUCTS)} bulk research peptides and specialty actives: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, NAD+, NMN, TMG and CoQ10."
     write("products/index.html", page(title, desc, "/products/", body, schema, active="products",
                                      og_image="/assets/img/og/products.png", keywords="bulk research peptides, peptide catalog, cosmetic peptides, BPC-157, GHK-Cu, NAD+, NMN"))
 
@@ -491,8 +492,15 @@ def build_product(p):
                   f'ships with a component-level COA and MS data. Listed from {money(p["price_from"])} per '
                   f'{p["unit"]}; MOQ {p["moq"]}.')
 
-    synthetic = p["cat"] != "nad" and p["slug"] not in ("glutathione", "thymalin")
+    synthetic = p["cat"] != "nad" and p["slug"] not in NON_SPPS_SLUGS
     synthesis_label = "SPPS route & purification" if synthetic else "Production route & purification"
+
+    cbd_notice = ""
+    if p["slug"] == "cbd":
+        cbd_notice = ('<div class="callout" style="margin:14px 0"><div><strong>Jurisdiction notice.</strong> '
+                      'CBD is regulated differently in every country. This material is supplied for laboratory '
+                      'research only; buyers must confirm import, licensing and research-use requirements before '
+                      'ordering. We do not ship to destinations where CBD is prohibited.</div></div>')
 
     buy_bar = f'''<section class="buy-section" id="buy">
   <div class="wrap">
@@ -543,6 +551,7 @@ def build_product(p):
         <div class="eyebrow">{e(p["cat_label"])}</div>
         <h1>{e(p["full_name"])}</h1>
         <p class="product-sub">{e(p["tagline"])}</p>
+        {cbd_notice}
         <div class="badge-row">
           <span class="badge teal">{icon("check")} {e(p["purity"])}</span>
           <span class="badge">{icon("flask")} MS verified</span>
@@ -591,8 +600,8 @@ def build_product(p):
               <tr><td><strong>Sealed powder, -20 °C</strong></td><td>{e(p["shelf"])}</td><td>Desiccated, protected from light. Retest after the stated period.</td></tr>
               <tr><td><strong>Short-term, 2–8 °C</strong></td><td>Up to 6 months</td><td>Use for bench aliquots; avoid repeated warming.</td></tr>
               <tr><td><strong>Ambient, 25 °C</strong></td><td>Up to 4 weeks</td><td>Transit only. Not a long-term storage condition.</td></tr>
-              <tr><td><strong>Reconstituted (lab)</strong></td><td>7 days at 2–8 °C</td><td>Filter sterilise, aliquot and avoid repeated freeze–thaw.</td></tr>
-              <tr><td><strong>Express shipping</strong></td><td>3–7 business days</td><td>Ambient express; lyophilized material is stable in transit. No cold chain required.</td></tr>
+              <tr><td><strong>Working solution (lab)</strong></td><td>7 days at 2–8 °C</td><td>Filter sterilise, aliquot and avoid repeated freeze–thaw.</td></tr>
+              <tr><td><strong>Express shipping</strong></td><td>3–7 business days</td><td>Ambient express; solid material is stable in transit. No cold chain required.</td></tr>
             </tbody>
           </table>
         </div>
@@ -606,7 +615,7 @@ def build_product(p):
             <tbody>{spec_rows}</tbody>
           </table>
         </div>
-        <p class="small muted" style="margin-top:10px">Prices are per {unit} in USD and exclude shipping, taxes and optional third-party testing. Custom fill weights, salt forms, labelling and kit assembly are available from 10 kits.</p>
+        <p class="small muted" style="margin-top:10px">Prices are per {unit} in USD and exclude shipping, taxes and optional third-party testing. Custom fill weights, salt forms, labelling and kit assembly are available from modest minimums.</p>
 
         <h2 id="qc">Quality control &amp; documentation</h2>
         <p>Each batch is released against the specification below. The COA reports the actual measured values for the lot, not catalogue targets. Third-party HPLC/MS testing and custom analytical panels can be arranged before shipment.</p>
@@ -648,7 +657,7 @@ def build_product(p):
 
 </section>
 
-{cta_band("Need a different pack size or a custom blend?", "We support custom fill weights, salt forms, labelling and kit assembly from 10 kits. Send the specification and destination for a feasibility quote.", primary=("Quote", "/contact#rfq"))}
+{cta_band("Need a different pack size or a custom blend?", "We support custom fill weights, salt forms, labelling and kit assembly from modest minimums. Send the specification and destination for a feasibility quote.", primary=("Quote", "/contact#rfq"))}
 '''
 
     schema = [
