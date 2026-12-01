@@ -17,8 +17,8 @@ def build_about():
     body = f'''<section class="page-hero">
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("About", None)])}
-    <h1>A Korea-based supplier built for research buyers.</h1>
-    <p>SR Biotek is the research-peptide and specialty-ingredient brand of {COMPANY}, a Korea-based OEM/ODM company focused on advanced biomaterials and next-generation skincare technology. From our headquarters in Seongnam, we supply cosmetic actives, repair and bioregulator peptides, fixed-ratio blends, and NAD+/NMN raw materials to laboratories, formulators, and ingredient buyers worldwide.</p>
+    <h1>Bulk research peptides and actives, with documentation you can verify.</h1>
+    <p>SR Biotek is the research-peptide and specialty-ingredient brand of {COMPANY}, a Korea-based OEM/ODM manufacturer. From our headquarters in Seongnam, we supply cosmetic actives, repair and bioregulator peptides, ready-to-use blends, and NAD+/NMN raw materials to labs, formulators, and ingredient buyers worldwide. Every batch ships with a COA, an HPLC chromatogram, and MS identity data.</p>
   </div>
 </section>
 
@@ -113,7 +113,7 @@ def build_about():
             "@id": SITE + "/about#webpage",
             "url": SITE + "/about",
             "name": "About SR Biotek — Peptide & Ingredient Supplier",
-            "description": clamp_desc("SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based OEM/ODM company in Seongnam."),
+            "description": clamp_desc("Bulk research peptides, cosmetic actives and NAD+/NMN from Seongnam, Korea. COA, HPLC and MS data with every batch. Request a quote."),
             "isPartOf": {"@id": SITE + "/#website"},
             "mainEntity": org_node(),
             "inLanguage": "en",
@@ -121,7 +121,7 @@ def build_about():
         breadcrumb_schema([("Home", "/"), ("About", "/about")]),
     ]
     title = "About SR Biotek — Peptide & Ingredient Supplier"
-    desc = "SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based OEM/ODM company in Seongnam."
+    desc = "Bulk research peptides, cosmetic actives and NAD+/NMN from Seongnam, Korea. COA, HPLC and MS data with every batch. Request a quote."
     write("about.html", page(title, desc, "/about", body, schema, active="about",
                              og_image="/assets/img/og/about.png", keywords="SR Biotek, SR biotek Inc., Korea peptide supplier, research peptides"))
 

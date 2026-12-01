@@ -353,7 +353,7 @@ def main():
     make_generic(
         "about.png",
         "ABOUT SR BIOTEK",
-        "A Korea-based supplier built for research buyers.",
+        "Bulk research peptides and actives, with documentation you can verify.",
         "SR biotek Inc. — advanced biomaterials and OEM/ODM.",
         ["KOREA", "WORLDWIDE", "RESEARCH USE ONLY"],
         vial=("GHK-Cu", "50 mg · 10 vials", (47, 111, 158)),

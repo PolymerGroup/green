@@ -143,7 +143,7 @@ if "Send the products, pack size and destination." not in contact:
 if "breadcrumb" in contact:
     errors.append("contact: breadcrumb still present")
 about = (PUB / "about.html").read_text(encoding="utf-8")
-if "A Korea-based supplier built for research buyers." not in about:
+if "Bulk research peptides and actives, with documentation you can verify." not in about:
     errors.append("about: H1 not updated")
 if "OEM/ODM" not in about:
     errors.append("about: OEM/ODM copy missing")
