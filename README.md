@@ -1,6 +1,6 @@
 # SR Biotek — research peptides & NAD+/NMN
 
-Static B2B catalogue for **https://srbiotek.org**, built for GitHub + Cloudflare Pages.
+Static B2B catalogue for **https://srbiotek.org**, built for GitHub + Cloudflare Workers.
 
 - 40 molecules, 87 aggregated pack sizes
 - Pure HTML5 + one CSS file + one vanilla JS file (no framework, no build step at deploy time)
@@ -10,13 +10,13 @@ Static B2B catalogue for **https://srbiotek.org**, built for GitHub + Cloudflare
 
 > **Research use only.** All products are for laboratory research and formulation evaluation. Not for human or veterinary use.
 
-## Current temporary preview
+## Production deployment
 
-**https://srbiotek.guojun03.workers.dev**
+**Production domain:** https://srbiotek.org
 
-This is a Cloudflare Workers static-assets preview deployed from `wrangler.toml` with `public/` as the asset directory. It is temporary and is not used in canonical tags or sitemaps.
+The site is served by the Cloudflare Worker `srbiotek` with `public/` as the static-assets directory. `workers_dev` and `preview_urls` are disabled in `wrangler.toml`, so deployments do not expose a temporary `*.workers.dev` address. `www.srbiotek.org` is handled by a separate 301 redirect Worker.
 
-Redeploy with:
+Deploy with:
 
 ```powershell
 npx wrangler deploy
@@ -27,7 +27,7 @@ npx wrangler deploy
 
 ```text
 green/                        # GitHub repository root
-├── public/                     # Cloudflare Pages output directory
+├── public/                     # Cloudflare Workers assets directory
 │   ├── index.html
 │   ├── products/
 │   │   ├── index.html
