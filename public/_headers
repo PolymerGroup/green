@@ -8,6 +8,68 @@
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+  CDN-Cache-Control: public, max-age=31536000, immutable
+
+/
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/about
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/contact
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/quality
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/impact-careers
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/synthesis-stability
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/privacy
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/terms
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/products/*
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/categories/*
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/404
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/sitemap.xml
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/robots.txt
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/llms.txt
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+/llms-full.txt
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
 
 /*.html
-  Cache-Control: public, max-age=0, must-revalidate
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store

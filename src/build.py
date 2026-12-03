@@ -143,7 +143,11 @@ def org_node():
                         "headquartered in Seongnam."),
         "email": EMAIL,
         "telephone": PHONE_TEL,
-        "sameAs": ["http://www.srbiotek.com/"],
+        "sameAs": [
+            "http://www.srbiotek.com/",
+            "https://linkedin.com/company/srbiotekinc",
+            "https://www.facebook.com/people/SR-biotek-Inc/61597242717606",
+        ],
         "areaServed": "Worldwide",
         "address": {
             "@type": "PostalAddress",
