@@ -11,6 +11,7 @@ from data import (
     EMAIL, UPDATED, UPDATED_HUMAN, PUBLISHED, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, DEFAULT_MOQ,
     NON_SPPS_SLUGS, PRODUCT_PHOTOS, SPEC_FREE_PHOTOS,
 )
+from category_content import CATEGORY_GUIDES
 from ui import (
     e, money, jsonld, icon, logo_svg, brand, head, header, footer, breadcrumb,
     faq_block, cta_band, product_card, generic_faqs, all_faqs, summary_card,
@@ -39,14 +40,23 @@ def clamp_desc(text, limit=155):
 
 
 def product_title(p):
+    name = p["title_name"]
     if p["slug"] == "thymalin":
-        return "Thymalin | Thymic Peptide Complex | SR Biotek"
-    t = f'{p["title_name"]} Bulk Supplier | ≥99% HPLC | SR Biotek'
-    if len(t) > 60:
-        t = f'{p["title_name"]} | Bulk Supplier | SR Biotek'
-    if len(t) > 60:
-        t = f'{p["title_name"]} | SR Biotek'
-    return t
+        return "Thymalin Peptide Supplier | SR Biotek"
+    if p["unit"] == "pack":
+        if p["slug"] == "cbd":
+            return "CBD Isolate Bulk Supplier | SR Biotek"
+        return f"{name} Bulk Powder Supplier | SR Biotek"
+    if p["cat"] == "blend":
+        base = name.replace(" Peptide Blend", "").replace(" Blend", "").strip()
+        return f"{base} Peptide Blend Supplier | SR Biotek"
+    if p["cat"] == "cosmetic":
+        if p["slug"] == "glutathione":
+            return "Glutathione Cosmetic Active Supplier | SR Biotek"
+        return f"{name} Cosmetic Peptide Supplier | SR Biotek"
+    if p["cat"] == "nad":
+        return f"{name} Research Material Supplier | SR Biotek"
+    return f"{name} Research Peptide Supplier | SR Biotek"
 
 
 def short_spec(p):
@@ -398,8 +408,8 @@ def build_home():
             "@type": "WebPage",
             "@id": SITE + "/#webpage",
             "url": SITE + "/",
-            "name": "Research Peptides & NAD+ Bulk Supplier | SR Biotek",
-            "description": clamp_desc("Bulk research peptides and NAD+ precursors from Seongnam, Korea. ≥99% HPLC, MS verified, COA per batch, low MOQ, worldwide shipping. Request a quote."),
+            "name": "Research Peptide & NAD+ Supplier | SR Biotek",
+            "description": clamp_desc("Research peptides, cosmetic actives and NAD+/NMN from Seongnam, Korea. ≥99% HPLC, COA and MS data with every batch. Request a quote."),
             "datePublished": PUBLISHED,
             "dateModified": UPDATED,
             "isPartOf": {"@id": SITE + "/#website"},
@@ -409,8 +419,8 @@ def build_home():
         },
         faq_schema(faqs, SITE + "/#faq"),
     ]
-    title = "Research Peptides & NAD+ Bulk Supplier | SR Biotek"
-    desc = "Bulk research peptides and NAD+ precursors from Seongnam, Korea. ≥99% HPLC, MS verified, COA per batch, low MOQ, worldwide shipping. Request a quote."
+    title = "Research Peptide & NAD+ Supplier | SR Biotek"
+    desc = "Research peptides, cosmetic actives and NAD+/NMN from Seongnam, Korea. ≥99% HPLC, COA and MS data with every batch. Request a quote."
     html = page(title, desc, "/", body, schema, active="home", og_image="/assets/img/og/home.png")
     write("index.html", html)
 
@@ -461,11 +471,17 @@ def build_categories():
              "No. They are supplied for laboratory research only and are not medicines, foods or retail supplements."),
         ],
     }
+    category_guides = CATEGORY_GUIDES
     for key, cat in CATEGORIES.items():
         meta = CATEGORY_PAGES[key]
         items = [p for p in PRODUCTS if p["cat"] == key]
         cards = "".join(product_card(p) for p in items)
         faqs = category_faqs[key]
+        guide_html = "".join(
+            '<div class="guide-block"><h2>%s</h2>%s</div>'
+            % (e(h), "".join("<p>%s</p>" % e(par) for par in paras))
+            for h, paras in category_guides[key]
+        )
         others = "".join(
             '<a class="btn btn-ghost" href="/categories/%s">%s</a>' % (CATEGORY_PAGES[k]["slug"], e(CATEGORIES[k]["short"]))
             for k in CATEGORIES if k != key
@@ -491,6 +507,19 @@ def build_categories():
       <p class="section-sub">Every pack size is aggregated on one technical page with SKUs, MOQ, batch COA and current USD pricing.</p>
     </div>
     <div class="product-grid catalog-grid">{cards}</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="category-guide">
+      <div class="section-head">
+        <div class="eyebrow">Category guide</div>
+        <h2 class="section-title">How to specify this category.</h2>
+        <p class="section-sub">A buyer-side reference for identity, pack units, documentation and research-use boundaries.</p>
+      </div>
+      {guide_html}
+    </div>
   </div>
 </section>
 
@@ -927,7 +956,7 @@ def build_product(p):
     write("products/" + p["slug"] + ".html",
           page(product_title(p), p["meta_desc"], p["path"], body, schema,
                active="products", og_type="product", og_image="/assets/img/og/" + p["slug"] + ".png",
-               keywords=", ".join([p["name"], p["full_name"], "CAS " + p["cas"]] + p["tags"] + ["bulk supplier", "research peptide"])))
+               keywords=", ".join([p["name"], p["full_name"], "CAS " + p["cas"]] + p["tags"] + (["bulk supplier", "bulk powder"] if p["unit"] == "pack" else ["supplier", "research peptide supplier"]))))
 
 
 def build_products():

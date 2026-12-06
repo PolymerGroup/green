@@ -372,6 +372,14 @@ SEO_TITLES = {
     "peptide-sequence-nomenclature": "Peptide Sequence and Nomenclature | SR Biotek",
 }
 
+CORNERSTONE = [
+    ("verify-research-peptide-supplier", "Supplier verification", "A 12-point checklist for qualifying a research peptide supplier."),
+    ("peptide-coa-hplc-ms-reference", "COA interpretation", "How to read a lot-specific COA, HPLC record and MS identity data."),
+    ("hplc-purity-vs-peptide-content", "HPLC vs content", "Why HPLC area purity and peptide content answer different questions."),
+    ("lyophilized-peptide-storage-shipping", "Storage & shipping", "Moisture, ambient transit and the cold-chain question for lyophilized peptides."),
+    ("peptide-oem-odm-qualification", "OEM/ODM qualification", "A buyer framework for capability, quality systems, IP and project control."),
+]
+
 
 def note_path(slug):
     return "/research-notes/" + slug
@@ -421,6 +429,11 @@ def note_card(n):
 def hub_body():
     cards = "".join(note_card(n) for n in NOTES)
     product_total = len({s for n in NOTES for s in n["products"]})
+    corner_cards = "".join(
+        '<a class="cornerstone-card" href="%s"><span>Cornerstone</span><h3>%s</h3><p>%s</p><b>Read guide %s</b></a>'
+        % (note_path(slug), e(label), e(desc), icon("arrow", "arrow"))
+        for slug, label, desc in CORNERSTONE
+    )
     return f'''<section class="page-hero">
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("Research Notes", None)])}
@@ -428,6 +441,17 @@ def hub_body():
     <h1>Research Notes</h1>
     <p>Product-family references for buyers who need identity, pack, documentation and handling context before they request a quote. These notes link to the individual catalogue pages and to public chemical records.</p>
     <div class="note-stats"><span><b>{len(NOTES)}</b> reference notes</span><span><b>{product_total}</b> products covered</span><span><b>3</b> knowledge tracks</span></div>
+  </div>
+</section>
+
+<section class="section tight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Cornerstone guides</div>
+      <h2 class="section-title">Five guides to read before the first purchase order.</h2>
+      <p class="section-sub">Start with supplier verification, COA interpretation, the HPLC-vs-content distinction, storage and shipping, and OEM/ODM qualification.</p>
+    </div>
+    <div class="cornerstone-grid">{corner_cards}</div>
   </div>
 </section>
 

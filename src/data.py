@@ -52,7 +52,7 @@ CATEGORY_PAGES = {
         "h1": "Cosmetic & Anti-Aging Actives",
         "intro": ("Copper peptides, expression-line peptides, antioxidants and small-molecule actives for skin, "
                   "scalp and formulation research. Every molecule is supplied with a batch COA, HPLC data and MS identity."),
-        "meta_desc": ("Bulk cosmetic and anti-aging actives: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, glutathione, "
+        "meta_desc": ("Cosmetic and anti-aging actives: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, glutathione, "
                       "ergothioneine, R-lipoic acid, curcumin, CoQ10 and more. COA per batch."),
     },
     "repair": {
@@ -60,7 +60,7 @@ CATEGORY_PAGES = {
         "h1": "Repair & Bioregulator Peptides",
         "intro": ("Tissue-repair, immune-signalling and short bioregulator peptides for preclinical and cellular "
                   "research. Pack sizes are aggregated per molecule, with COA, HPLC and MS documentation."),
-        "meta_desc": ("Bulk repair and bioregulator peptides: BPC-157, TB-500, Epithalon, KPV, LL-37, SS-31, "
+        "meta_desc": ("Repair and bioregulator peptides: BPC-157, TB-500, Epithalon, KPV, LL-37, SS-31, "
                       "MOTS-c and more. Research-grade, COA per batch, worldwide shipping."),
     },
     "blend": {
@@ -76,7 +76,7 @@ CATEGORY_PAGES = {
         "h1": "NAD+ & NMN Raw Materials",
         "intro": ("NAD+ precursors, coenzymes and longevity small molecules for metabolic, epigenetic and "
                   "cellular-aging research. Bulk packs from 10 g with HPLC assay and batch documentation."),
-        "meta_desc": ("Bulk NAD+, NMN, AICAR and 5-Amino-1MQ for metabolic and longevity research. HPLC assay, "
+        "meta_desc": ("NAD+, NMN, AICAR and 5-Amino-1MQ for metabolic and longevity research. HPLC assay, "
                       "COA per batch, 10 g to 1 kg packs, worldwide shipping."),
     },
 }
@@ -2371,5 +2371,11 @@ for p in PRODUCTS:
     p["price_min"] = min(v["price"] for v in p["variants"])
     p["price_max"] = max(v["price"] for v in p["variants"])
     p["price_from"] = p["price_min"]
+
+# Kit products are not bulk packs: align the meta description with the
+# 10-vial kit format while leaving true bulk powder products unchanged.
+for p in PRODUCTS:
+    if p["unit"] == "kit":
+        p["meta_desc"] = p["meta_desc"].replace("Bulk ", "Research-grade ").replace("bulk quote", "quote")
 
 assert len(PUBLIC_PRICES) == sum(len(p["variants"]) for p in PRODUCTS)
