@@ -7,7 +7,7 @@ import re
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
     EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, NON_SPPS_SLUGS,
-    PRODUCT_PHOTOS,
+    PRODUCT_PHOTOS, BULK_SLUGS,
 )
 
 WA_TEXT = "Hello%20SR%20Biotek%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
@@ -202,6 +202,61 @@ def mini_vial():
             '</svg>')
 
 
+def mini_bulk():
+    return ('<svg class="pcard-mini-bulk" viewBox="0 0 44 80" aria-hidden="true">'
+            '<path d="M8 12Q8 6 14 6H30Q36 6 36 12V70Q36 77 29 78H15Q8 77 8 70Z" fill="#ffffff" fill-opacity=".7" stroke="#9fbcc5"/>'
+            '<path d="M8 12H36" stroke="#9fbcc5" stroke-width="2"/>'
+            '<path d="M10 8h24M10 16h24" stroke="#b9ccd1" stroke-width="1" stroke-dasharray="2 2"/>'
+            '<rect x="11" y="22" width="22" height="34" rx="2" fill="#fff" stroke="#dbe7ea"/>'
+            '<rect x="11" y="40" width="22" height="8" fill="#2f7fc1"/>'
+            '<path d="M14 28h16M14 32h12" stroke="#0a3a52" stroke-width="1"/>'
+            '<path d="M14 52h16M14 56h11" stroke="#6d868e" stroke-width=".8"/>'
+            '</svg>')
+
+
+def bulk_svg(p):
+    slug = p["slug"]
+    spec = p["variants"][0]["label"]
+    name_lines = wrap_label(p["name"], 14, 2)
+    name_size = 10 if max(len(x) for x in name_lines) <= 12 else 8.8
+    name_el = "".join(
+        '<text x="120" y="%d" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" '
+        'font-size="%s" font-weight="700" fill="#0a3a52">%s</text>'
+        % (146 + i * 13, name_size, e(line)) for i, line in enumerate(name_lines)
+    )
+    return f'''<svg class="bulk-svg" viewBox="0 0 240 360" role="img" aria-label="{e(p['name'])} — {e(spec)} bulk powder pack">
+<defs>
+  <linearGradient id="pouch-{slug}" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e8f4f2"/><stop offset=".22" stop-color="#ffffff"/>
+    <stop offset=".52" stop-color="#d5ebe8"/><stop offset=".78" stop-color="#ffffff"/>
+    <stop offset="1" stop-color="#c9e4e1"/>
+  </linearGradient>
+  <linearGradient id="seal-{slug}" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0a3a52"/><stop offset="1" stop-color="#155a73"/>
+  </linearGradient>
+  <filter id="bulk-soft-{slug}" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="9"/>
+  </filter>
+</defs>
+<ellipse cx="120" cy="336" rx="58" ry="9" fill="#062430" opacity=".22" filter="url(#bulk-soft-{slug})"/>
+<path d="M66 64Q66 46 84 46H156Q174 46 174 64V298Q174 330 146 334H94Q66 330 66 298Z"
+      fill="url(#pouch-{slug})" stroke="#9fbcc5" stroke-width="2"/>
+<path d="M66 64H174" stroke="#9fbcc5" stroke-width="2"/>
+<rect x="78" y="54" width="84" height="10" rx="3" fill="url(#seal-{slug})"/>
+<path d="M80 58h80M80 61h80" stroke="#63d6cf" stroke-width="1" opacity=".55"/>
+<path d="M68 286h104" stroke="#b7d2d8" stroke-width="1" opacity=".8"/>
+<rect x="78" y="82" width="84" height="200" rx="6" fill="#ffffff" stroke="#dbe7ea"/>
+<text x="120" y="108" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#0a3a52">SR</text>
+<path d="M108 114h24" stroke="#0e8f8f" stroke-width="2"/>
+{name_el}
+<rect x="78" y="176" width="84" height="30" fill="#2f7fc1"/>
+<text x="120" y="196" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">{e(spec)}</text>
+<text x="120" y="226" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" font-size="7" fill="#3f6572">BULK POWDER</text>
+<text x="120" y="242" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="6.2" font-weight="700" fill="#0a3a52">RESEARCH USE ONLY</text>
+<text x="120" y="264" text-anchor="middle" font-family="Cascadia Mono,Consolas,monospace" font-size="6" fill="#6d868e">NET WEIGHT SHOWN</text>
+</svg>'''
+
+
 def molecule_svg():
     return '''<svg viewBox="0 0 420 360" role="img" aria-label="Schematic of a peptide chain with batch analytics">
 <defs>
@@ -257,7 +312,7 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261201l">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261201m">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title)}">
@@ -360,7 +415,7 @@ def cart_drawer():
   </div>
   <div class="cart-foot">
     <div class="cart-total"><span>Estimated total</span><strong id="cart-total">$0</strong></div>
-    <p class="cart-note">Prices are in USD per kit. Shipping, taxes and any testing are quoted separately. No payment is taken online.</p>
+    <p class="cart-note">Prices are in USD per listed pack size. Shipping, taxes and any testing are quoted separately. No payment is taken online.</p>
     <div class="cart-action-grid">
       <a class="btn btn-wa" id="cart-wa" href="#" target="_blank" rel="noopener">{icon("whatsapp")} WhatsApp</a>
       <a class="btn btn-dark" id="cart-email" href="mailto:{EMAIL}">{icon("mail")} E-Mail</a>
@@ -445,7 +500,7 @@ def footer():
   </div>
 </footer>
 {cart_drawer()}
-<script src="/assets/js/main.js?v=20261201l" defer></script>
+<script src="/assets/js/main.js?v=20261201m" defer></script>
 </body>
 </html>'''
 
@@ -507,11 +562,15 @@ def product_card(p):
     search_blob = " ".join([p["name"], p["full_name"], p["cas"], p["cat_short"], p["spec_summary"], " ".join(p["tags"])]).lower()
     v0 = p["variants"][0]
     photo = PRODUCT_PHOTOS.get(v0["sku"])
-    visual = (
-        f'<img class="pcard-photo" src="{photo}" alt="{e(p["full_name"])} — {e(v0["label"])} research vial" '
-        f'width="900" height="900" loading="lazy" decoding="async">'
-        if photo else mini_vial()
-    )
+    if p["slug"] in BULK_SLUGS:
+        visual = mini_bulk()
+    elif photo:
+        visual = (
+            f'<img class="pcard-photo" src="{photo}" alt="{e(p["full_name"])} — {e(v0["label"])} research vial" '
+            f'width="900" height="900" loading="lazy" decoding="async">'
+        )
+    else:
+        visual = mini_vial()
     return f'''<article class="pcard" data-cat="{p['cat']}" data-search="{e(search_blob)}">
   <div class="pcard-visual">
     <span class="pcard-cat">{e(p['cat_short'])}</span>
@@ -588,6 +647,8 @@ def summary_card(p):
 
 
 def product_visual_label(p):
+    if p["slug"] in BULK_SLUGS:
+        return f'''<div class="product-visual">{bulk_svg(p)}<span class="pv-tag">Bulk pack · net weight shown</span></div>'''
     v0 = p["variants"][0]
     has_photo = any(PRODUCT_PHOTOS.get(v["sku"]) for v in p["variants"])
     if has_photo:

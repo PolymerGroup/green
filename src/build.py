@@ -906,7 +906,7 @@ def build_product(p):
                 },
                 "areaServed": "Worldwide",
                 "businessFunction": "http://purl.org/goodrelations/v1#Sell",
-                "description": "Listed prices are per kit in USD. Shipping and optional testing are quoted separately.",
+                "description": f"Listed prices are per {p['unit']} in USD. Shipping and optional testing are quoted separately.",
             },
             "isRelatedTo": [{"@type": "Product", "name": BY_SLUG[r]["full_name"], "url": BY_SLUG[r]["url"]}
                             for r in p["related"] if r in BY_SLUG],
