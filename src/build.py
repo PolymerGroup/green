@@ -906,8 +906,10 @@ def build_product(p):
             "datePublished": PUBLISHED,
             "dateModified": UPDATED,
             "description": p["intro"],
-            "image": [p["og_image"]] + ([SITE + PRODUCT_PHOTOS[p["variants"][0]["sku"]]]
-                                       if p["variants"][0]["sku"] in PRODUCT_PHOTOS else []),
+            "image": [p["og_image"]] + [
+                SITE + PRODUCT_PHOTOS[v["sku"]]
+                for v in p["variants"] if v["sku"] in PRODUCT_PHOTOS
+            ],
             "url": p["url"],
             "brand": {"@type": "Brand", "name": BRAND},
             "category": p["cat_label"],

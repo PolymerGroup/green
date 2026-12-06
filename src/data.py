@@ -2301,6 +2301,8 @@ PRODUCT_PHOTOS = {
     "VVR-ARA-16": "/assets/img/products/ara-290-16mg-lyophilized-research-vial-sr-biotek.webp",
     "VVR-ARA-40": "/assets/img/products/ara-290-40mg-lyophilized-research-vial-sr-biotek.webp",
     "VVR-LL37-5": "/assets/img/products/ll-37-5mg-lyophilized-research-vial-sr-biotek.webp",
+    "VVR-LL37-5ML": "/assets/img/products/ll-37-5ml-liquid-research-vial-sr-biotek.webp",
+    "VVR-LL37-10ML": "/assets/img/products/ll-37-10ml-liquid-research-vial-sr-biotek.webp",
     "VVR-FOX-2": "/assets/img/products/foxo4-dri-2mg-lyophilized-research-vial-sr-biotek.webp",
     "VVR-FOX-10": "/assets/img/products/foxo4-dri-10mg-lyophilized-research-vial-sr-biotek.webp",
     "VVR-SS31-5": "/assets/img/products/ss-31-5mg-lyophilized-research-vial-sr-biotek.webp",
@@ -2379,5 +2381,15 @@ for p in PRODUCTS:
 for p in PRODUCTS:
     if p["unit"] == "kit":
         p["meta_desc"] = p["meta_desc"].replace("Bulk ", "Research-grade ").replace("bulk quote", "quote")
+
+# Liquid variants must be labelled in mL and must not reuse a mg/vial photo.
+for p in PRODUCTS:
+    for v in p["variants"]:
+        if " ml" in v["label"].lower() or "liquid" in p["form"].lower():
+            photo = PRODUCT_PHOTOS.get(v["sku"], "")
+            assert photo, "Liquid variant missing a bottle photo: " + v["sku"]
+            photo_name = photo.rsplit("/", 1)[-1].lower()
+            assert "ml" in photo_name and "mg" not in photo_name, \
+                "Liquid variant photo is labelled in mg: " + v["sku"]
 
 assert len(PUBLIC_PRICES) == sum(len(p["variants"]) for p in PRODUCTS)
