@@ -217,7 +217,7 @@ def brand_lockup(canvas):
     logo = logo.resize((w, h), Image.LANCZOS)
     canvas.alpha_composite(logo, (72, 44))
     d = ImageDraw.Draw(canvas)
-    tracked(d, (74, 97), "RESEARCH PEPTIDES", font(F_SEMI, 9), (143, 190, 197), 2)
+    tracked(d, (74, 97), "COSMETIC · REPAIR PEPTIDES", font(F_SEMI, 9), (143, 190, 197), 2)
 
 
 def footer_line(canvas, pills):
@@ -269,8 +269,8 @@ def make_home():
     canvas = og_base()
     brand_lockup(canvas)
     d = ImageDraw.Draw(canvas)
-    d.text((72, 150), "B2B RESEARCH PEPTIDES  ·  SEONGNAM, KOREA", font=font(F_MONO, 12), fill=(110, 220, 212))
-    tf, lines = fit_title(d, "Research peptides, documented batch by batch.", 760, 2, 58, 40)
+    d.text((72, 150), "COSMETIC · ANTI-AGING · REPAIR  ·  HONG KONG", font=font(F_MONO, 12), fill=(110, 220, 212))
+    tf, lines = fit_title(d, "Cosmetic, anti-aging and repair peptides.", 760, 2, 58, 40)
     y = 190
     for line in lines:
         d.text((72, y), line, font=tf, fill=WHITE)
@@ -313,7 +313,7 @@ def make_favicon():
     lh = int(black.height * lw / black.width)
     logo = black.resize((lw, lh), Image.LANCZOS)
     im.alpha_composite(logo, ((size - lw) // 2, 142))
-    sub = "RESEARCH PEPTIDES"
+    sub = "PEPTIDES"
     sf = font(F_SEMI, 14)
     tw = d.textlength(sub, font=sf)
     d.text(((size - tw) / 2, 262), sub, font=sf, fill=(91, 116, 128))
@@ -353,9 +353,9 @@ def main():
     make_generic(
         "about.png",
         "ABOUT SR BIOTEK",
-        "Bulk research peptides and actives, with documentation you can verify.",
-        "SR biotek Inc. — advanced biomaterials and OEM/ODM.",
-        ["KOREA", "WORLDWIDE", "RESEARCH USE ONLY"],
+        "Cosmetic, anti-aging and repair peptides, with documentation you can verify.",
+        "SR (Hongkong) Biotek Inc. — Hong Kong-registered peptide company.",
+        ["HONG KONG", "WORLDWIDE", "RESEARCH USE ONLY"],
         vial=("GHK-Cu", "50 mg · 10 vials", (47, 111, 158)),
     )
     make_generic(

@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from data import (
-    SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
+    SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, REGISTERED_HUMAN, PHONE, PHONE_TEL, WHATSAPP,
     EMAIL, UPDATED, UPDATED_HUMAN, PUBLISHED, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG,
 )
 from ui import e, money, icon, breadcrumb, cta_band, faq_block
@@ -22,8 +22,8 @@ def build_about():
     body = f'''<section class="page-hero">
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("About", None)])}
-    <h1>Bulk research peptides and actives, with documentation you can verify.</h1>
-    <p>SR Biotek is the research-peptide and specialty-ingredient brand of {COMPANY}, a Korea-based OEM/ODM manufacturer. From our headquarters in Seongnam, we supply cosmetic actives, repair and bioregulator peptides, ready-to-use blends, and NAD+/NMN raw materials to labs, formulators, and ingredient buyers worldwide. Every batch ships with a COA, an HPLC chromatogram, and MS identity data.</p>
+    <h1>Cosmetic, anti-aging and repair peptides, with documentation you can verify.</h1>
+    <p>SR Biotek is the peptide brand of {COMPANY}, a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. From our Wan Chai office, we support laboratories, formulators and ingredient buyers with a documented catalogue that also includes selected NAD+/NMN raw materials.</p>
     <div class="callout" style="margin-top:18px"><strong>New: corporate relaunch</strong><p style="margin:6px 0 0">Read the company's current operating chapter, product focus and customer commitments. <a href="/about/sr-biotek-corporate-relaunch">Read the corporate relaunch article</a>.</p></div>
   </div>
 </section>
@@ -34,11 +34,11 @@ def build_about():
     <div class="split-copy">
       <div class="section-head">
         <div class="eyebrow">Who we are</div>
-        <h2 class="section-title">More than an export trader — a technology-driven OEM/ODM partner.</h2>
+        <h2 class="section-title">A Hong Kong-registered peptide partner, built around documentation.</h2>
       </div>
       <div class="prose">
-        <p>SR biotek Inc. is a Korea-based cosmetics OEM/ODM company specializing in advanced biomaterials and new-technology ingredients. We develop formulations, proprietary delivery systems, and scalable manufacturing programs for skincare brands worldwide.</p>
-        <p>Our technology platform includes ALTUM®, a proprietary drug-delivery system, and our brand portfolio includes GLASSIFIER and IDENEL. That same formulation and quality discipline supports our research-peptide and specialty-ingredient range.</p>
+        <p>{COMPANY} was registered in Hong Kong on {REGISTERED_HUMAN}. We focus on cosmetic, anti-aging and repair peptides, with a catalogue that also covers selected NAD+/NMN raw materials for laboratory research and formulation evaluation.</p>
+        <p>Our team coordinates product sourcing, specification review, fill-finish and batch documentation with qualified manufacturing partners. We keep the commercial and technical conversation in one place: the molecule, the pack size, the current COA and the written quotation should all describe the same specification.</p>
         <p>Our listed prices cover standard pack sizes in USD. Final pricing depends on pack size, counter-ion, documentation, and destination, and we confirm every detail in a written quotation before production.</p>
       </div>
       <div class="product-actions"><a class="btn btn-dark" href="/contact#rfq">Talk to our team {icon("arrow", "arrow")}</a></div>
@@ -75,8 +75,9 @@ def build_about():
     </div>
     <dl class="info-list">
       <div class="info-row"><dt>Legal name</dt><dd>{e(COMPANY)}</dd></div>
-      <div class="info-row"><dt>Brand</dt><dd>SR Biotek — research peptides &amp; coenzymes</dd></div>
-      <div class="info-row"><dt>Business type</dt><dd>Cosmetics OEM/ODM, advanced biomaterials, and research-grade peptide and ingredient sourcing</dd></div>
+      <div class="info-row"><dt>Registered</dt><dd>{e(REGISTERED_HUMAN)} · Hong Kong</dd></div>
+      <div class="info-row"><dt>Brand</dt><dd>SR Biotek — cosmetic, anti-aging and repair peptides</dd></div>
+      <div class="info-row"><dt>Business type</dt><dd>Integrated trading and manufacturing; cosmetic, anti-aging and repair peptides</dd></div>
       <div class="info-row"><dt>Office address</dt><dd>{e(ADDRESS)}</dd></div>
       <div class="info-row"><dt>Telephone / WhatsApp</dt><dd><a href="tel:{PHONE_TEL}">{PHONE}</a></dd></div>
       <div class="info-row"><dt>Email</dt><dd><a href="mailto:{EMAIL}">{EMAIL}</a></dd></div>
@@ -118,8 +119,8 @@ def build_about():
             "@type": "AboutPage",
             "@id": SITE + "/about#webpage",
             "url": SITE + "/about",
-            "name": "About SR Biotek — Peptide & Ingredient Supplier",
-            "description": clamp_desc("Bulk research peptides, cosmetic actives and NAD+/NMN from Seongnam, Korea. COA, HPLC and MS data with every batch. Request a quote."),
+            "name": "About SR Biotek — Cosmetic, Anti-Aging & Repair Peptides",
+            "description": clamp_desc("Learn about SR (Hongkong) Biotek Inc., registered in Hong Kong on 1 May 2023, and its focus on cosmetic, anti-aging and repair peptides."),
             "datePublished": PUBLISHED,
             "dateModified": UPDATED,
             "isPartOf": {"@id": SITE + "/#website"},
@@ -128,10 +129,10 @@ def build_about():
         },
         breadcrumb_schema([("Home", "/"), ("About", "/about")]),
     ]
-    title = "About SR Biotek — Peptide & Ingredient Supplier"
-    desc = "Bulk research peptides, cosmetic actives and NAD+/NMN from Seongnam, Korea. COA, HPLC and MS data with every batch. Request a quote."
+    title = "About SR Biotek — Cosmetic, Anti-Aging & Repair Peptides"
+    desc = "Learn about SR (Hongkong) Biotek Inc., registered in Hong Kong on 1 May 2023, and its focus on cosmetic, anti-aging and repair peptides."
     write("about.html", page(title, desc, "/about", body, schema, active="about",
-                             og_image="/assets/img/og/about.png", keywords="SR Biotek, SR biotek Inc., Korea peptide supplier, research peptides"))
+                             og_image="/assets/img/og/about.png", keywords="SR Biotek, SR (Hongkong) Biotek Inc., Hong Kong peptide supplier, cosmetic peptides, anti-aging peptides, repair peptides"))
 
 
 def molecule_visual():
@@ -160,7 +161,7 @@ def build_impact():
       <div class="feature"><div class="feature-icon">{icon("users")}</div><h3>Corporate giving</h3><p>We review selected public-interest requests for product, technical input or logistics support. Each request is assessed against eligibility, legality and available resources.</p></div>
       <div class="feature"><div class="feature-icon">{icon("flask")}</div><h3>Research access</h3><p>Academic and early-stage groups can ask for specification guidance, documentation help and evaluation quantities before committing to a larger batch.</p></div>
       <div class="feature"><div class="feature-icon">{icon("globe")}</div><h3>Environment</h3><p>We consolidate shipments, right-size packaging, deliver COA, MS and SDS digitally by default and choose recyclable materials where local systems can process them.</p></div>
-      <div class="feature"><div class="feature-icon">{icon("spark")}</div><h3>Community</h3><p>Our priorities include STEM learning, internship conversations and local hiring around our Seongnam headquarters. We prefer long-term partnerships to one-off gestures.</p></div>
+      <div class="feature"><div class="feature-icon">{icon("spark")}</div><h3>Community</h3><p>Our priorities include STEM learning, internship conversations and local hiring around our Hong Kong office. We prefer long-term partnerships to one-off gestures.</p></div>
     </div>
   </div>
 </section>
@@ -192,7 +193,7 @@ def build_impact():
       <p class="section-sub">We hire across formulation, quality, commercial and operations. Experience in regulated skincare, peptides or specialty ingredients helps; documentation discipline is non-negotiable.</p>
     </div>
     <div class="career-grid">
-      <div class="value-card"><div class="eyebrow">Formulation &amp; application</div><h3>Turn a specification into a stable prototype.</h3><p>Work with OEM/ODM customers on compatibility, sensory profile and scale-up. Document what changed, why it changed and what the next batch must prove.</p></div>
+      <div class="value-card"><div class="eyebrow">Formulation &amp; application</div><h3>Turn a specification into a stable prototype.</h3><p>Work with manufacturing and brand partners on compatibility, sensory profile and scale-up. Document what changed, why it changed and what the next batch must prove.</p></div>
       <div class="value-card"><div class="eyebrow">Quality &amp; regulatory</div><h3>Make every release decision defensible.</h3><p>Own batch documentation, COA review and deviation handling. Keep specifications, analytical results and supplier records aligned before material leaves the site.</p></div>
       <div class="value-card"><div class="eyebrow">International business</div><h3>Build technical relationships, not transactions.</h3><p>Manage quotations, forecasts and a long sales cycle across Europe, North America and Asia. Translate a customer's application into a specification our team can execute.</p></div>
       <div class="value-card"><div class="eyebrow">Supply chain &amp; operations</div><h3>Protect traceability from batch to dispatch.</h3><p>Coordinate production, packaging, documentation and express shipping without losing lot identity. Solve constraints before they become customer delays.</p></div>
@@ -222,7 +223,7 @@ def build_impact():
             "@id": SITE + "/impact-careers#webpage",
             "url": SITE + "/impact-careers",
             "name": "Impact & Careers — SR Biotek",
-            "description": clamp_desc("SR Biotek's commitments to corporate giving, research access, environmental responsibility, community and careers in Seongnam, Korea."),
+            "description": clamp_desc("SR Biotek's commitments to corporate giving, research access, environmental responsibility, community and careers in Hong Kong."),
             "datePublished": PUBLISHED,
             "dateModified": UPDATED,
             "isPartOf": {"@id": SITE + "/#website"},
@@ -232,7 +233,7 @@ def build_impact():
         breadcrumb_schema([("Home", "/"), ("Impact & Careers", "/impact-careers")]),
     ]
     title = "Impact & Careers — SR Biotek"
-    desc = "SR Biotek's commitments to corporate giving, research access, environmental responsibility, community and careers in Seongnam, Korea."
+    desc = "SR Biotek's commitments to corporate giving, research access, environmental responsibility, community and careers in Hong Kong."
     write("impact-careers.html", page(title, desc, "/impact-careers", body, schema, active="impact",
                                       og_image="/assets/img/og/impact-careers.png",
                                       keywords="SR Biotek impact, careers, corporate giving, research support, environmental responsibility"))
@@ -362,7 +363,7 @@ def build_contact():
         </a>
         <a class="contact-method" href="tel:{PHONE_TEL}">
           <span class="cm-icon">{icon("phone")}</span>
-          <div><h3>Telephone</h3><p>{PHONE}</p><small>Mon–Sat, 09:00–18:00 UTC+8</small></div>
+          <div><h3>Telephone</h3><p>{PHONE}</p><small>Mon–Sat, 09:00–18:00 Hong Kong Time (UTC+8)</small></div>
         </a>
         <div class="contact-method">
           <span class="cm-icon">{icon("pin")}</span>
@@ -432,14 +433,14 @@ def build_contact():
             "@id": SITE + "/contact#webpage",
             "url": SITE + "/contact",
             "name": "Contact SR Biotek — WhatsApp & Email Quote",
-            "description": clamp_desc("Contact SR Biotek for bulk research peptide quotes. WhatsApp +86 15866781826, email info@srbiotek.org, or send the RFQ form."),
+            "description": clamp_desc("Contact SR Biotek for cosmetic, anti-aging and repair peptide quotes. WhatsApp +86 15866781826, email info@srbiotek.org, or send the RFQ form."),
             "isPartOf": {"@id": SITE + "/#website"},
             "mainEntity": org_node(),
             "inLanguage": "en",
         },
     ]
     title = "Contact SR Biotek — WhatsApp & Email Quote"
-    desc = "Contact SR Biotek for bulk research peptide quotes. WhatsApp +86 15866781826, email info@srbiotek.org, or send the RFQ form."
+    desc = "Contact SR Biotek for cosmetic, anti-aging and repair peptide quotes. WhatsApp +86 15866781826, email info@srbiotek.org, or send the RFQ form."
     write("contact.html", page(title, desc, "/contact", body, schema, active="contact",
                                og_image="/assets/img/og/contact.png", keywords="contact SR Biotek, peptide supplier WhatsApp, research peptide quote"))
 
@@ -482,7 +483,7 @@ def build_privacy():
     <p>We share only what is necessary with service providers such as couriers, banks, customs brokers and — where you request third-party testing — the nominated laboratory. We may disclose information if required by law or to protect our legal rights.</p>
 
     <h2>International transfers</h2>
-    <p>Our team is based in Korea and works with partners and carriers worldwide. If you are in the EEA or UK, your information may be transferred outside your region. We take reasonable steps to ensure that recipients handle it under appropriate confidentiality and data-protection terms.</p>
+    <p>Our team is based in Hong Kong and works with partners and carriers worldwide. If you are in the EEA or UK, your information may be transferred outside your region. We take reasonable steps to ensure that recipients handle it under appropriate confidentiality and data-protection terms.</p>
 
     <h2>Retention</h2>
     <p>Quotation correspondence is kept for as long as needed to support the commercial relationship and applicable record-keeping requirements. You can ask us to delete inquiry data that is not required for an active order or a legal obligation.</p>
@@ -556,7 +557,7 @@ def build_terms():
     <p>To the maximum extent permitted by law, our aggregate liability for any claim arising from an order is limited to the amount paid for the affected product. We are not liable for indirect, incidental or consequential loss, including lost research time, lost profits or reputational harm.</p>
 
     <h2>11. Governing law</h2>
-    <p>These terms are governed by the laws of the Republic of Korea. The parties will first attempt to resolve any dispute in good faith; failing that, the courts of Seongnam, Gyeonggi-do, have jurisdiction.</p>
+    <p>These terms are governed by the laws of the Hong Kong Special Administrative Region. The parties will first attempt to resolve any dispute in good faith; failing that, the courts of Hong Kong have jurisdiction.</p>
 
     <h2>12. Contact</h2>
     <p>{e(COMPANY)}<br>{e(ADDRESS)}<br><a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="tel:{PHONE_TEL}">{PHONE}</a></p>
@@ -619,7 +620,7 @@ def build_corporate():
     write("about/sr-biotek-corporate-relaunch.html", page(
         CORPORATE_TITLE, CORPORATE_DESC, CORPORATE_PATH, corporate_body(), corporate_schema(),
         og_type="article", og_image="/assets/img/og/home.png",
-        keywords="SR Biotek corporate relaunch, SR Biotek Inc., company restructuring, company reopening, research peptide supplier",
+        keywords="SR Biotek corporate relaunch, SR (Hongkong) Biotek Inc., Hong Kong peptide company, company restructuring, company reopening, cosmetic peptides",
     ))
 
 
@@ -765,17 +766,18 @@ def build_llms():
     lines = [
         "# SR Biotek",
         "",
-        "> SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based cosmetics OEM/ODM company specializing in advanced biomaterials and new-technology ingredients, headquartered in Seongnam, Korea. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.",
+        "> SR Biotek is the peptide brand of SR (Hongkong) Biotek Inc., a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. Registered in Hong Kong on 1 May 2023, with its office in Wan Chai. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and selected NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.",
         "",
         "Canonical domain: https://srbiotek.org",
         f"Last updated: {UPDATED}",
         "",
         "## Company",
         f"- Legal name: {COMPANY}",
+        f"- Registered: {REGISTERED_HUMAN}, Hong Kong",
         f"- Address: {ADDRESS}",
         f"- Phone / WhatsApp: {PHONE}",
         f"- Email: {EMAIL}",
-        "- Business: cosmetics OEM/ODM, advanced biomaterials, and specialty-ingredient export",
+        "- Business: integrated trading and manufacturing; cosmetic, anti-aging and repair peptides",
         "- Minimum order: one 10-vial kit (peptides); 10 g (bulk NMN)",
         "- Documentation: batch COA, HPLC chromatogram, ESI-MS, SDS; third-party testing on request",
         "",
@@ -790,7 +792,7 @@ def build_llms():
         f"- Source pages: {SITE}/quality, {SITE}/products/ and {SITE}/terms.",
         "",
         "## Update log",
-        f"- {UPDATED}: added the Research Notes product encyclopedia and refreshed site dates.",
+        f"- {UPDATED}: updated the legal entity to SR (Hongkong) Biotek Inc., the Hong Kong registered office address and the 1 May 2023 registration date.",
         "- 2026-12-01: added six specialty actives, refreshed public prices, added four category pages, the Quality & Documentation page and per-product identity sources.",
         "- 2026-11-27: rebranded to SR Biotek and migrated the canonical domain to srbiotek.org.",
         "",

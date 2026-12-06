@@ -1,16 +1,17 @@
 # SR Biotek
 
-> SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based cosmetics OEM/ODM company specializing in advanced biomaterials and new-technology ingredients, headquartered in Seongnam, Korea. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.
+> SR Biotek is the peptide brand of SR (Hongkong) Biotek Inc., a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. Registered in Hong Kong on 1 May 2023, with its office in Wan Chai. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and selected NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.
 
 Canonical domain: https://srbiotek.org
 Last updated: 2026-12-07
 
 ## Company
-- Legal name: SR biotek Inc.
-- Address: B101, B101-1~3 Sicox Tower, 484 Dunchon-daero, Jungwon-gu, Seongnam-si, Gyeonggi-do, Republic of Korea
+- Legal name: SR (Hongkong) Biotek Inc.
+- Registered: 1 May 2023, Hong Kong
+- Address: Room B201-1~5, Regus, Central Plaza, 18 Harbour Road, Wan Chai, Hong Kong
 - Phone / WhatsApp: +86 15866781826
 - Email: info@srbiotek.org
-- Business: cosmetics OEM/ODM, advanced biomaterials, and specialty-ingredient export
+- Business: integrated trading and manufacturing; cosmetic, anti-aging and repair peptides
 - Minimum order: one 10-vial kit (peptides); 10 g (bulk NMN)
 - Documentation: batch COA, HPLC chromatogram, ESI-MS, SDS; third-party testing on request
 
@@ -25,7 +26,7 @@ Last verified: 2026-12-07
 - Source pages: https://srbiotek.org/quality, https://srbiotek.org/products/ and https://srbiotek.org/terms.
 
 ## Update log
-- 2026-12-07: added the Research Notes product encyclopedia and refreshed site dates.
+- 2026-12-07: updated the legal entity to SR (Hongkong) Biotek Inc., the Hong Kong registered office address and the 1 May 2023 registration date.
 - 2026-12-01: added six specialty actives, refreshed public prices, added four category pages, the Quality & Documentation page and per-product identity sources.
 - 2026-11-27: rebranded to SR Biotek and migrated the canonical domain to srbiotek.org.
 

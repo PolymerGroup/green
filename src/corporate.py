@@ -1,18 +1,18 @@
 # -*- coding: utf-8 -*-
 """Corporate relaunch flagship article."""
-from data import (SITE, BRAND, COMPANY, ADDRESS, EMAIL, PHONE, UPDATED)
+from data import (SITE, BRAND, COMPANY, ADDRESS, EMAIL, PHONE, UPDATED, REGISTERED_HUMAN)
 from ui import e, icon, breadcrumb, cta_band, faq_block
 from build import org_node, breadcrumb_schema, faq_schema
 
 PATH = "/about/sr-biotek-corporate-relaunch"
 TITLE = "SR Biotek Corporate Relaunch | A New Chapter"
 H1 = "SR Biotek Corporate Relaunch: A New Chapter Built on Quality, Focus, and Customer Commitment"
-DESC = ("SR Biotek enters a new operating chapter with a refocused research-materials "
-        "catalogue, clearer documentation and a renewed customer commitment.")
+DESC = ("SR Biotek enters a new operating chapter with a refocused cosmetic, anti-aging and "
+        "repair peptide portfolio, clearer documentation and a renewed customer commitment.")
 
 FAQS = [
     ("What is SR Biotek?",
-     "SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based company. Its current catalogue covers research peptides, cosmetic actives, blend kits and NAD+/NMN raw materials. Products are supplied for laboratory research and formulation evaluation only."),
+     "SR Biotek is the peptide brand of SR (Hongkong) Biotek Inc., a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. Its current catalogue also covers research materials, blend kits and selected NAD+/NMN raw materials. Products are supplied for laboratory research and formulation evaluation only."),
     ("Why did SR Biotek undergo corporate restructuring?",
      "The company describes a period of corporate restructuring and business transition. This page explains the business response to that period, but it does not state the legal type, case number, court or outcome of any proceeding. Those details should be confirmed through official filings and professional advice."),
     ("Has SR Biotek reopened?",
@@ -34,7 +34,7 @@ def article_body():
     return f'''<section class="page-hero">
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("About", "/about"), ("Corporate relaunch", None)])}
-    <div class="eyebrow">Corporate relaunch · SR Biotek Inc.</div>
+    <div class="eyebrow">Corporate relaunch · SR (Hongkong) Biotek Inc.</div>
     <h1>{e(H1)}</h1>
     <p>{e(DESC)}</p>
     <div class="article-meta"><span>SR Biotek Corporate Communications</span><span>Published 2026-12-07</span><span>Updated {e(UPDATED)}</span></div>
@@ -44,7 +44,7 @@ def article_body():
 <section class="section">
   <div class="wrap article-layout">
     <article class="article-body">
-      <p class="note-summary" id="article-summary">SR Biotek Inc. is a Korea-based company whose current research-materials catalogue covers research peptides, cosmetic actives, blend kits and NAD+/NMN raw materials. After a period of corporate restructuring and business transition, the company is entering a new operating chapter with a narrower product focus, clearer documentation and a renewed customer commitment.</p>
+      <p class="note-summary" id="article-summary">SR (Hongkong) Biotek Inc. is a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. Registered on {e(REGISTERED_HUMAN)}, the company is entering a new operating chapter with a narrower product focus, clearer documentation and a renewed customer commitment.</p>
 
       <h2 id="s1">A new chapter, not a rewrite of history</h2>
       <p>A corporate relaunch is easy to describe in slogans and difficult to do in practice. The useful question is not whether a company can say it has changed. The useful question is whether the change is visible in what it sells, how it describes it and how it responds when a customer asks for evidence.</p>
@@ -112,8 +112,9 @@ def article_body():
         <div class="eyebrow">At a glance</div>
         <ul class="aside-links">
           <li><strong>Legal name:</strong> {e(COMPANY)}</li>
+          <li><strong>Registered:</strong> {e(REGISTERED_HUMAN)}, Hong Kong</li>
           <li><strong>Brand:</strong> {e(BRAND)}</li>
-          <li><strong>Base:</strong> Seongnam, Korea</li>
+          <li><strong>Base:</strong> Wan Chai, Hong Kong</li>
           <li><strong>Current catalogue:</strong> 40 molecules · 87 pack configurations</li>
           <li><strong>Use:</strong> laboratory research and formulation evaluation only</li>
         </ul>
@@ -167,7 +168,7 @@ def article_schema():
             "isPartOf": {"@id": SITE + "/#website"},
             "image": [SITE + "/assets/img/og/home.png"],
             "inLanguage": "en",
-            "keywords": "SR Biotek corporate relaunch, SR Biotek Inc., company restructuring, research peptides, product portfolio, quality commitment",
+            "keywords": "SR Biotek corporate relaunch, SR (Hongkong) Biotek Inc., Hong Kong peptide company, company restructuring, cosmetic peptides, product portfolio, quality commitment",
         },
         breadcrumb_schema([("Home", "/"), ("About", "/about"), ("Corporate relaunch", PATH)]),
         faq_schema(FAQS, url + "#faq"),

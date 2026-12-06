@@ -56,7 +56,7 @@ for path in pages:
             errors.append(f"{r}: old inquiry panel still present")
         if "wa-float" in raw:
             errors.append(f"{r}: floating WhatsApp still present")
-        if "SR biotek Inc." not in raw:
+        if "SR (Hongkong) Biotek Inc." not in raw:
             errors.append(f"{r}: supplier missing")
         if "Key Technical &amp; Supplier Summary" not in raw and "Key Technical & Supplier Summary" not in raw:
             errors.append(f"{r}: summary missing")
@@ -104,7 +104,7 @@ for bot in ("GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "Sitemap:
 llms = (PUB / "llms.txt").read_text(encoding="utf-8")
 if llms.count("https://srbiotek.org/products/") < 34:
     errors.append("llms.txt product links < 34")
-if "SR biotek Inc." not in llms:
+if "SR (Hongkong) Biotek Inc." not in llms:
     errors.append("llms missing company")
 if "info@srbiotek.org" not in llms:
     errors.append("llms missing email")
@@ -124,7 +124,7 @@ for name in required_imgs:
 for path in pages:
     raw = path.read_text(encoding="utf-8")
     r = str(path.relative_to(PUB)).replace("\\", "/")
-    for bad in ("Fousi", ".pages.dev", "http://srbiotek.org"):
+    for bad in ("Fousi", ".pages.dev", "http://srbiotek.org", "SR biotek Inc.", "SR Biotek Inc.", "Seongnam", "Sicox Tower"):
         if bad in raw:
             errors.append(f"{r}: forbidden {bad}")
     if "For Laboratory Research and Formulation Evaluation Use Only. Not for Human or Veterinary Use." not in raw:
@@ -143,12 +143,14 @@ if "Send the products, pack size and destination." not in contact:
 if "breadcrumb" in contact:
     errors.append("contact: breadcrumb still present")
 about = (PUB / "about.html").read_text(encoding="utf-8")
-if "Bulk research peptides and actives, with documentation you can verify." not in about:
+if "Cosmetic, anti-aging and repair peptides, with documentation you can verify." not in about:
     errors.append("about: H1 not updated")
-if "OEM/ODM" not in about:
-    errors.append("about: OEM/ODM copy missing")
-if "ALTUM" not in about:
-    errors.append("about: company technology profile missing")
+if "1 May 2023" not in about:
+    errors.append("about: registration date missing")
+if "Wan Chai, Hong Kong" not in about:
+    errors.append("about: Hong Kong address missing")
+if "integrated trading and manufacturing" not in about:
+    errors.append("about: business description missing")
 
 # JSON-LD parse all
 for path in pages:

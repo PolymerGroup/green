@@ -140,8 +140,9 @@ def org_node():
         "@id": SITE + "/#organization",
         "name": BRAND,
         "legalName": COMPANY,
-        "alternateName": ["SR biotek Inc.", "SRBiotek"],
+        "alternateName": ["SR Biotek", "SRBiotek"],
         "url": SITE + "/",
+        "foundingDate": "2023-05-01",
         "logo": {
             "@type": "ImageObject",
             "url": SITE + "/assets/img/logo-512.png",
@@ -149,9 +150,8 @@ def org_node():
             "height": 512,
         },
         "image": SITE + "/assets/img/og/home.png",
-        "description": ("Korea-based OEM/ODM and specialty-ingredient supplier of research-grade cosmetic peptides, "
-                        "repair and bioregulator peptides, GLOW/KLOW blends and NAD+/NMN raw materials, "
-                        "headquartered in Seongnam."),
+        "description": ("Hong Kong-registered integrated trading and manufacturing company focused on "
+                        "cosmetic, anti-aging and repair peptides, with a documented research-material catalogue."),
         "email": EMAIL,
         "telephone": PHONE_TEL,
         "sameAs": [
@@ -162,11 +162,10 @@ def org_node():
         "areaServed": "Worldwide",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "B101, B101-1~3 Sicox Tower, 484 Dunchon-daero",
-            "addressLocality": "Seongnam-si",
-            "addressRegion": "Gyeonggi-do",
-            "postalCode": "13229",
-            "addressCountry": "KR",
+            "streetAddress": "Room B201-1~5, Regus, Central Plaza, 18 Harbour Road",
+            "addressLocality": "Wan Chai",
+            "addressRegion": "Hong Kong",
+            "addressCountry": "HK",
         },
         "contactPoint": [
             {
@@ -174,15 +173,15 @@ def org_node():
                 "telephone": PHONE_TEL,
                 "contactType": "sales",
                 "email": EMAIL,
-                "availableLanguage": ["English", "Korean", "Chinese"],
+                "availableLanguage": ["English", "Chinese"],
                 "areaServed": "Worldwide",
             }
         ],
         "knowsAbout": [
-            "research peptides", "cosmetic peptides", "copper peptides", "GHK-Cu", "BPC-157",
-            "TB-500", "NAD+", "NMN", "peptide synthesis", "HPLC purity", "lyophilized peptides",
+            "cosmetic peptides", "anti-aging peptides", "repair peptides", "copper peptides", "GHK-Cu",
+            "BPC-157", "TB-500", "NAD+", "NMN", "peptide synthesis", "HPLC purity", "lyophilized peptides",
         ],
-        "slogan": "Research-grade peptides, documented batch by batch.",
+        "slogan": "Cosmetic, anti-aging and repair peptides, documented batch by batch.",
     }
 
 
@@ -192,10 +191,10 @@ def website_node():
         "@id": SITE + "/#website",
         "url": SITE + "/",
         "name": BRAND,
-        "alternateName": ["SR Biotek", "SR Biotek Inc.", "SRBiotek"],
+        "alternateName": ["SR Biotek", "SR (Hongkong) Biotek Inc.", "SRBiotek"],
         "publisher": {"@id": SITE + "/#organization"},
         "inLanguage": "en",
-        "description": ("Bulk research peptides, cosmetic actives and NAD+/NMN raw materials with "
+        "description": ("Cosmetic, anti-aging and repair peptides, plus research materials, with "
                         "batch COA, HPLC and MS documentation."),
         "potentialAction": {
             "@type": "SearchAction",
@@ -223,7 +222,7 @@ HOME_FAQS = [
     ("Are SR Biotek products intended for human use?",
      "No. Every product is supplied strictly for laboratory research and formulation evaluation, and is not for human or veterinary use. We do not provide dosage guidance, medical advice or retail-ready finished products."),
     ("Are you a manufacturer or a trading company?",
-     "SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based cosmetics OEM/ODM company specializing in advanced biomaterials and new-technology ingredients. Our team manages synthesis, purification, fill-finish and batch documentation through a qualified production network."),
+     "SR Biotek is the peptide brand of SR (Hongkong) Biotek Inc., a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. Our team manages product sourcing, specification review, fill-finish coordination and batch documentation through qualified manufacturing partners."),
     ("Can I review a COA or request a sample before ordering?",
      "Yes. Send the molecule, pack size and intended application and we will share the current batch COA, MS spectrum and SDS. Paid samples are available for most catalogue items; sample freight is quoted separately."),
     ("What is the minimum order quantity?",
@@ -255,11 +254,11 @@ def build_home():
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <div class="hero-kicker">
-        <span class="pill"><span class="dot"></span> B2B research supplier</span>
-        <span class="pill">Seongnam, Korea · worldwide</span>
+        <span class="pill"><span class="dot"></span> B2B peptide supplier</span>
+        <span class="pill">Hong Kong · worldwide</span>
       </div>
-      <h1 class="hero-title">Research peptides and NAD<sup>+</sup>, <span class="accent">documented batch by batch.</span></h1>
-      <p class="hero-sub">SR Biotek supplies ≥99% HPLC-purified cosmetic, repair and longevity peptides to laboratories, formulators and ingredient buyers. COA and MS data with every batch. Transparent USD pricing, low minimums, English-language support.</p>
+      <h1 class="hero-title">Cosmetic, <span class="nowrap">anti-aging</span> and repair peptides, <span class="accent">documented batch by batch.</span></h1>
+      <p class="hero-sub">SR (Hongkong) Biotek Inc. supplies cosmetic, anti-aging and repair peptides — plus selected NAD+/NMN raw materials — to laboratories, formulators and ingredient buyers. COA and MS data with every batch. Transparent USD pricing, low minimums, English-language support.</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="/products/">Browse Catalogue</a>
         <a class="btn btn-ghost btn-lg" href="/contact#rfq">Request Quote</a>
@@ -408,8 +407,8 @@ def build_home():
             "@type": "WebPage",
             "@id": SITE + "/#webpage",
             "url": SITE + "/",
-            "name": "Research Peptide & NAD+ Supplier | SR Biotek",
-            "description": clamp_desc("Research peptides, cosmetic actives and NAD+/NMN from Seongnam, Korea. ≥99% HPLC, COA and MS data with every batch. Request a quote."),
+            "name": "Cosmetic, Anti-Aging & Repair Peptides | SR Biotek",
+            "description": clamp_desc("Hong Kong-registered SR (Hongkong) Biotek Inc. supplies cosmetic, anti-aging and repair peptides with batch COA, HPLC and MS documentation."),
             "datePublished": PUBLISHED,
             "dateModified": UPDATED,
             "isPartOf": {"@id": SITE + "/#website"},
@@ -419,8 +418,8 @@ def build_home():
         },
         faq_schema(faqs, SITE + "/#faq"),
     ]
-    title = "Research Peptide & NAD+ Supplier | SR Biotek"
-    desc = "Research peptides, cosmetic actives and NAD+/NMN from Seongnam, Korea. ≥99% HPLC, COA and MS data with every batch. Request a quote."
+    title = "Cosmetic, Anti-Aging & Repair Peptides | SR Biotek"
+    desc = "Hong Kong-registered SR (Hongkong) Biotek Inc. supplies cosmetic, anti-aging and repair peptides with batch COA, HPLC and MS documentation."
     html = page(title, desc, "/", body, schema, active="home", og_image="/assets/img/og/home.png")
     write("index.html", html)
 
@@ -573,8 +572,8 @@ def build_products_index():
     body = f'''<section class="page-hero">
   <div class="wrap">
     {breadcrumb([("Home", "/"), ("Products", None)])}
-    <h1>Bulk research peptides, organised by what you are formulating.</h1>
-    <p>{len(PRODUCTS)} molecules across cosmetic and anti-aging actives, tissue-repair and bioregulator peptides, GLOW/KLOW blends, and NAD+/NMN raw materials. Every size of a molecule is aggregated on one page, with SKUs, MOQ and a batch COA.</p>
+    <h1>Cosmetic, <span class="nowrap">anti-aging</span> and repair peptides, organised by what you are formulating.</h1>
+    <p>{len(PRODUCTS)} molecules across cosmetic and anti-aging actives, tissue-repair and bioregulator peptides, GLOW/KLOW blends, and selected NAD+/NMN raw materials. Every size of a molecule is aggregated on one page, with SKUs, MOQ and a batch COA.</p>
     <form class="hero-search" action="/products/" method="get" role="search">
       <label class="sr-only" for="catalog-search">Search products</label>
       <div class="search-box">{icon("search")}<input id="catalog-search" name="q" type="search" placeholder="Search name, CAS or application…" autocomplete="off"></div>
@@ -620,8 +619,8 @@ def build_products_index():
             "@type": "CollectionPage",
             "@id": SITE + "/products/#webpage",
             "url": SITE + "/products/",
-            "name": "Research Peptide & Active Catalog | SR Biotek",
-            "description": clamp_desc(f"Browse {len(PRODUCTS)} bulk research peptides and specialty actives: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, NAD+, NMN, TMG and CoQ10."),
+            "name": "Cosmetic & Repair Peptide Catalogue | SR Biotek",
+            "description": clamp_desc(f"Browse {len(PRODUCTS)} cosmetic, anti-aging and repair peptides: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, NAD+, NMN and more."),
             "isPartOf": {"@id": SITE + "/#website"},
             "inLanguage": "en",
         },
@@ -637,10 +636,10 @@ def build_products_index():
         },
         breadcrumb_schema([("Home", "/"), ("Products", "/products/")]),
     ]
-    title = "Research Peptide & Active Catalog | SR Biotek"
-    desc = f"Browse {len(PRODUCTS)} bulk research peptides and specialty actives: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, NAD+, NMN, TMG and CoQ10."
+    title = "Cosmetic & Repair Peptide Catalogue | SR Biotek"
+    desc = f"Browse {len(PRODUCTS)} cosmetic, anti-aging and repair peptides: GHK-Cu, AHK-Cu, Snap-8, Matrixyl, BPC-157, TB-500, GLOW, KLOW, Epithalon, NAD+, NMN and more."
     write("products/index.html", page(title, desc, "/products/", body, schema, active="products",
-                                     og_image="/assets/img/og/products.png", keywords="bulk research peptides, peptide catalog, cosmetic peptides, BPC-157, GHK-Cu, NAD+, NMN"))
+                                     og_image="/assets/img/og/products.png", keywords="cosmetic peptides, anti-aging peptides, repair peptides, peptide catalog, BPC-157, GHK-Cu, NAD+, NMN"))
 
 
 # ---------------------------------------------------------------------------
@@ -876,7 +875,7 @@ def build_product(p):
       </div>
 
       {disclaimer()}
-      {cite_box(p["full_name"] + " — Bulk Research Supplier", p["path"])}
+      {cite_box(p["full_name"] + " — Documented Peptide Supplier", p["path"])}
     </div>
 
 </section>

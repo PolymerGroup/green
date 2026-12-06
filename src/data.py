@@ -7,10 +7,12 @@ source workbook are intentionally NOT included: the public site is quote-based.
 
 SITE = "https://srbiotek.org"
 BRAND = "SR Biotek"
-COMPANY = "SR biotek Inc."
-ADDRESS = ("B101, B101-1~3 Sicox Tower, 484 Dunchon-daero, "
-           "Jungwon-gu, Seongnam-si, Gyeonggi-do, Republic of Korea")
-ADDRESS_SHORT = "Seongnam, Gyeonggi-do, Korea"
+COMPANY = "SR (Hongkong) Biotek Inc."
+ADDRESS = ("Room B201-1~5, Regus, Central Plaza, 18 Harbour Road, "
+           "Wan Chai, Hong Kong")
+ADDRESS_SHORT = "Wan Chai, Hong Kong"
+REGISTERED = "2023-05-01"
+REGISTERED_HUMAN = "1 May 2023"
 PHONE = "+86 15866781826"
 PHONE_TEL = "+8615866781826"
 WHATSAPP = "https://wa.me/8615866781826"

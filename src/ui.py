@@ -5,12 +5,12 @@ import json
 import re
 
 from data import (
-    SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
+    SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, REGISTERED_HUMAN, PHONE, PHONE_TEL, WHATSAPP,
     EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, NON_SPPS_SLUGS,
     PRODUCT_PHOTOS, BULK_SLUGS, SPEC_FREE_PHOTOS,
 )
 
-WA_TEXT = "Hello%20SR%20Biotek%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
+WA_TEXT = "Hello%20SR%20Biotek%2C%20I%20would%20like%20a%20quotation%20for%20cosmetic%2C%20anti-aging%20or%20repair%20peptides."
 
 
 def e(value):
@@ -92,7 +92,7 @@ def brand(link="/", light=False):
     return (
         '<a class="brand" href="%s" aria-label="SR Biotek home">'
         '<img class="brand-logo" src="%s" alt="SR Biotek" width="183" height="36" loading="eager" decoding="async">'
-        '<span class="brand-sub">Research Peptides</span></a>'
+        '<span class="brand-sub">Peptide Ingredients</span></a>'
     ) % (e(link), src)
 
 
@@ -312,7 +312,7 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261201w">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261201y">
 <meta property="og:site_name" content="{BRAND}">
 <meta name="application-name" content="{BRAND}">
 <meta name="apple-mobile-web-app-title" content="{BRAND}">
@@ -459,7 +459,8 @@ def footer():
       <div class="footer-grid">
         <div class="footer-brand">
           {brand("/", light=True)}
-          <p>Research-grade peptides, cosmetic actives and NAD+ precursors from Seongnam, Korea. Documented batch by batch for laboratories, formulators and ingredient buyers worldwide.</p>
+          <p>Cosmetic, anti-aging and repair peptides from our Hong Kong base. Documented batch by batch for laboratories, formulators and ingredient buyers worldwide.</p>
+          <p class="footer-legal"><strong>{e(COMPANY)}</strong><br>Registered in Hong Kong on {e(REGISTERED_HUMAN)}</p>
           <div class="research-notice"><strong>For Laboratory Research and Formulation Evaluation Use Only. Not for Human or Veterinary Use.</strong></div>
           {footer_social()}
         </div>
@@ -490,7 +491,7 @@ def footer():
             <li>{icon("phone")}<a href="tel:{PHONE_TEL}">{PHONE}</a></li>
             <li>{icon("mail")}<a href="mailto:{EMAIL}">{EMAIL}</a></li>
             <li>{icon("whatsapp")}<a href="{WHATSAPP}?text={WA_TEXT}" target="_blank" rel="noopener">WhatsApp: {PHONE}</a></li>
-            <li>{icon("clock")}<span>Mon–Sat, 09:00–18:00 China Standard Time (UTC+8)</span></li>
+            <li>{icon("clock")}<span>Mon–Sat, 09:00–18:00 Hong Kong Time (UTC+8)</span></li>
           </ul>
         </div>
       </div>
@@ -503,7 +504,7 @@ def footer():
   </div>
 </footer>
 {cart_drawer()}
-<script src="/assets/js/main.js?v=20261201w" defer></script>
+<script src="/assets/js/main.js?v=20261201y" defer></script>
 </body>
 </html>'''
 

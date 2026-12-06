@@ -176,11 +176,11 @@ if any(".pages.dev" in x for x in locs):
 # required contact facts
 idx = (PUB / "index.html").read_text(encoding="utf-8")
 for needle in (
-    "SR biotek Inc.",
+    "SR (Hongkong) Biotek Inc.",
     "+86 15866781826",
     "info@srbiotek.org",
     "https://wa.me/8615866781826",
-    "Sicox Tower",
+    "Room B201-1~5",
 ):
     if needle not in idx:
         errors.append(f"index missing required fact: {needle}")
