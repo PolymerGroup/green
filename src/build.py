@@ -267,8 +267,13 @@ def build_home():
     <div class="hero-visual">
       <div class="lab-card">
         <div class="lab-card-head"><span>VVR / QC RELEASE</span><span class="lab-dots"><i></i><i></i><i></i></span></div>
-        <div class="vial-stage">{vial_svg(BY_SLUG["ghk-cu"], hero=True)}</div>
-        <div class="lab-caption"><span><b>GHK-Cu</b> · 50 mg × 10 vials</span><span>HPLC 99.2%</span></div>
+        <div class="vial-stage">
+          <a class="hero-product-link" href="/products/bpc-157" aria-label="View BPC-157 (Body Protection Compound-157), 2 mg × 10 vials">
+            <img class="hero-product-photo" src="/assets/img/products/bpc-157-2mg.webp" alt="BPC-157 (Body Protection Compound-157) — 2 mg × 10 vials research vial" width="900" height="900" fetchpriority="high" decoding="async">
+            <span class="hero-product-hint">View BPC-157</span>
+          </a>
+        </div>
+        <div class="lab-caption"><span><b>BPC-157</b> · 2 mg × 10 vials</span><span>HPLC ≥99%</span></div>
       </div>
       <div class="float-chip chip-a">{icon("chart")}<span>HPLC ≥99%<small>area purity</small></span></div>
       <div class="float-chip chip-b">{icon("flask")}<span>MS verified<small>ESI-MS identity</small></span></div>
