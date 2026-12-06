@@ -312,7 +312,7 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261201u">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261201v">
 <meta property="og:site_name" content="{BRAND}">
 <meta name="application-name" content="{BRAND}">
 <meta name="apple-mobile-web-app-title" content="{BRAND}">
@@ -502,7 +502,7 @@ def footer():
   </div>
 </footer>
 {cart_drawer()}
-<script src="/assets/js/main.js?v=20261201u" defer></script>
+<script src="/assets/js/main.js?v=20261201v" defer></script>
 </body>
 </html>'''
 
@@ -577,7 +577,9 @@ def product_card(p):
     return f'''<article class="pcard" data-cat="{p['cat']}" data-search="{e(search_blob)}">
   <div class="pcard-visual">
     <span class="pcard-cat">{e(p['cat_short'])}</span>
-    {visual}
+    <a class="pcard-image-link" href="{p['path']}" aria-label="View {e(p['name'])} product page">
+      {visual}
+    </a>
   </div>
   <div class="pcard-body">
     <h3 class="pcard-title"><a href="{p['path']}">{e(p['name'])}</a></h3>

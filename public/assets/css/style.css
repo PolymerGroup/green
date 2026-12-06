@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    SR Biotek — research peptides & NAD+/NMN
    Design system: clean lab light + deep-sea navy + research teal + copper
    ========================================================================== */
@@ -224,6 +224,11 @@ ul,ol{padding:0}
 .pcard-mini-vial{position:relative;z-index:1;width:34px;height:86px;opacity:.9}
 .pcard-mini-bulk{position:relative;z-index:1;width:46px;height:76px;opacity:.95}
 .pcard-photo{position:relative;z-index:1;height:164px;width:auto;max-width:62%;object-fit:contain;background:#fff;border-radius:10px;box-shadow:0 8px 16px rgba(7,34,47,.1)}
+.pcard-image-link{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:center;height:100%;max-width:62%;text-decoration:none;border-radius:10px}
+.pcard-image-link .pcard-photo{max-width:100%;transition:transform .18s ease}
+.pcard-image-link:hover .pcard-photo{transform:scale(1.025)}
+.pcard-image-link:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.pcard-image-link .pcard-mini-vial,.pcard-image-link .pcard-mini-bulk{flex:0 0 auto}
 .pcard-body{padding:18px 19px 17px;display:flex;flex-direction:column;flex:1}
 .pcard-title{font-size:18px;line-height:1.2;font-weight:740;letter-spacing:-.015em;margin-bottom:4px}
 .pcard-title a{color:var(--ink)}
