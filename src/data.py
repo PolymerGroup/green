@@ -2179,8 +2179,7 @@ assert all(p["variants"] for p in PRODUCTS)
 # this repository.
 # ---------------------------------------------------------------------------
 PUBLIC_PRICES = {
-    "VVR-5MQ-10": 32.83,
-    "VVR-5MQ-5": 27.68,
+    "VVR-5MQ-10": 32.83,    "VVR-5MQ-5": 27.68,
     "VVR-5MQ-50": 177.85,
     "VVR-AHK-100": 120.33,
     "VVR-AHK-50": 86.63,
@@ -2269,6 +2268,31 @@ PUBLIC_PRICES = {
 }
 
 BULK_SLUGS = {"nmn", "tmg", "ergothioneine", "r-lipoic-acid", "curcumin", "coq10", "cbd"}
+
+# Product photos are mapped by exact SKU. Variants without a photo keep the
+# generated vial render or show a "photo pending" state on the product page.
+PRODUCT_PHOTOS = {
+    "VVR-SNP-10": "/assets/img/products/snap-8-10mg.webp",
+    "VVR-MTX-10": "/assets/img/products/matrixyl-10mg.webp",
+    "VVR-BPC-2": "/assets/img/products/bpc-157-2mg.webp",
+    "VVR-TB5-2": "/assets/img/products/tb-500-2mg.webp",
+    "VVR-EPI-10": "/assets/img/products/epithalon-10mg.webp",
+    "VVR-PIN-5": "/assets/img/products/pinealon-5mg.webp",
+    "VVR-KPV-5": "/assets/img/products/kpv-5mg.webp",
+    "VVR-TA1-5": "/assets/img/products/thymosin-alpha-1-5mg.webp",
+    "VVR-ARA-10": "/assets/img/products/ara-290-10mg.webp",
+    "VVR-LL37-5": "/assets/img/products/ll-37-5mg.webp",
+    "VVR-FOX-2": "/assets/img/products/foxo4-dri-2mg.webp",
+    "VVR-SS31-5": "/assets/img/products/ss-31-5mg.webp",
+    "VVR-MOT-10": "/assets/img/products/mots-c-10mg.webp",
+    "VVR-HUM-10": "/assets/img/products/humanin-10mg.webp",
+    "VVR-COR-20": "/assets/img/products/cortagen-20mg.webp",
+    "VVR-LIV-20": "/assets/img/products/livagen-20mg.webp",
+    "VVR-CAT-20": "/assets/img/products/cartalax-20mg.webp",
+    "VVR-PAN-20": "/assets/img/products/pancragen-20mg.webp",
+    "VVR-PRO-20": "/assets/img/products/prostamax-20mg.webp",
+    "VVR-BTB-10": "/assets/img/products/bpc-157-tb-500-blend-10mg.webp",
+}
 
 for p in PRODUCTS:
     p["unit"] = "pack" if p["slug"] in BULK_SLUGS else "kit"

@@ -9,7 +9,7 @@ from urllib.parse import quote
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
     EMAIL, UPDATED, UPDATED_HUMAN, PUBLISHED, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, DEFAULT_MOQ,
-    NON_SPPS_SLUGS,
+    NON_SPPS_SLUGS, PRODUCT_PHOTOS,
 )
 from ui import (
     e, money, jsonld, icon, logo_svg, brand, head, header, footer, breadcrumb,
@@ -630,9 +630,11 @@ def build_product(p):
         short = v["label"].split(" ×")[0]
         if p["cat"] == "blend":
             short = v["label"].split(" mg")[0] + " mg blend"
-        options += ('<option value="%s" data-label="%s" data-sku="%s" data-short="%s" data-price="%.2f" data-price-label="%s"%s>%s — %s</option>'
+        options += ('<option value="%s" data-label="%s" data-sku="%s" data-short="%s" data-price="%.2f" data-price-label="%s" data-image="%s" data-image-alt="%s"%s>%s — %s</option>'
                     % (e(v["sku"]), e(v["label"]), e(v["sku"]), e(short),
                        v["price"], e(money(v["price"])),
+                       e(PRODUCT_PHOTOS.get(v["sku"], "")),
+                       e(p["full_name"] + " — " + v["label"] + " research vial"),
                        " selected" if i == 0 else "", e(v["label"]), e(v["sku"])))
 
     spec_rows = "".join(

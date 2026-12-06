@@ -334,6 +334,24 @@
       if (buySkuEl) buySkuEl.textContent = sku;
       if (vialSpec) vialSpec.textContent = short;
       if (vialSku) vialSku.textContent = sku || 'VVR-RP';
+      var photoImg = document.getElementById('product-photo');
+      var photoPending = document.getElementById('product-photo-pending');
+      if (photoImg) {
+        var image = opt.getAttribute('data-image') || '';
+        if (image) {
+          photoImg.src = image;
+          photoImg.alt = opt.getAttribute('data-image-alt') || label;
+          photoImg.hidden = false;
+          if (photoPending) photoPending.hidden = true;
+          var photoTag = document.getElementById('product-photo-tag');
+          if (photoTag) photoTag.textContent = 'Product photo · label matches selected pack size';
+        } else {
+          photoImg.hidden = true;
+          if (photoPending) photoPending.hidden = false;
+          var photoTag2 = document.getElementById('product-photo-tag');
+          if (photoTag2) photoTag2.textContent = 'Photo pending for this pack size';
+        }
+      }
     }
 
     if (variantSelect) variantSelect.addEventListener('change', refreshBuy);

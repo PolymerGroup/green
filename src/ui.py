@@ -7,6 +7,7 @@ import re
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
     EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, NON_SPPS_SLUGS,
+    PRODUCT_PHOTOS,
 )
 
 WA_TEXT = "Hello%20SR%20Biotek%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
@@ -256,7 +257,7 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261201h">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261201l">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title)}">
@@ -444,7 +445,7 @@ def footer():
   </div>
 </footer>
 {cart_drawer()}
-<script src="/assets/js/main.js?v=20261201h" defer></script>
+<script src="/assets/js/main.js?v=20261201l" defer></script>
 </body>
 </html>'''
 
@@ -504,10 +505,17 @@ def product_card(p):
     if len(p["variants"]) > 3:
         chips += '<span class="chip">+%d sizes</span>' % (len(p["variants"]) - 3)
     search_blob = " ".join([p["name"], p["full_name"], p["cas"], p["cat_short"], p["spec_summary"], " ".join(p["tags"])]).lower()
+    v0 = p["variants"][0]
+    photo = PRODUCT_PHOTOS.get(v0["sku"])
+    visual = (
+        f'<img class="pcard-photo" src="{photo}" alt="{e(p["full_name"])} — {e(v0["label"])} research vial" '
+        f'width="900" height="900" loading="lazy" decoding="async">'
+        if photo else mini_vial()
+    )
     return f'''<article class="pcard" data-cat="{p['cat']}" data-search="{e(search_blob)}">
   <div class="pcard-visual">
     <span class="pcard-cat">{e(p['cat_short'])}</span>
-    {mini_vial()}
+    {visual}
   </div>
   <div class="pcard-body">
     <h3 class="pcard-title"><a href="{p['path']}">{e(p['name'])}</a></h3>
@@ -580,6 +588,15 @@ def summary_card(p):
 
 
 def product_visual_label(p):
+    v0 = p["variants"][0]
+    has_photo = any(PRODUCT_PHOTOS.get(v["sku"]) for v in p["variants"])
+    if has_photo:
+        photo = PRODUCT_PHOTOS.get(v0["sku"], "")
+        return f'''<div class="product-visual" data-photo-visual>
+  <img class="product-photo" id="product-photo" src="{photo}" alt="{e(p["full_name"])} — {e(v0["label"])} research vial" width="900" height="900" loading="eager" decoding="async">
+  <div class="product-photo-pending" id="product-photo-pending" hidden>Photo for this pack size is being prepared. Request a photo for the exact lot.</div>
+  <span class="pv-tag" id="product-photo-tag">Product photo · label matches selected pack size</span>
+</div>'''
     return f'''<div class="product-visual">{vial_svg(p)}<span class="pv-tag">Vial render · not to scale</span></div>'''
 
 
