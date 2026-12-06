@@ -312,7 +312,7 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261201p">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261201q">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title)}">
@@ -500,7 +500,7 @@ def footer():
   </div>
 </footer>
 {cart_drawer()}
-<script src="/assets/js/main.js?v=20261201p" defer></script>
+<script src="/assets/js/main.js?v=20261201q" defer></script>
 </body>
 </html>'''
 

@@ -215,7 +215,7 @@ ul,ol{padding:0}
 .product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .pcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
 .pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line-strong)}
-.pcard-visual{position:relative;height:128px;display:flex;align-items:flex-end;justify-content:space-between;padding:16px 18px;overflow:hidden;background:linear-gradient(135deg,#eef8f6,#dfeff3)}
+.pcard-visual{position:relative;height:182px;display:flex;align-items:flex-end;justify-content:space-between;padding:16px 18px;overflow:hidden;background:linear-gradient(135deg,#eef8f6,#dfeff3)}
 .pcard-visual::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 80% 10%,rgba(14,143,143,.18),transparent 52%),linear-gradient(rgba(10,58,82,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(10,58,82,.05) 1px,transparent 1px);background-size:auto,22px 22px,22px 22px}
 .pcard[data-cat="repair"] .pcard-visual{background:linear-gradient(135deg,#eef4fa,#e2edf4)}
 .pcard[data-cat="blend"] .pcard-visual{background:linear-gradient(135deg,#f8f0e9,#f1e5da)}
@@ -223,7 +223,7 @@ ul,ol{padding:0}
 .pcard-cat{position:relative;z-index:1;font-size:9.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-2);background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.9);padding:5px 8px;border-radius:5px}
 .pcard-mini-vial{position:relative;z-index:1;width:34px;height:86px;opacity:.9}
 .pcard-mini-bulk{position:relative;z-index:1;width:46px;height:76px;opacity:.95}
-.pcard-photo{position:relative;z-index:1;height:112px;width:auto;max-width:55%;object-fit:contain;background:#fff;border-radius:10px;box-shadow:0 8px 16px rgba(7,34,47,.1)}
+.pcard-photo{position:relative;z-index:1;height:150px;width:auto;max-width:62%;object-fit:contain;background:#fff;border-radius:10px;box-shadow:0 8px 16px rgba(7,34,47,.1)}
 .pcard-body{padding:18px 19px 17px;display:flex;flex-direction:column;flex:1}
 .pcard-title{font-size:18px;line-height:1.2;font-weight:740;letter-spacing:-.015em;margin-bottom:4px}
 .pcard-title a{color:var(--ink)}
@@ -796,4 +796,5 @@ body.cart-open{overflow:hidden}
   body{background:#fff}
   .product-layout{display:block}
 }
+
 
