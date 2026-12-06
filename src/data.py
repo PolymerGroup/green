@@ -2271,7 +2271,7 @@ BULK_SLUGS = {"nmn", "tmg", "ergothioneine", "r-lipoic-acid", "curcumin", "coq10
 
 # These photos have no strength printed on the label, so one photo covers every
 # catalogue pack size for the product.
-SPEC_FREE_PHOTOS = {"glutathione", "thymalin", "nad-plus", "nmn", "aicar", "tmg", "ergothioneine", "cbd", "ghk-cu", "ahk-cu", "glow", "klow"}
+SPEC_FREE_PHOTOS = {"glutathione", "thymalin", "nad-plus", "nmn", "aicar", "tmg", "ergothioneine", "cbd", "ghk-cu", "ahk-cu", "glow", "klow", "5-amino-1mq", "r-lipoic-acid", "curcumin", "coq10"}
 
 # Product photos are mapped by exact SKU. Variants without a photo keep the
 # generated vial render or show a "photo pending" state on the product page.
@@ -2349,6 +2349,18 @@ PRODUCT_PHOTOS = {
     "VVR-AHK-100": "/assets/img/products/ahk-cu.webp",
     "VVR-GLW-70": "/assets/img/products/glow.webp",
     "VVR-KLW-80": "/assets/img/products/klow.webp",
+    "VVR-5MQ-5": "/assets/img/products/5-amino-1mq.webp",
+    "VVR-5MQ-10": "/assets/img/products/5-amino-1mq.webp",
+    "VVR-5MQ-50": "/assets/img/products/5-amino-1mq.webp",
+    "VVR-RLA-10": "/assets/img/products/r-lipoic-acid.webp",
+    "VVR-RLA-50": "/assets/img/products/r-lipoic-acid.webp",
+    "VVR-RLA-100": "/assets/img/products/r-lipoic-acid.webp",
+    "VVR-CUR-100": "/assets/img/products/curcumin.webp",
+    "VVR-CUR-500": "/assets/img/products/curcumin.webp",
+    "VVR-CUR-1KG": "/assets/img/products/curcumin.webp",
+    "VVR-COQ-100": "/assets/img/products/coq10.webp",
+    "VVR-COQ-500": "/assets/img/products/coq10.webp",
+    "VVR-COQ-1KG": "/assets/img/products/coq10.webp",
 }
 
 for p in PRODUCTS:
