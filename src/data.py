@@ -2269,6 +2269,10 @@ PUBLIC_PRICES = {
 
 BULK_SLUGS = {"nmn", "tmg", "ergothioneine", "r-lipoic-acid", "curcumin", "coq10", "cbd"}
 
+# These photos have no strength printed on the label, so one photo covers every
+# catalogue pack size for the product.
+SPEC_FREE_PHOTOS = {"glutathione", "thymalin", "nad-plus", "nmn", "aicar", "tmg", "ergothioneine", "cbd"}
+
 # Product photos are mapped by exact SKU. Variants without a photo keep the
 # generated vial render or show a "photo pending" state on the product page.
 PRODUCT_PHOTOS = {
@@ -2317,6 +2321,28 @@ PRODUCT_PHOTOS = {
     "VVR-BTB-10": "/assets/img/products/bpc-157-tb-500-blend-10mg.webp",
     "VVR-BTB-20": "/assets/img/products/bpc-157-tb-500-blend-20mg.webp",
     "VVR-BTB-30": "/assets/img/products/bpc-157-tb-500-blend-30mg.webp",
+    "VVR-GSH-400": "/assets/img/products/glutathione.webp",
+    "VVR-GSH-600": "/assets/img/products/glutathione.webp",
+    "VVR-GSH-1500": "/assets/img/products/glutathione.webp",
+    "VVR-THY-10": "/assets/img/products/thymalin.webp",
+    "VVR-NAD-100": "/assets/img/products/nad-plus.webp",
+    "VVR-NAD-500": "/assets/img/products/nad-plus.webp",
+    "VVR-NAD-1000": "/assets/img/products/nad-plus.webp",
+    "VVR-NMN-10G": "/assets/img/products/nmn.webp",
+    "VVR-NMN-50G": "/assets/img/products/nmn.webp",
+    "VVR-NMN-100G": "/assets/img/products/nmn.webp",
+    "VVR-NMN-1KG": "/assets/img/products/nmn.webp",
+    "VVR-AIC-50": "/assets/img/products/aicar.webp",
+    "VVR-AIC-100": "/assets/img/products/aicar.webp",
+    "VVR-TMG-100": "/assets/img/products/tmg.webp",
+    "VVR-TMG-500": "/assets/img/products/tmg.webp",
+    "VVR-TMG-1KG": "/assets/img/products/tmg.webp",
+    "VVR-EGT-10": "/assets/img/products/ergothioneine.webp",
+    "VVR-EGT-50": "/assets/img/products/ergothioneine.webp",
+    "VVR-EGT-100": "/assets/img/products/ergothioneine.webp",
+    "VVR-CBD-10": "/assets/img/products/cbd.webp",
+    "VVR-CBD-100": "/assets/img/products/cbd.webp",
+    "VVR-CBD-1KG": "/assets/img/products/cbd.webp",
 }
 
 for p in PRODUCTS:

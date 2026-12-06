@@ -344,7 +344,8 @@
           photoImg.hidden = false;
           if (photoPending) photoPending.hidden = true;
           var photoTag = document.getElementById('product-photo-tag');
-          if (photoTag) photoTag.textContent = 'Product photo · label matches selected pack size';
+          var photoVisual = photoImg.closest('[data-photo-visual]');
+          if (photoTag) photoTag.textContent = (photoVisual && photoVisual.getAttribute('data-photo-tag')) || 'Product photo · label matches selected pack size';
         } else {
           photoImg.hidden = true;
           if (photoPending) photoPending.hidden = false;

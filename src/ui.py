@@ -7,7 +7,7 @@ import re
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
     EMAIL, UPDATED, UPDATED_HUMAN, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, NON_SPPS_SLUGS,
-    PRODUCT_PHOTOS, BULK_SLUGS,
+    PRODUCT_PHOTOS, BULK_SLUGS, SPEC_FREE_PHOTOS,
 )
 
 WA_TEXT = "Hello%20SR%20Biotek%2C%20I%20would%20like%20a%20quotation%20for%20research%20peptides."
@@ -312,7 +312,7 @@ def head(title, desc, path, og_type="website", og_image="/assets/img/og/home.png
 <link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/css/style.css?v=20261201m">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261201n">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{e(title)}">
@@ -500,7 +500,7 @@ def footer():
   </div>
 </footer>
 {cart_drawer()}
-<script src="/assets/js/main.js?v=20261201m" defer></script>
+<script src="/assets/js/main.js?v=20261201n" defer></script>
 </body>
 </html>'''
 
@@ -562,13 +562,14 @@ def product_card(p):
     search_blob = " ".join([p["name"], p["full_name"], p["cas"], p["cat_short"], p["spec_summary"], " ".join(p["tags"])]).lower()
     v0 = p["variants"][0]
     photo = PRODUCT_PHOTOS.get(v0["sku"])
-    if p["slug"] in BULK_SLUGS:
-        visual = mini_bulk()
-    elif photo:
+    if photo:
+        alt = p["full_name"] if p["slug"] in SPEC_FREE_PHOTOS else p["full_name"] + " — " + v0["label"] + " research vial"
         visual = (
-            f'<img class="pcard-photo" src="{photo}" alt="{e(p["full_name"])} — {e(v0["label"])} research vial" '
+            f'<img class="pcard-photo" src="{photo}" alt="{e(alt)}" '
             f'width="900" height="900" loading="lazy" decoding="async">'
         )
+    elif p["slug"] in BULK_SLUGS:
+        visual = mini_bulk()
     else:
         visual = mini_vial()
     return f'''<article class="pcard" data-cat="{p['cat']}" data-search="{e(search_blob)}">
@@ -647,17 +648,25 @@ def summary_card(p):
 
 
 def product_visual_label(p):
-    if p["slug"] in BULK_SLUGS:
-        return f'''<div class="product-visual">{bulk_svg(p)}<span class="pv-tag">Bulk pack · net weight shown</span></div>'''
     v0 = p["variants"][0]
     has_photo = any(PRODUCT_PHOTOS.get(v["sku"]) for v in p["variants"])
     if has_photo:
         photo = PRODUCT_PHOTOS.get(v0["sku"], "")
-        return f'''<div class="product-visual" data-photo-visual>
-  <img class="product-photo" id="product-photo" src="{photo}" alt="{e(p["full_name"])} — {e(v0["label"])} research vial" width="900" height="900" loading="eager" decoding="async">
+        spec_free = p["slug"] in SPEC_FREE_PHOTOS
+        alt = p["full_name"] if spec_free else p["full_name"] + " — " + v0["label"] + " research vial"
+        if p["slug"] in BULK_SLUGS:
+            tag = "Product photo · representative vial; bulk packed"
+        elif spec_free:
+            tag = "Product photo · applies to all pack sizes"
+        else:
+            tag = "Product photo · label matches selected pack size"
+        return f'''<div class="product-visual" data-photo-visual data-photo-tag="{e(tag)}">
+  <img class="product-photo" id="product-photo" src="{photo}" alt="{e(alt)}" width="900" height="900" loading="eager" decoding="async">
   <div class="product-photo-pending" id="product-photo-pending" hidden>Photo for this pack size is being prepared. Request a photo for the exact lot.</div>
-  <span class="pv-tag" id="product-photo-tag">Product photo · label matches selected pack size</span>
+  <span class="pv-tag" id="product-photo-tag">{e(tag)}</span>
 </div>'''
+    if p["slug"] in BULK_SLUGS:
+        return f'''<div class="product-visual">{bulk_svg(p)}<span class="pv-tag">Bulk pack · net weight shown</span></div>'''
     return f'''<div class="product-visual">{vial_svg(p)}<span class="pv-tag">Vial render · not to scale</span></div>'''
 
 

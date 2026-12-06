@@ -9,7 +9,7 @@ from urllib.parse import quote
 from data import (
     SITE, BRAND, COMPANY, ADDRESS, ADDRESS_SHORT, PHONE, PHONE_TEL, WHATSAPP,
     EMAIL, UPDATED, UPDATED_HUMAN, PUBLISHED, CATEGORIES, CATEGORY_PAGES, PRODUCTS, BY_SLUG, DEFAULT_MOQ,
-    NON_SPPS_SLUGS, PRODUCT_PHOTOS,
+    NON_SPPS_SLUGS, PRODUCT_PHOTOS, SPEC_FREE_PHOTOS,
 )
 from ui import (
     e, money, jsonld, icon, logo_svg, brand, head, header, footer, breadcrumb,
@@ -634,7 +634,8 @@ def build_product(p):
                     % (e(v["sku"]), e(v["label"]), e(v["sku"]), e(short),
                        v["price"], e(money(v["price"])),
                        e(PRODUCT_PHOTOS.get(v["sku"], "")),
-                       e(p["full_name"] + " — " + v["label"] + " research vial"),
+                       e(p["full_name"] if p["slug"] in SPEC_FREE_PHOTOS
+                         else p["full_name"] + " — " + v["label"] + " research vial"),
                        " selected" if i == 0 else "", e(v["label"]), e(v["sku"])))
 
     spec_rows = "".join(
