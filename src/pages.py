@@ -11,6 +11,8 @@ from ui import e, money, icon, breadcrumb, cta_band, faq_block
 from build import (
     write, page, clamp_desc, org_node, breadcrumb_schema, faq_schema, OUT,
 )
+from notes import (NOTES, NOTE_BY_SLUG, NOTE_DATE, SEO_TITLES, note_path, hub_body, note_body,
+                   hub_schema, note_schema)
 
 
 def build_about():
@@ -591,6 +593,24 @@ def build_404():
                            "/404", body, [], og_image="/assets/img/og/home.png", noindex=True))
 
 
+def build_research_notes():
+    write("research-notes.html", page(
+        "Research Notes | SR Biotek",
+        "Product encyclopedia notes on research peptides, cosmetic actives, NAD+/NMN and analytical documentation from SR Biotek.",
+        "/research-notes", hub_body(), hub_schema(),
+        keywords="research notes, peptide encyclopedia, research peptide reference, NAD+ reference",
+        og_image="/assets/img/og/home.png",
+    ))
+    for n in NOTES:
+        seo_title = SEO_TITLES.get(n["slug"], n["title"] + " | SR Biotek")
+        write("research-notes/" + n["slug"] + ".html", page(
+            seo_title, n["description"], note_path(n["slug"]), note_body(n), note_schema(n),
+            og_type="article",
+            og_image="/assets/img/og/" + n["products"][0] + ".png",
+            keywords=n["kicker"] + ", SR Biotek, research material, COA, specifications",
+        ))
+
+
 def build_sitemap():
     pages = [
         ("/", "1.0", "weekly"),
@@ -605,6 +625,9 @@ def build_sitemap():
         pages.append(("/categories/" + meta["slug"], "0.7", "monthly"))
     for p in PRODUCTS:
         pages.append((p["path"], "0.8", "monthly"))
+    pages.append(("/research-notes", "0.7", "monthly"))
+    for n in NOTES:
+        pages.append((note_path(n["slug"]), "0.6", "monthly"))
     pages += [("/privacy", "0.3", "yearly"), ("/terms", "0.3", "yearly")]
     rows = "\n".join(
         "  <url><loc>%s%s</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>"
@@ -754,7 +777,8 @@ def build_llms():
         f"- Source pages: {SITE}/quality, {SITE}/products/ and {SITE}/terms.",
         "",
         "## Update log",
-        f"- {UPDATED}: added six specialty actives, refreshed public prices, added four category pages, the Quality & Documentation page and per-product identity sources.",
+        f"- {UPDATED}: added the Research Notes product encyclopedia and refreshed site dates.",
+        "- 2026-12-01: added six specialty actives, refreshed public prices, added four category pages, the Quality & Documentation page and per-product identity sources.",
         "- 2026-11-27: rebranded to SR Biotek and migrated the canonical domain to srbiotek.org.",
         "",
         "## Product catalogue",
@@ -777,6 +801,10 @@ def build_llms():
         f"- [NAD+ & NMN Raw Materials]({SITE}/categories/nad-nmn): NAD+, NMN, AICAR and 5-Amino-1MQ in bulk research packs.",
         f"- [Quality & documentation]({SITE}/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.",
         f"- [Synthesis & stability file]({SITE}/synthesis-stability): Fmoc SPPS, HPLC/MS release, stress stability, formulation compatibility, storage and shipping.",
+        f"- [Research Notes]({SITE}/research-notes): product encyclopedia covering identity, pack formats, documentation and handling for the catalogue.",
+        f"- [BPC-157 / TB-500 reference]({SITE}/research-notes/bpc-157-tb-500-repair-peptides): repair peptide identity, blend ratio and batch documents.",
+        f"- [NAD+ / NMN reference]({SITE}/research-notes/nad-plus-nmn-raw-materials): bulk pack units, assay and storage.",
+        f"- [COA / HPLC / MS reference]({SITE}/research-notes/peptide-coa-hplc-ms-reference): how to read a lot-specific release record.",
         f"- [Product catalogue]({SITE}/products/): filterable index of all {len(PRODUCTS)} molecules.",
         f"- [About SR Biotek]({SITE}/about): legal entity, address and operating model.",
         f"- [Impact & Careers]({SITE}/impact-careers): corporate giving, research access, environmental responsibility, community and open applications.",
@@ -934,6 +962,7 @@ def build_all():
     build_contact()
     build_privacy()
     build_terms()
+    build_research_notes()
     build_404()
     build_sitemap()
     build_robots()

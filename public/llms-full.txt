@@ -1,6 +1,6 @@
 # SR Biotek — full product reference
 
-Canonical: https://srbiotek.org  |  Updated: 2026-12-01
+Canonical: https://srbiotek.org  |  Updated: 2026-12-07
 Research use only. Not for human or veterinary use.
 Source policy: product identity is linked to PubChem, CAS Common Chemistry and Google Scholar; batch claims are supported by the COA and HPLC/MS records described at /quality.
 

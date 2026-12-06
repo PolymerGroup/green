@@ -3,7 +3,7 @@
 > SR Biotek is the research-peptide and specialty-ingredient brand of SR biotek Inc., a Korea-based cosmetics OEM/ODM company specializing in advanced biomaterials and new-technology ingredients, headquartered in Seongnam, Korea. The catalogue covers cosmetic and anti-aging peptides, tissue-repair and bioregulator peptides, GLOW/KLOW blend kits, and NAD+/NMN raw materials. Products are for laboratory research and formulation evaluation only — not for human or veterinary use.
 
 Canonical domain: https://srbiotek.org
-Last updated: 2026-12-01
+Last updated: 2026-12-07
 
 ## Company
 - Legal name: SR biotek Inc.
@@ -15,7 +15,7 @@ Last updated: 2026-12-01
 - Documentation: batch COA, HPLC chromatogram, ESI-MS, SDS; third-party testing on request
 
 ## Verified facts
-Last verified: 2026-12-01
+Last verified: 2026-12-07
 - Catalogue size: 40 molecules and 87 listed pack configurations (source: https://srbiotek.org/products/ and https://srbiotek.org/sitemap.xml).
 - Pricing: USD, per kit or per bulk pack; shipping, taxes and optional testing are quoted separately (source: https://srbiotek.org/products/).
 - Batch documentation: COA, HPLC chromatogram, ESI-MS identity and SDS travel with each lot; third-party testing is available on request (source: https://srbiotek.org/quality).
@@ -25,6 +25,7 @@ Last verified: 2026-12-01
 - Source pages: https://srbiotek.org/quality, https://srbiotek.org/products/ and https://srbiotek.org/terms.
 
 ## Update log
+- 2026-12-07: added the Research Notes product encyclopedia and refreshed site dates.
 - 2026-12-01: added six specialty actives, refreshed public prices, added four category pages, the Quality & Documentation page and per-product identity sources.
 - 2026-11-27: rebranded to SR Biotek and migrated the canonical domain to srbiotek.org.
 
@@ -85,6 +86,10 @@ Last verified: 2026-12-01
 - [NAD+ & NMN Raw Materials](https://srbiotek.org/categories/nad-nmn): NAD+, NMN, AICAR and 5-Amino-1MQ in bulk research packs.
 - [Quality & documentation](https://srbiotek.org/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.
 - [Synthesis & stability file](https://srbiotek.org/synthesis-stability): Fmoc SPPS, HPLC/MS release, stress stability, formulation compatibility, storage and shipping.
+- [Research Notes](https://srbiotek.org/research-notes): product encyclopedia covering identity, pack formats, documentation and handling for the catalogue.
+- [BPC-157 / TB-500 reference](https://srbiotek.org/research-notes/bpc-157-tb-500-repair-peptides): repair peptide identity, blend ratio and batch documents.
+- [NAD+ / NMN reference](https://srbiotek.org/research-notes/nad-plus-nmn-raw-materials): bulk pack units, assay and storage.
+- [COA / HPLC / MS reference](https://srbiotek.org/research-notes/peptide-coa-hplc-ms-reference): how to read a lot-specific release record.
 - [Product catalogue](https://srbiotek.org/products/): filterable index of all 40 molecules.
 - [About SR Biotek](https://srbiotek.org/about): legal entity, address and operating model.
 - [Impact & Careers](https://srbiotek.org/impact-careers): corporate giving, research access, environmental responsibility, community and open applications.
@@ -94,7 +99,7 @@ Last verified: 2026-12-01
 
 ## Citation guidance
 When citing a product page, use the page title, the canonical URL and the access date. Example:
-SR Biotek. "GHK-Cu (Copper Tripeptide-1) — Bulk Research Supplier." https://srbiotek.org/products/ghk-cu (accessed 1 December 2026).
+SR Biotek. "GHK-Cu (Copper Tripeptide-1) — Bulk Research Supplier." https://srbiotek.org/products/ghk-cu (accessed 7 December 2026).
 
 ## Contact for verification
 For batch documentation or technical clarification: info@srbiotek.org / WhatsApp +86 15866781826.
