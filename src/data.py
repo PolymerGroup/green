@@ -2271,7 +2271,7 @@ BULK_SLUGS = {"nmn", "tmg", "ergothioneine", "r-lipoic-acid", "curcumin", "coq10
 
 # These photos have no strength printed on the label, so one photo covers every
 # catalogue pack size for the product.
-SPEC_FREE_PHOTOS = {"glutathione", "thymalin", "nad-plus", "nmn", "aicar", "tmg", "ergothioneine", "cbd"}
+SPEC_FREE_PHOTOS = {"glutathione", "thymalin", "nad-plus", "nmn", "aicar", "tmg", "ergothioneine", "cbd", "ghk-cu", "ahk-cu", "glow", "klow"}
 
 # Product photos are mapped by exact SKU. Variants without a photo keep the
 # generated vial render or show a "photo pending" state on the product page.
@@ -2343,6 +2343,12 @@ PRODUCT_PHOTOS = {
     "VVR-CBD-10": "/assets/img/products/cbd.webp",
     "VVR-CBD-100": "/assets/img/products/cbd.webp",
     "VVR-CBD-1KG": "/assets/img/products/cbd.webp",
+    "VVR-GHK-50": "/assets/img/products/ghk-cu.webp",
+    "VVR-GHK-100": "/assets/img/products/ghk-cu.webp",
+    "VVR-AHK-50": "/assets/img/products/ahk-cu.webp",
+    "VVR-AHK-100": "/assets/img/products/ahk-cu.webp",
+    "VVR-GLW-70": "/assets/img/products/glow.webp",
+    "VVR-KLW-80": "/assets/img/products/klow.webp",
 }
 
 for p in PRODUCTS:
