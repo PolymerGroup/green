@@ -382,7 +382,7 @@ CORNERSTONE = [
 
 
 def note_path(slug):
-    return "/research-notes/" + slug
+    return "/researchnotes/" + slug
 
 
 def product_table(slugs):
@@ -506,7 +506,7 @@ def note_body(n):
     )
     return f'''<section class="page-hero">
   <div class="wrap">
-    {breadcrumb([("Home", "/"), ("Research Notes", "/research-notes"), (n["title"], None)])}
+    {breadcrumb([("Home", "/"), ("Research Notes", "/researchnotes"), (n["title"], None)])}
     <div class="eyebrow">{e(n["kicker"])}</div>
     <h1>{e(n["h1"])}</h1>
     <p>{e(n["description"])}</p>
@@ -558,8 +558,8 @@ def hub_schema():
     return [
         {
             "@type": "CollectionPage",
-            "@id": SITE + "/research-notes#webpage",
-            "url": SITE + "/research-notes",
+            "@id": SITE + "/researchnotes#webpage",
+            "url": SITE + "/researchnotes",
             "name": "Research Notes — SR Biotek Product Encyclopedia",
             "description": "Product-family reference notes covering identity, pack sizes, documentation and handling for the SR Biotek catalogue.",
             "datePublished": NOTE_DATE,
@@ -575,7 +575,7 @@ def hub_schema():
             },
             "inLanguage": "en",
         },
-        breadcrumb_schema([("Home", "/"), ("Research Notes", "/research-notes")]),
+        breadcrumb_schema([("Home", "/"), ("Research Notes", "/researchnotes")]),
     ]
 
 
@@ -601,5 +601,5 @@ def note_schema(n):
             "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["#note-summary"]},
             "inLanguage": "en",
         },
-        breadcrumb_schema([("Home", "/"), ("Research Notes", "/research-notes"), (n["title"], note_path(n["slug"]))]),
+        breadcrumb_schema([("Home", "/"), ("Research Notes", "/researchnotes"), (n["title"], note_path(n["slug"]))]),
     ]

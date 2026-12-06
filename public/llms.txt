@@ -86,12 +86,13 @@ Last verified: 2026-12-07
 - [NAD+ & NMN Raw Materials](https://srbiotek.org/categories/nad-nmn): NAD+, NMN, AICAR and 5-Amino-1MQ in bulk research packs.
 - [Quality & documentation](https://srbiotek.org/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.
 - [Synthesis & stability file](https://srbiotek.org/synthesis-stability): Fmoc SPPS, HPLC/MS release, stress stability, formulation compatibility, storage and shipping.
-- [Research Notes](https://srbiotek.org/research-notes): product encyclopedia covering identity, pack formats, documentation and handling for the catalogue.
-- [BPC-157 / TB-500 reference](https://srbiotek.org/research-notes/bpc-157-tb-500-repair-peptides): repair peptide identity, blend ratio and batch documents.
-- [NAD+ / NMN reference](https://srbiotek.org/research-notes/nad-plus-nmn-raw-materials): bulk pack units, assay and storage.
-- [COA / HPLC / MS reference](https://srbiotek.org/research-notes/peptide-coa-hplc-ms-reference): how to read a lot-specific release record.
+- [Research Notes](https://srbiotek.org/researchnotes): product encyclopedia covering identity, pack formats, documentation and handling for the catalogue.
+- [BPC-157 / TB-500 reference](https://srbiotek.org/researchnotes/bpc-157-tb-500-repair-peptides): repair peptide identity, blend ratio and batch documents.
+- [NAD+ / NMN reference](https://srbiotek.org/researchnotes/nad-plus-nmn-raw-materials): bulk pack units, assay and storage.
+- [COA / HPLC / MS reference](https://srbiotek.org/researchnotes/peptide-coa-hplc-ms-reference): how to read a lot-specific release record.
 - [Product catalogue](https://srbiotek.org/products/): filterable index of all 40 molecules.
 - [About SR Biotek](https://srbiotek.org/about): legal entity, address and operating model.
+- [Corporate relaunch](https://srbiotek.org/about/sr-biotek-corporate-relaunch): current operating chapter, product focus, quality and customer commitments.
 - [Impact & Careers](https://srbiotek.org/impact-careers): corporate giving, research access, environmental responsibility, community and open applications.
 - [Quality & documentation](https://srbiotek.org/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.
 - [Contact](https://srbiotek.org/contact): WhatsApp, email and RFQ form.

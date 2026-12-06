@@ -13,6 +13,9 @@ from build import (
 )
 from notes import (NOTES, NOTE_BY_SLUG, NOTE_DATE, SEO_TITLES, note_path, hub_body, note_body,
                    hub_schema, note_schema)
+from corporate import (PATH as CORPORATE_PATH, TITLE as CORPORATE_TITLE,
+                       DESC as CORPORATE_DESC, article_body as corporate_body,
+                       article_schema as corporate_schema)
 
 
 def build_about():
@@ -21,6 +24,7 @@ def build_about():
     {breadcrumb([("Home", "/"), ("About", None)])}
     <h1>Bulk research peptides and actives, with documentation you can verify.</h1>
     <p>SR Biotek is the research-peptide and specialty-ingredient brand of {COMPANY}, a Korea-based OEM/ODM manufacturer. From our headquarters in Seongnam, we supply cosmetic actives, repair and bioregulator peptides, ready-to-use blends, and NAD+/NMN raw materials to labs, formulators, and ingredient buyers worldwide. Every batch ships with a COA, an HPLC chromatogram, and MS identity data.</p>
+    <div class="callout" style="margin-top:18px"><strong>New: corporate relaunch</strong><p style="margin:6px 0 0">Read the company's current operating chapter, product focus and customer commitments. <a href="/about/sr-biotek-corporate-relaunch">Read the corporate relaunch article</a>.</p></div>
   </div>
 </section>
 
@@ -594,21 +598,29 @@ def build_404():
 
 
 def build_research_notes():
-    write("research-notes.html", page(
+    write("researchnotes.html", page(
         "Research Notes | SR Biotek",
         "Product encyclopedia notes on research peptides, cosmetic actives, NAD+/NMN and analytical documentation from SR Biotek.",
-        "/research-notes", hub_body(), hub_schema(),
+        "/researchnotes", hub_body(), hub_schema(),
         keywords="research notes, peptide encyclopedia, research peptide reference, NAD+ reference",
         og_image="/assets/img/og/home.png",
     ))
     for n in NOTES:
         seo_title = SEO_TITLES.get(n["slug"], n["title"] + " | SR Biotek")
-        write("research-notes/" + n["slug"] + ".html", page(
+        write("researchnotes/" + n["slug"] + ".html", page(
             seo_title, n["description"], note_path(n["slug"]), note_body(n), note_schema(n),
             og_type="article",
             og_image="/assets/img/og/" + n["products"][0] + ".png",
             keywords=n["kicker"] + ", SR Biotek, research material, COA, specifications",
         ))
+
+
+def build_corporate():
+    write("about/sr-biotek-corporate-relaunch.html", page(
+        CORPORATE_TITLE, CORPORATE_DESC, CORPORATE_PATH, corporate_body(), corporate_schema(),
+        og_type="article", og_image="/assets/img/og/home.png",
+        keywords="SR Biotek corporate relaunch, SR Biotek Inc., company restructuring, company reopening, research peptide supplier",
+    ))
 
 
 def build_sitemap():
@@ -617,6 +629,7 @@ def build_sitemap():
         ("/products/", "0.9", "weekly"),
         ("/synthesis-stability", "0.8", "monthly"),
         ("/about", "0.6", "monthly"),
+        ("/about/sr-biotek-corporate-relaunch", "0.8", "monthly"),
         ("/impact-careers", "0.6", "monthly"),
         ("/contact", "0.7", "monthly"),
         ("/quality", "0.7", "monthly"),
@@ -625,7 +638,7 @@ def build_sitemap():
         pages.append(("/categories/" + meta["slug"], "0.7", "monthly"))
     for p in PRODUCTS:
         pages.append((p["path"], "0.8", "monthly"))
-    pages.append(("/research-notes", "0.7", "monthly"))
+    pages.append(("/researchnotes", "0.7", "monthly"))
     for n in NOTES:
         pages.append((note_path(n["slug"]), "0.6", "monthly"))
     pages += [("/privacy", "0.3", "yearly"), ("/terms", "0.3", "yearly")]
@@ -801,12 +814,13 @@ def build_llms():
         f"- [NAD+ & NMN Raw Materials]({SITE}/categories/nad-nmn): NAD+, NMN, AICAR and 5-Amino-1MQ in bulk research packs.",
         f"- [Quality & documentation]({SITE}/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.",
         f"- [Synthesis & stability file]({SITE}/synthesis-stability): Fmoc SPPS, HPLC/MS release, stress stability, formulation compatibility, storage and shipping.",
-        f"- [Research Notes]({SITE}/research-notes): product encyclopedia covering identity, pack formats, documentation and handling for the catalogue.",
-        f"- [BPC-157 / TB-500 reference]({SITE}/research-notes/bpc-157-tb-500-repair-peptides): repair peptide identity, blend ratio and batch documents.",
-        f"- [NAD+ / NMN reference]({SITE}/research-notes/nad-plus-nmn-raw-materials): bulk pack units, assay and storage.",
-        f"- [COA / HPLC / MS reference]({SITE}/research-notes/peptide-coa-hplc-ms-reference): how to read a lot-specific release record.",
+        f"- [Research Notes]({SITE}/researchnotes): product encyclopedia covering identity, pack formats, documentation and handling for the catalogue.",
+        f"- [BPC-157 / TB-500 reference]({SITE}/researchnotes/bpc-157-tb-500-repair-peptides): repair peptide identity, blend ratio and batch documents.",
+        f"- [NAD+ / NMN reference]({SITE}/researchnotes/nad-plus-nmn-raw-materials): bulk pack units, assay and storage.",
+        f"- [COA / HPLC / MS reference]({SITE}/researchnotes/peptide-coa-hplc-ms-reference): how to read a lot-specific release record.",
         f"- [Product catalogue]({SITE}/products/): filterable index of all {len(PRODUCTS)} molecules.",
         f"- [About SR Biotek]({SITE}/about): legal entity, address and operating model.",
+        f"- [Corporate relaunch]({SITE}/about/sr-biotek-corporate-relaunch): current operating chapter, product focus, quality and customer commitments.",
         f"- [Impact & Careers]({SITE}/impact-careers): corporate giving, research access, environmental responsibility, community and open applications.",
         f"- [Quality & documentation]({SITE}/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.",
         f"- [Contact]({SITE}/contact): WhatsApp, email and RFQ form.",
@@ -946,6 +960,9 @@ def build_site_files():
 /contact-us /contact 301
 /contact-us/ /contact 301
 /about-us/ /about 301
+/research-notes /researchnotes 301
+/research-notes/ /researchnotes 301
+/research-notes/* /researchnotes/:splat 301
 """)
 
 
@@ -957,6 +974,7 @@ def build_all():
     build_products()
     build_synthesis()
     build_about()
+    build_corporate()
     build_impact()
     build_quality()
     build_contact()

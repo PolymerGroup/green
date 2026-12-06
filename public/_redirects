@@ -2,3 +2,6 @@
 /contact-us /contact 301
 /contact-us/ /contact 301
 /about-us/ /about 301
+/research-notes /researchnotes 301
+/research-notes/ /researchnotes 301
+/research-notes/* /researchnotes/:splat 301
