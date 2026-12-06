@@ -6,6 +6,7 @@ from data import (SITE, BRAND, COMPANY, UPDATED, UPDATED_HUMAN, PUBLISHED,
                   BY_SLUG, PRODUCTS)
 from ui import e, icon, breadcrumb, cta_band, faq_block
 from build import org_node, breadcrumb_schema
+from notes_extra import EXTRA_NOTES
 
 NOTE_DATE = "2026-12-07"
 
@@ -325,6 +326,7 @@ NOTES = [
     },
 ]
 
+NOTES.extend(EXTRA_NOTES)
 NOTE_BY_SLUG = {n["slug"]: n for n in NOTES}
 NOTE_ORDER = [n["slug"] for n in NOTES]
 
@@ -338,6 +340,36 @@ SEO_TITLES = {
     "specialty-actives-small-molecules": "Specialty Actives: Forms & Handling | SR Biotek",
     "peptide-coa-hplc-ms-reference": "Peptide COA, HPLC and MS Reference | SR Biotek",
     "lyophilized-peptide-storage-shipping": "Lyophilized Peptide Storage & Shipping | SR Biotek",
+    "verify-research-peptide-supplier": "Verify a Research Peptide Supplier | SR Biotek",
+    "peptide-rfq-template": "Peptide RFQ Template | SR Biotek",
+    "compare-peptide-quotes": "Compare Peptide Quotes | SR Biotek",
+    "peptide-supplier-audit-checklist": "Peptide Supplier Audit Checklist | SR Biotek",
+    "research-use-only-compliance": "Research-Use-Only Compliance | SR Biotek",
+    "custom-peptide-fill-finish": "Custom Peptide Fill/Finish | SR Biotek",
+    "peptide-oem-odm-qualification": "Qualify a Peptide OEM/ODM Partner | SR Biotek",
+    "import-documentation-research-peptides": "Import Documentation for Peptides | SR Biotek",
+    "hplc-purity-vs-peptide-content": "HPLC Purity vs Peptide Content | SR Biotek",
+    "read-peptide-hplc-chromatogram": "How to Read a Peptide HPLC Chromatogram | SR Biotek",
+    "read-esi-ms-peptide-spectrum": "How to Read an ESI-MS Peptide Spectrum | SR Biotek",
+    "peptide-coa-red-flags": "Peptide COA Red Flags | SR Biotek",
+    "peptide-water-content": "Water Content in Lyophilized Peptides | SR Biotek",
+    "peptide-appearance-color": "Peptide Appearance and Colour | SR Biotek",
+    "peptide-batch-traceability": "Peptide Batch Traceability | SR Biotek",
+    "peptide-third-party-testing": "Third-Party Testing for Peptides | SR Biotek",
+    "bpc-157-specification": "BPC-157 Specification | SR Biotek",
+    "ghk-cu-cosmetic-formulation": "GHK-Cu Cosmetic Formulation | SR Biotek",
+    "snap-8-matrixyl-formulation": "Snap-8 and Matrixyl Formulation | SR Biotek",
+    "nad-plus-nmn-bulk-selection": "NAD+ vs NMN Bulk Selection | SR Biotek",
+    "epithalon-pinealon-reference": "Epithalon and Pinealon Reference | SR Biotek",
+    "ll-37-liquid-vs-powder": "LL-37 Liquid vs Powder | SR Biotek",
+    "mots-c-ss-31-mitochondrial": "MOTS-c and SS-31 Reference | SR Biotek",
+    "kpv-thymosin-alpha-1-ara-290": "KPV, Thymosin Alpha-1 and ARA-290 | SR Biotek",
+    "glutathione-aicar-5-amino-1mq": "Glutathione, AICAR and 5-Amino-1MQ | SR Biotek",
+    "cbd-isolate-jurisdiction": "CBD Isolate: Handling and Jurisdiction | SR Biotek",
+    "cosmetic-peptide-stability": "Cosmetic Peptide Stability | SR Biotek",
+    "peptide-solubility-reconstitution": "Peptide Solubility and Reconstitution | SR Biotek",
+    "bulk-powder-packaging": "Bulk Powder Packaging | SR Biotek",
+    "peptide-sequence-nomenclature": "Peptide Sequence and Nomenclature | SR Biotek",
 }
 
 
@@ -395,7 +427,7 @@ def hub_body():
     <div class="eyebrow">Product encyclopedia</div>
     <h1>Research Notes</h1>
     <p>Product-family references for buyers who need identity, pack, documentation and handling context before they request a quote. These notes link to the individual catalogue pages and to public chemical records.</p>
-    <div class="note-stats"><span><b>{len(NOTES)}</b> reference notes</span><span><b>{product_total}</b> products covered</span><span><b>2</b> analytical + handling guides</span></div>
+    <div class="note-stats"><span><b>{len(NOTES)}</b> reference notes</span><span><b>{product_total}</b> products covered</span><span><b>3</b> knowledge tracks</span></div>
   </div>
 </section>
 
