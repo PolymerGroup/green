@@ -128,8 +128,9 @@ def org_node():
     return {
         "@type": "Organization",
         "@id": SITE + "/#organization",
-        "name": COMPANY,
-        "alternateName": "SR Biotek",
+        "name": BRAND,
+        "legalName": COMPANY,
+        "alternateName": ["SR biotek Inc.", "SRBiotek"],
         "url": SITE + "/",
         "logo": {
             "@type": "ImageObject",
@@ -181,6 +182,7 @@ def website_node():
         "@id": SITE + "/#website",
         "url": SITE + "/",
         "name": BRAND,
+        "alternateName": ["SR Biotek", "SR Biotek Inc.", "SRBiotek"],
         "publisher": {"@id": SITE + "/#organization"},
         "inLanguage": "en",
         "description": ("Bulk research peptides, cosmetic actives and NAD+/NMN raw materials with "
