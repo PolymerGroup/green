@@ -269,7 +269,7 @@ def build_home():
         <div class="lab-card-head"><span>VVR / QC RELEASE</span><span class="lab-dots"><i></i><i></i><i></i></span></div>
         <div class="vial-stage">
           <a class="hero-product-link" href="/products/bpc-157" aria-label="View BPC-157 (Body Protection Compound-157), 2 mg × 10 vials">
-            <img class="hero-product-photo" src="/assets/img/products/bpc-157-2mg.webp" alt="BPC-157 (Body Protection Compound-157) — 2 mg × 10 vials research vial" width="900" height="900" fetchpriority="high" decoding="async">
+            <img class="hero-product-photo" src="/assets/img/products/bpc-157-2mg-transparent-lyophilized-research-vial-sr-biotek.webp" alt="BPC-157 (Body Protection Compound-157) — 2 mg × 10 vials research vial" width="900" height="900" fetchpriority="high" decoding="async">
             <span class="hero-product-hint">View BPC-157</span>
           </a>
         </div>
@@ -876,7 +876,8 @@ def build_product(p):
             "datePublished": PUBLISHED,
             "dateModified": UPDATED,
             "description": p["intro"],
-            "image": [p["og_image"]],
+            "image": [p["og_image"]] + ([SITE + PRODUCT_PHOTOS[p["variants"][0]["sku"]]]
+                                       if p["variants"][0]["sku"] in PRODUCT_PHOTOS else []),
             "url": p["url"],
             "brand": {"@type": "Brand", "name": BRAND},
             "category": p["cat_label"],

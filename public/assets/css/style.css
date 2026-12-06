@@ -172,10 +172,10 @@ ul,ol{padding:0}
 .lab-dots i:first-child{background:var(--teal-bright)}
 .vial-stage{position:relative;display:flex;justify-content:center;padding:14px 0 4px}
 .vial-stage svg{width:100%;max-width:292px;height:auto;filter:drop-shadow(0 28px 36px rgba(0,0,0,.35))}
-.hero-product-link{position:relative;z-index:1;display:block;width:100%;max-width:290px;border-radius:20px;text-decoration:none;transition:transform .2s ease}
+.hero-product-link{position:relative;z-index:1;display:block;width:100%;max-width:360px;border-radius:20px;text-decoration:none;transition:transform .2s ease}
 .hero-product-link:hover{transform:translateY(-3px)}
 .hero-product-link:focus-visible{outline:2px solid #63d6cf;outline-offset:4px}
-.hero-product-photo{display:block;width:100%;height:auto;border-radius:20px;background:#fff;border:1px solid rgba(255,255,255,.28);box-shadow:0 26px 44px rgba(0,0,0,.34)}
+.hero-product-photo{display:block;width:100%;height:auto;border-radius:0;background:transparent;border:0;filter:drop-shadow(0 24px 34px rgba(0,0,0,.42))}
 .hero-product-hint{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);white-space:nowrap;background:rgba(6,36,48,.94);color:#fff;font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:7px 12px;border-radius:999px;opacity:0;transition:opacity .2s ease}
 .hero-product-link:hover .hero-product-hint,.hero-product-link:focus-visible .hero-product-hint{opacity:1}
 .lab-caption{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.14);padding-top:14px;color:#d7ecef;font-size:11.5px}
@@ -215,7 +215,7 @@ ul,ol{padding:0}
 .product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .pcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
 .pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--line-strong)}
-.pcard-visual{position:relative;height:182px;display:flex;align-items:flex-end;justify-content:space-between;padding:16px 18px;overflow:hidden;background:linear-gradient(135deg,#eef8f6,#dfeff3)}
+.pcard-visual{position:relative;height:198px;display:flex;align-items:flex-end;justify-content:space-between;padding:16px 18px;overflow:hidden;background:linear-gradient(135deg,#eef8f6,#dfeff3)}
 .pcard-visual::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 80% 10%,rgba(14,143,143,.18),transparent 52%),linear-gradient(rgba(10,58,82,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(10,58,82,.05) 1px,transparent 1px);background-size:auto,22px 22px,22px 22px}
 .pcard[data-cat="repair"] .pcard-visual{background:linear-gradient(135deg,#eef4fa,#e2edf4)}
 .pcard[data-cat="blend"] .pcard-visual{background:linear-gradient(135deg,#f8f0e9,#f1e5da)}
@@ -223,7 +223,7 @@ ul,ol{padding:0}
 .pcard-cat{position:relative;z-index:1;font-size:9.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-2);background:rgba(255,255,255,.78);border:1px solid rgba(255,255,255,.9);padding:5px 8px;border-radius:5px}
 .pcard-mini-vial{position:relative;z-index:1;width:34px;height:86px;opacity:.9}
 .pcard-mini-bulk{position:relative;z-index:1;width:46px;height:76px;opacity:.95}
-.pcard-photo{position:relative;z-index:1;height:150px;width:auto;max-width:62%;object-fit:contain;background:#fff;border-radius:10px;box-shadow:0 8px 16px rgba(7,34,47,.1)}
+.pcard-photo{position:relative;z-index:1;height:164px;width:auto;max-width:62%;object-fit:contain;background:#fff;border-radius:10px;box-shadow:0 8px 16px rgba(7,34,47,.1)}
 .pcard-body{padding:18px 19px 17px;display:flex;flex-direction:column;flex:1}
 .pcard-title{font-size:18px;line-height:1.2;font-weight:740;letter-spacing:-.015em;margin-bottom:4px}
 .pcard-title a{color:var(--ink)}
@@ -796,5 +796,6 @@ body.cart-open{overflow:hidden}
   body{background:#fff}
   .product-layout{display:block}
 }
+
 
 
