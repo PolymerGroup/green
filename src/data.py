@@ -2279,7 +2279,7 @@ PRODUCT_PHOTOS = {
     "VVR-SNP-10": "/assets/img/products/snap-8-10mg-lyophilized-research-vial-sr-biotek.webp",
     "VVR-SNP-100": "/assets/img/products/snap-8-100mg-lyophilized-research-vial-sr-biotek.webp",
     "VVR-MTX-10": "/assets/img/products/matrixyl-10mg-lyophilized-research-vial-sr-biotek.webp",
-    "VVR-BPC-2": "/assets/img/products/bpc-157-2mg-lyophilized-research-vial-sr-biotek.webp",
+    "VVR-BPC-2": "/assets/img/products/bpc-157-2mg-lyophilized-research-vial-sr-biotek-v2.webp",
     "VVR-BPC-5": "/assets/img/products/bpc-157-5mg-lyophilized-research-vial-sr-biotek.webp",
     "VVR-BPC-10": "/assets/img/products/bpc-157-10mg-lyophilized-research-vial-sr-biotek.webp",
     "VVR-BPC-20": "/assets/img/products/bpc-157-20mg-lyophilized-research-vial-sr-biotek.webp",
