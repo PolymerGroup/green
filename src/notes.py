@@ -7,6 +7,7 @@ from data import (SITE, BRAND, COMPANY, UPDATED, UPDATED_HUMAN, PUBLISHED,
 from ui import e, icon, breadcrumb, cta_band, faq_block
 from build import org_node, breadcrumb_schema
 from notes_extra import EXTRA_NOTES
+from notes_batch1 import BATCH1
 
 NOTE_DATE = "2026-12-07"
 
@@ -327,6 +328,7 @@ NOTES = [
 ]
 
 NOTES.extend(EXTRA_NOTES)
+NOTES = [BATCH1.get(n["slug"], n) for n in NOTES]
 NOTE_BY_SLUG = {n["slug"]: n for n in NOTES}
 NOTE_ORDER = [n["slug"] for n in NOTES]
 
@@ -493,11 +495,21 @@ def hub_body():
 
 
 def note_body(n):
-    sections = "".join(
-        '<h2 id="s-%d">%s</h2>%s' % (i + 1, e(h), "".join("<p>%s</p>" % e(p) for p in paras))
-        for i, (h, paras) in enumerate(n["sections"])
-    )
-    toc = "".join('<li><a href="#s-%d">%s</a></li>' % (i + 1, e(h)) for i, (h, _) in enumerate(n["sections"]))
+    def para(text):
+        return text if n.get("rich") else e(text)
+
+    section_parts = []
+    toc_parts = []
+    for i, item in enumerate(n["sections"]):
+        h, paras = item[0], item[1]
+        table = item[2] if len(item) > 2 else ""
+        body = "".join("<p>%s</p>" % para(p) for p in paras)
+        if table:
+            body += '<div class="table-wrap">%s</div>' % table
+        section_parts.append('<h2 id="s-%d">%s</h2>%s' % (i + 1, e(h), body))
+        toc_parts.append('<li><a href="#s-%d">%s</a></li>' % (i + 1, e(h)))
+    sections = "".join(section_parts)
+    toc = "".join(toc_parts)
     products = n["products"]
     faqs = n["faqs"]
     related = "".join(

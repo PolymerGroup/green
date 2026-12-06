@@ -817,9 +817,6 @@ def build_llms():
         f"- [Quality & documentation]({SITE}/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.",
         f"- [Synthesis & stability file]({SITE}/synthesis-stability): Fmoc SPPS, HPLC/MS release, stress stability, formulation compatibility, storage and shipping.",
         f"- [Research Notes]({SITE}/researchnotes): product encyclopedia covering identity, pack formats, documentation and handling for the catalogue.",
-        f"- [BPC-157 / TB-500 reference]({SITE}/researchnotes/bpc-157-tb-500-repair-peptides): repair peptide identity, blend ratio and batch documents.",
-        f"- [NAD+ / NMN reference]({SITE}/researchnotes/nad-plus-nmn-raw-materials): bulk pack units, assay and storage.",
-        f"- [COA / HPLC / MS reference]({SITE}/researchnotes/peptide-coa-hplc-ms-reference): how to read a lot-specific release record.",
         f"- [Product catalogue]({SITE}/products/): filterable index of all {len(PRODUCTS)} molecules.",
         f"- [About SR Biotek]({SITE}/about): legal entity, address and operating model.",
         f"- [Corporate relaunch]({SITE}/about/sr-biotek-corporate-relaunch): current operating chapter, product focus, quality and customer commitments.",
@@ -836,6 +833,19 @@ def build_llms():
         f"For batch documentation or technical clarification: {EMAIL} / WhatsApp {PHONE}.",
         "",
     ]
+    lines += [
+        "",
+        "## Research Notes — full index",
+        "",
+    ]
+    for n in NOTES:
+        related = "; ".join(
+            f"[{BY_SLUG[s]['name']}]({SITE}{BY_SLUG[s]['path']})"
+            for s in n["products"] if s in BY_SLUG
+        )
+        lines.append(
+            f"- [{n['title']}]({SITE}{note_path(n['slug'])}): {n['summary']} Related products: {related}."
+        )
     write("llms.txt", "\n".join(lines))
 
     full = [
