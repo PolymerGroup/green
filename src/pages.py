@@ -17,6 +17,7 @@ from corporate import (PATH as CORPORATE_PATH, TITLE as CORPORATE_TITLE,
                        DESC as CORPORATE_DESC, article_body as corporate_body,
                        article_schema as corporate_schema)
 from trust import build_vendor_trust, build_us_buyers
+from team import build_profile
 
 
 def build_about():
@@ -26,7 +27,7 @@ def build_about():
     <h1>Cosmetic, anti-aging and repair peptides, with documentation you can verify.</h1>
     <p>SR Biotek is the peptide brand of {COMPANY}, a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. From our Wan Chai office, we support laboratories, formulators and ingredient buyers with a documented catalogue that also includes selected NAD+/NMN raw materials.</p>
     <div class="callout" style="margin-top:18px"><strong>New: corporate relaunch</strong><p style="margin:6px 0 0">Read the company's current operating chapter, product focus and customer commitments. <a href="/about/sr-biotek-corporate-relaunch">Read the corporate relaunch article</a>.</p></div>
-    <p class="small muted" style="margin-top:12px"><a href="/about/vendor-trust-pack">Vendor &amp; Trust Pack</a> · <a href="/about/us-buyers">For US Buyers</a></p>
+    <p class="small muted" style="margin-top:12px"><a href="/about/vendor-trust-pack">Vendor &amp; Trust Pack</a> · <a href="/about/us-buyers">For US Buyers</a> · <a href="/about/team/abel-huang">Technical reviewer</a></p>
   </div>
 </section>
 
@@ -635,6 +636,7 @@ def build_sitemap():
         ("/about/sr-biotek-corporate-relaunch", "0.6", "monthly", UPDATED),
         ("/about/vendor-trust-pack", "0.6", "monthly", UPDATED),
         ("/about/us-buyers", "0.6", "monthly", UPDATED),
+        ("/about/team/abel-huang", "0.6", "monthly", UPDATED),
         ("/impact-careers", "0.6", "monthly", UPDATED),
         ("/contact", "0.6", "monthly", UPDATED),
         ("/quality", "0.6", "monthly", UPDATED),
@@ -826,6 +828,7 @@ def build_llms():
         f"- [Corporate relaunch]({SITE}/about/sr-biotek-corporate-relaunch): current operating chapter, product focus, quality and customer commitments.",
         f"- [Vendor & Trust Pack]({SITE}/about/vendor-trust-pack): legal entity, registration, document scope, sample request and vendor onboarding checklist.",
         f"- [For US Buyers]({SITE}/about/us-buyers): US import route, Incoterms, documents, shipping and after-sales notes.",
+        f"- [Abel Huang, QC Manager]({SITE}/about/team/abel-huang): technical reviewer for Research Notes; peptide synthesis and analytical chemistry.",
         f"- [Impact & Careers]({SITE}/impact-careers): corporate giving, research access, environmental responsibility, community and open applications.",
         f"- [Quality & documentation]({SITE}/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.",
         f"- [Contact]({SITE}/contact): WhatsApp, email and RFQ form.",
@@ -870,6 +873,7 @@ def build_llms_full():
         f"- Address: {ADDRESS}",
         f"- Phone / WhatsApp: {PHONE}",
         f"- Email: {EMAIL}",
+        "- Technical reviewer: Abel Huang, QC Manager — https://srbiotek.org/about/team/abel-huang",
         "- Use: laboratory research and formulation evaluation only; not for human or veterinary use.",
         "",
         "## Product specifications",
@@ -1015,6 +1019,7 @@ def build_site_files():
         "/terms/ /terms 301",
         "/about/vendor-trust-pack/ /about/vendor-trust-pack 301",
         "/about/us-buyers/ /about/us-buyers 301",
+        "/about/team/abel-huang/ /about/team/abel-huang 301",
         "/about/sr-biotek-corporate-relaunch/ /about/sr-biotek-corporate-relaunch 301",
         "/index.html / 301",
         "/products/index.html /products/ 301",
@@ -1034,6 +1039,7 @@ def build_all():
     build_corporate()
     build_vendor_trust()
     build_us_buyers()
+    build_profile()
     build_impact()
     build_quality()
     build_contact()

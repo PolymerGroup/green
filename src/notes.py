@@ -522,7 +522,7 @@ def note_body(n):
     <div class="eyebrow">{e(n["kicker"])}</div>
     <h1>{e(n["h1"])}</h1>
     <p>{e(n["description"])}</p>
-    <div class="article-meta"><span>SR Biotek Research Desk</span><span>Updated {NOTE_DATE}</span><span>{len(products)} product references</span></div>
+    <div class="article-meta"><span>SR Biotek Research Desk</span><span>Technical review: <a href="/about/team/abel-huang">Abel Huang</a>, QC Manager</span><span>Updated {NOTE_DATE}</span><span>{len(products)} product references</span></div>
   </div>
 </section>
 
@@ -602,6 +602,13 @@ def note_schema(n):
             "datePublished": NOTE_DATE,
             "dateModified": NOTE_DATE,
             "author": {"@type": "Organization", "name": "SR Biotek Research Desk", "url": SITE + "/about"},
+            "reviewedBy": {
+                "@type": "Person",
+                "@id": SITE + "/about/team/abel-huang#person",
+                "name": "Abel Huang",
+                "jobTitle": "QC Manager",
+                "url": SITE + "/about/team/abel-huang",
+            },
             "publisher": {"@id": SITE + "/#organization"},
             "mainEntityOfPage": {"@id": url},
             "isPartOf": {"@id": SITE + "/#website"},

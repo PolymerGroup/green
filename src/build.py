@@ -187,6 +187,15 @@ def org_node():
                 "areaServed": "Worldwide",
             }
         ],
+        "employee": [
+            {
+                "@type": "Person",
+                "@id": SITE + "/about/team/abel-huang#person",
+                "name": "Abel Huang",
+                "jobTitle": "QC Manager",
+                "url": SITE + "/about/team/abel-huang",
+            }
+        ],
         "knowsAbout": [
             "cosmetic peptides", "anti-aging peptides", "repair peptides", "copper peptides", "GHK-Cu",
             "BPC-157", "TB-500", "NAD+", "NMN", "peptide synthesis", "HPLC purity", "lyophilized peptides",
