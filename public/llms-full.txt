@@ -1,565 +1,798 @@
-# SR Biotek — full product reference
+# SR Biotek — full product and reference file
 
-Canonical: https://srbiotek.org  |  Updated: 2026-12-07
-Research use only. Not for human or veterinary use.
-Source policy: product identity is linked to PubChem, CAS Common Chemistry and Google Scholar; batch claims are supported by the COA and HPLC/MS records described at /quality.
+> SR (Hongkong) Biotek Inc. is a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. All products are for laboratory research and formulation evaluation only.
 
-## GHK-Cu (Copper Tripeptide-1)
-URL: https://srbiotek.org/products/ghk-cu
-Category: Cosmetic & Anti-Aging Actives
-CAS: 89030-95-5
-Sequence / formula / MW: Gly-His-Lys·Cu(II) · C14H22N6O4·Cu · 403.94 Da (copper complex)
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: Blue to blue-green powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 50 mg × 10 vials = $36.08; 100 mg × 10 vials = $39.55
-Price from: $36.08 per kit
-MOQ: 1 kit (10 vials)
-Summary: The benchmark copper tripeptide for collagen, ECM and skin-repair research.
+Canonical domain: https://srbiotek.org
+Last updated: 2026-12-07
 
-## AHK-Cu (Copper Tripeptide-3)
-URL: https://srbiotek.org/products/ahk-cu
-Category: Cosmetic & Anti-Aging Actives
-CAS: 682809-81-0
-Sequence / formula / MW: Ala-His-Lys·Cu(II) · C15H24N6O4·Cu · 415.94 Da (copper complex)
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: Blue powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 50 mg × 10 vials = $86.63; 100 mg × 10 vials = $120.33
-Price from: $86.63 per kit
-MOQ: 1 kit (10 vials)
-Summary: A copper tripeptide studied for follicle, scalp and skin-repair signalling.
+## Company facts
+- Legal name: SR (Hongkong) Biotek Inc.
+- Registered: 1 May 2023, Hong Kong
+- Address: Room B201-1~5, Regus, Central Plaza, 18 Harbour Road, Wan Chai, Hong Kong
+- Phone / WhatsApp: +86 15866781826
+- Email: info@srbiotek.org
+- Technical reviewer: Abel Huang, QC Manager — https://srbiotek.org/about/team/abel-huang
+- Use: laboratory research and formulation evaluation only; not for human or veterinary use.
 
-## Snap-8 (Acetyl Octapeptide-3)
-URL: https://srbiotek.org/products/snap-8
-Category: Cosmetic & Anti-Aging Actives
-CAS: 868844-74-0
-Sequence / formula / MW: Ac-Glu-Glu-Met-Gln-Arg-Arg-Ala-Asp-NH2 · C41H70N16O16S · 1075.16 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 mg × 10 vials = $50; 100 mg × 10 vials = $266.75
-Price from: $50 per kit
-MOQ: 1 kit (10 vials)
-Summary: An eight-amino-acid expression-line peptide for cosmetic wrinkle research.
+## Product specifications
 
-## Matrixyl (Palmitoyl Pentapeptide-4)
-URL: https://srbiotek.org/products/matrixyl
-Category: Cosmetic & Anti-Aging Actives
-CAS: 214047-00-4
-Sequence / formula / MW: Pal-Lys-Thr-Thr-Lys-Ser · C39H75N7O10 · 802.05 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 mg × 10 vials = $50.23
-Price from: $50.23 per kit
-MOQ: 1 kit (10 vials)
-Summary: Palmitoyl pentapeptide-4 for collagen and matrix-repair research.
+### Cosmetic & Anti-Aging Actives
 
-## L-Glutathione (Reduced)
-URL: https://srbiotek.org/products/glutathione
-Category: Cosmetic & Anti-Aging Actives
-CAS: 70-18-8
-Sequence / formula / MW: γ-L-Glu-L-Cys-Gly · C10H17N3O6S · 307.32 Da
-Purity: ≥99% (HPLC)
-Form: Crystalline powder
-Appearance: White crystalline powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 400 mg × 10 vials = $27.98; 600 mg × 10 vials = $21.85; 1500 mg × 10 vials = $46.28
-Price from: $21.85 per kit
-MOQ: 1 kit (10 vials)
-Summary: Reduced glutathione for antioxidant, redox and skin-brightening research.
+#### GHK-Cu (Copper Tripeptide-1)
+- URL: https://srbiotek.org/products/ghk-cu
+- CAS: 89030-95-5
+- Sequence / formula / MW: 50 mg · 100 mg
+- Form: Lyophilized powder
+- Appearance: Blue to blue-green powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 50 mg × 10 vials — SKU VVR-GHK-50 — USD $36.08
+  - 100 mg × 10 vials — SKU VVR-GHK-100 — USD $39.55
 
-## BPC-157 (Body Protection Compound-157)
-URL: https://srbiotek.org/products/bpc-157
-Category: Repair & Bioregulator Peptides
-CAS: 137525-51-0
-Sequence / formula / MW: Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val · C62H98N16O22 · 1419.53 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 2 mg × 10 vials = $30.85; 5 mg × 10 vials = $42.40; 10 mg × 10 vials = $61.68; 20 mg × 10 vials = $201
-Price from: $30.85 per kit
-MOQ: 1 kit (10 vials)
-Summary: A pentadecapeptide widely used in preclinical tissue-repair research.
+#### AHK-Cu (Copper Tripeptide-3)
+- URL: https://srbiotek.org/products/ahk-cu
+- CAS: 682809-81-0
+- Sequence / formula / MW: 50 mg · 100 mg
+- Form: Lyophilized powder
+- Appearance: Blue powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 50 mg × 10 vials — SKU VVR-AHK-50 — USD $86.63
+  - 100 mg × 10 vials — SKU VVR-AHK-100 — USD $120.33
 
-## TB-500 (Thymosin Beta-4)
-URL: https://srbiotek.org/products/tb-500
-Category: Repair & Bioregulator Peptides
-CAS: 77591-33-4
-Sequence / formula / MW: Ac-SDKPDMAEIEKFDKSKLKKTETQEKNPLPSKETIEQEKQAGES (43 aa) · C212H350N56O78S · 4963.44 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 2 mg × 10 vials = $55.03; 5 mg × 10 vials = $109.20; 10 mg × 10 vials = $200.48
-Price from: $55.03 per kit
-MOQ: 1 kit (10 vials)
-Summary: Thymosin beta-4 for actin dynamics, cell migration and repair research.
+#### Snap-8 (Acetyl Octapeptide-3)
+- URL: https://srbiotek.org/products/snap-8
+- CAS: 868844-74-0
+- Sequence / formula / MW: 10 mg · 100 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 mg × 10 vials — SKU VVR-SNP-10 — USD $50
+  - 100 mg × 10 vials — SKU VVR-SNP-100 — USD $266.75
 
-## BPC-157 + TB-500 Repair Blend
-URL: https://srbiotek.org/products/bpc-157-tb-500-blend
-Category: Blend Kits (GLOW & KLOW)
-CAS: — (multi-component blend)
-Sequence / formula / MW: BPC-157 + TB-500, 1:1 ratio · Components: C62H98N16O22; C212H350N56O78S · 1419.53 Da + 4963.44 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 mg (5 + 5 mg) × 10 vials = $126.73; 20 mg (10 + 10 mg) × 10 vials = $237.15; 30 mg (15 + 15 mg) × 10 vials = $363.65
-Price from: $126.73 per kit
-MOQ: 1 kit (10 vials)
-Summary: A 1:1 repair-peptide blend supplied as a single lyophilized kit.
+#### Matrixyl (Palmitoyl Pentapeptide-4)
+- URL: https://srbiotek.org/products/matrixyl
+- CAS: 214047-00-4
+- Sequence / formula / MW: 10 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 mg × 10 vials — SKU VVR-MTX-10 — USD $50.23
 
-## GLOW Peptide Blend (GHK-Cu + BPC-157 + TB-500)
-URL: https://srbiotek.org/products/glow
-Category: Blend Kits (GLOW & KLOW)
-CAS: — (multi-component blend)
-Sequence / formula / MW: GHK-Cu 50 mg + BPC-157 10 mg + TB-500 10 mg · Components: C14H22N6O4·Cu; C62H98N16O22; C212H350N56O78S · 403.94 + 1419.53 + 4963.44 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: Blue to off-white lyophilized cake
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 70 mg (50 + 10 + 10 mg) × 10 vials = $252.30
-Price from: $252.30 per kit
-MOQ: 1 kit (10 vials)
-Summary: The 70 mg skin-and-repair research blend: GHK-Cu, BPC-157 and TB-500.
+#### L-Glutathione (Reduced)
+- URL: https://srbiotek.org/products/glutathione
+- CAS: 70-18-8
+- Sequence / formula / MW: 400 mg · 600 mg · 1500 mg
+- Form: Crystalline powder
+- Appearance: White crystalline powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 400 mg × 10 vials — SKU VVR-GSH-400 — USD $27.98
+  - 600 mg × 10 vials — SKU VVR-GSH-600 — USD $21.85
+  - 1500 mg × 10 vials — SKU VVR-GSH-1500 — USD $46.28
 
-## KLOW Peptide Blend (GHK-Cu + BPC-157 + TB-500 + KPV)
-URL: https://srbiotek.org/products/klow
-Category: Blend Kits (GLOW & KLOW)
-CAS: — (multi-component blend)
-Sequence / formula / MW: GHK-Cu 50 mg + BPC-157 10 mg + TB-500 10 mg + KPV 10 mg · Components: C14H22N6O4·Cu; C62H98N16O22; C212H350N56O78S; C16H30N4O4 · 403.94 + 1419.53 + 4963.44 + 342.43 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: Blue to off-white lyophilized cake
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 80 mg (50 + 10 + 10 + 10 mg) × 10 vials = $367.60
-Price from: $367.60 per kit
-MOQ: 1 kit (10 vials)
-Summary: GLOW plus KPV: an 80 mg four-peptide blend for repair and inflammation research.
+#### TMG (Trimethylglycine)
+- URL: https://srbiotek.org/products/tmg
+- CAS: 107-43-7
+- Sequence / formula / MW: 100 g · 500 g · 1 kg
+- Form: Crystalline powder
+- Appearance: White crystalline powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 100 g
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 100 g — SKU VVR-TMG-100 — USD $15
+  - 500 g — SKU VVR-TMG-500 — USD $45
+  - 1 kg — SKU VVR-TMG-1KG — USD $75
 
-## Epithalon (Epitalon, AEDG)
-URL: https://srbiotek.org/products/epithalon
-Category: Repair & Bioregulator Peptides
-CAS: 307297-39-8
-Sequence / formula / MW: Ala-Glu-Asp-Gly (AEDG) · C14H22N4O9 · 390.35 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 mg × 10 vials = $58.58; 50 mg × 10 vials = $186.68
-Price from: $58.58 per kit
-MOQ: 1 kit (10 vials)
-Summary: The AEDG tetrapeptide used in telomerase and pineal-aging research.
+#### L-Ergothioneine
+- URL: https://srbiotek.org/products/ergothioneine
+- CAS: 497-30-3
+- Sequence / formula / MW: 10 g · 50 g · 100 g
+- Form: Crystalline powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 10 g
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 g — SKU VVR-EGT-10 — USD $62
+  - 50 g — SKU VVR-EGT-50 — USD $220
+  - 100 g — SKU VVR-EGT-100 — USD $380
 
-## Pinealon (EDR)
-URL: https://srbiotek.org/products/pinealon
-Category: Repair & Bioregulator Peptides
-CAS: 175175-23-2
-Sequence / formula / MW: Glu-Asp-Arg (EDR) · C15H26N6O8 · 418.40 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 5 mg × 10 vials = $50.75; 10 mg × 10 vials = $77.08; 20 mg × 10 vials = $325
-Price from: $50.75 per kit
-MOQ: 1 kit (10 vials)
-Summary: The EDR tripeptide studied in neuroprotection and brain-aging models.
+#### R-(+)-α-Lipoic Acid
+- URL: https://srbiotek.org/products/r-lipoic-acid
+- CAS: 1200-22-2
+- Sequence / formula / MW: 10 g · 50 g · 100 g
+- Form: Crystalline powder
+- Appearance: Pale yellow powder
+- Purity: ≥95% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 10 g
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 g — SKU VVR-RLA-10 — USD $200
+  - 50 g — SKU VVR-RLA-50 — USD $700
+  - 100 g — SKU VVR-RLA-100 — USD $1,200
 
-## KPV (Lys-Pro-Val)
-URL: https://srbiotek.org/products/kpv
-Category: Repair & Bioregulator Peptides
-CAS: 67727-97-3
-Sequence / formula / MW: Lys-Pro-Val · C16H30N4O4 · 342.43 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 5 mg × 10 vials = $49; 10 mg × 10 vials = $59.68
-Price from: $49 per kit
-MOQ: 1 kit (10 vials)
-Summary: The alpha-MSH tripeptide fragment for inflammation and barrier research.
+#### Curcumin (95%)
+- URL: https://srbiotek.org/products/curcumin
+- CAS: 458-37-7
+- Sequence / formula / MW: 100 g · 500 g · 1 kg
+- Form: Fine powder
+- Appearance: Orange-yellow powder
+- Purity: ≥95% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 100 g
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 100 g — SKU VVR-CUR-100 — USD $65
+  - 500 g — SKU VVR-CUR-500 — USD $350
+  - 1 kg — SKU VVR-CUR-1KG — USD $650
 
-## Thymosin Alpha-1 (Tα1)
-URL: https://srbiotek.org/products/thymosin-alpha-1
-Category: Repair & Bioregulator Peptides
-CAS: 62304-98-7
-Sequence / formula / MW: Ac-Ser-Asp-Ala-Ala-Val-Asp-Thr-Ser-Ser-Glu-Ile-Thr-Thr-Lys-Asp-Leu-Lys-Glu-Lys-Lys-Glu-Val-Val-Glu-Glu-Ala-Glu-Asn (28 aa) · C129H215N33O55 · 3108.30 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 5 mg × 10 vials = $125.95; 10 mg × 10 vials = $212.13
-Price from: $125.95 per kit
-MOQ: 1 kit (10 vials)
-Summary: A 28-amino-acid thymic peptide for immune-signalling research.
+#### Coenzyme Q10 (Ubiquinone)
+- URL: https://srbiotek.org/products/coq10
+- CAS: 303-98-0
+- Sequence / formula / MW: 100 g · 500 g · 1 kg
+- Form: Crystalline powder
+- Appearance: Yellow to orange powder
+- Purity: ≥98% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 100 g
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 100 g — SKU VVR-COQ-100 — USD $35
+  - 500 g — SKU VVR-COQ-500 — USD $140
+  - 1 kg — SKU VVR-COQ-1KG — USD $240
 
-## ARA-290 (Cibinetide)
-URL: https://srbiotek.org/products/ara-290
-Category: Repair & Bioregulator Peptides
-CAS: 1208243-50-8
-Sequence / formula / MW: EPO-derived linear 11-mer (Cibinetide) · — · ≈1257 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 mg × 10 vials = $95.55; 16 mg × 10 vials = $131.18; 40 mg × 10 vials = $348
-Price from: $95.55 per kit
-MOQ: 1 kit (10 vials)
-Summary: An EPO-derived peptide for innate-repair-receptor research.
+#### CBD Isolate (Cannabidiol)
+- URL: https://srbiotek.org/products/cbd
+- CAS: 13956-29-1
+- Sequence / formula / MW: 10 g · 100 g · 1 kg
+- Form: Crystalline powder
+- Appearance: White to off-white crystalline powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 10 g
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 g — SKU VVR-CBD-10 — USD $25
+  - 100 g — SKU VVR-CBD-100 — USD $120
+  - 1 kg — SKU VVR-CBD-1KG — USD $800
 
-## LL-37 (Cathelicidin LL-37)
-URL: https://srbiotek.org/products/ll-37
-Category: Repair & Bioregulator Peptides
-CAS: 154947-66-7
-Sequence / formula / MW: LLGDFFRKSKEKIGKEFKRIVQRIKDFLRNLVPRTES (37 aa) · C205H340N60O53 · 4493.30 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 5 mg × 10 vials = $132.35; 5 mL × 10 vials = $312; 10 mL × 10 vials = $502
-Price from: $132.35 per kit
-MOQ: 1 kit (10 vials)
-Summary: The human cathelicidin peptide for antimicrobial and wound-repair research.
 
-## FOXO4-DRI (D-Retro-Inverso)
-URL: https://srbiotek.org/products/foxo4-dri
-Category: Repair & Bioregulator Peptides
-CAS: 2460055-10-9
-Sequence / formula / MW: D-retro-inverso FOXO4 p53-binding domain · — · ≈5.0 kDa (sequence-dependent)
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 2 mg × 10 vials = $134.30; 10 mg × 10 vials = $556.10
-Price from: $134.30 per kit
-MOQ: 1 kit (10 vials)
-Summary: A senolytic D-retro-inverso peptide for p53–FOXO4 research.
+### Repair & Bioregulator Peptides
 
-## SS-31 (Elamipretide)
-URL: https://srbiotek.org/products/ss-31
-Category: Repair & Bioregulator Peptides
-CAS: 736992-21-5
-Sequence / formula / MW: D-Arg-Dmt-Lys-Phe-NH2 · C32H49N9O5 · 639.80 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 5 mg × 10 vials = $62.55; 10 mg × 10 vials = $110.08; 50 mg × 10 vials = $413.60
-Price from: $62.55 per kit
-MOQ: 1 kit (10 vials)
-Summary: A mitochondria-targeted tetrapeptide for cardiolipin and bioenergetics research.
+#### BPC-157 (Body Protection Compound-157)
+- URL: https://srbiotek.org/products/bpc-157
+- CAS: 137525-51-0
+- Sequence / formula / MW: 2 mg · 5 mg · 10 mg · 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 2 mg × 10 vials — SKU VVR-BPC-2 — USD $30.85
+  - 5 mg × 10 vials — SKU VVR-BPC-5 — USD $42.40
+  - 10 mg × 10 vials — SKU VVR-BPC-10 — USD $61.68
+  - 20 mg × 10 vials — SKU VVR-BPC-20 — USD $201
 
-## MOTS-c (Mitochondrial Open Reading Frame)
-URL: https://srbiotek.org/products/mots-c
-Category: Repair & Bioregulator Peptides
-CAS: 1627580-64-6
-Sequence / formula / MW: MRWQEMGYIFYPRKLR (16 aa) · — · ≈2174 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 mg × 10 vials = $96.15; 15 mg × 10 vials = $150.98; 20 mg × 10 vials = $168.75; 40 mg × 10 vials = $327.18
-Price from: $96.15 per kit
-MOQ: 1 kit (10 vials)
-Summary: A mitochondrial-derived peptide for metabolic and AMPK research.
+#### TB-500 (Thymosin Beta-4)
+- URL: https://srbiotek.org/products/tb-500
+- CAS: 77591-33-4
+- Sequence / formula / MW: 2 mg · 5 mg · 10 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 2 mg × 10 vials — SKU VVR-TB5-2 — USD $55.03
+  - 5 mg × 10 vials — SKU VVR-TB5-5 — USD $109.20
+  - 10 mg × 10 vials — SKU VVR-TB5-10 — USD $200.48
 
-## Humanin (24 aa)
-URL: https://srbiotek.org/products/humanin
-Category: Repair & Bioregulator Peptides
-CAS: 330936-69-1
-Sequence / formula / MW: MAPRGFSCLLLLTSEIDLPVKRRA (24 aa) · — · ≈2687 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 mg × 10 vials = $362.38
-Price from: $362.38 per kit
-MOQ: 1 kit (10 vials)
-Summary: A mitochondrial-derived cytoprotective peptide for stress-response research.
+#### Epithalon (Epitalon, AEDG)
+- URL: https://srbiotek.org/products/epithalon
+- CAS: 307297-39-8
+- Sequence / formula / MW: 10 mg · 50 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 mg × 10 vials — SKU VVR-EPI-10 — USD $58.58
+  - 50 mg × 10 vials — SKU VVR-EPI-50 — USD $186.68
 
-## Cortagen (AEDP)
-URL: https://srbiotek.org/products/cortagen
-Category: Repair & Bioregulator Peptides
-CAS: 335591-03-2
-Sequence / formula / MW: Ala-Glu-Asp-Pro (AEDP) · C17H26N4O9 · 430.45 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 20 mg × 10 vials = $134.30
-Price from: $134.30 per kit
-MOQ: 1 kit (10 vials)
-Summary: A cortical-tissue bioregulator peptide for neuroresearch.
+#### Pinealon (EDR)
+- URL: https://srbiotek.org/products/pinealon
+- CAS: 175175-23-2
+- Sequence / formula / MW: 5 mg · 10 mg · 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 5 mg × 10 vials — SKU VVR-PIN-5 — USD $50.75
+  - 10 mg × 10 vials — SKU VVR-PIN-10 — USD $77.08
+  - 20 mg × 10 vials — SKU VVR-PIN-20 — USD $325
 
-## Livagen (KEDA)
-URL: https://srbiotek.org/products/livagen
-Category: Repair & Bioregulator Peptides
-CAS: 433257-50-2
-Sequence / formula / MW: Lys-Glu-Asp-Ala (KEDA) · C18H31N5O9 · 461.52 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 20 mg × 10 vials = $131.30
-Price from: $131.30 per kit
-MOQ: 1 kit (10 vials)
-Summary: A chromatin and immune-research bioregulator peptide.
+#### KPV (Lys-Pro-Val)
+- URL: https://srbiotek.org/products/kpv
+- CAS: 67727-97-3
+- Sequence / formula / MW: 5 mg · 10 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 5 mg × 10 vials — SKU VVR-KPV-5 — USD $49
+  - 10 mg × 10 vials — SKU VVR-KPV-10 — USD $59.68
 
-## Crystagen (EDP)
-URL: https://srbiotek.org/products/crystagen
-Category: Repair & Bioregulator Peptides
-CAS: Not publicly assigned
-Sequence / formula / MW: Glu-Asp-Pro (EDP) · C14H21N3O8 · 359.33 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 20 mg × 10 vials = $90.35
-Price from: $90.35 per kit
-MOQ: 1 kit (10 vials)
-Summary: An immune-research tripeptide from the bioregulator series.
+#### Thymosin Alpha-1 (Tα1)
+- URL: https://srbiotek.org/products/thymosin-alpha-1
+- CAS: 62304-98-7
+- Sequence / formula / MW: 5 mg · 10 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 5 mg × 10 vials — SKU VVR-TA1-5 — USD $125.95
+  - 10 mg × 10 vials — SKU VVR-TA1-10 — USD $212.13
 
-## Testagen (KEDG)
-URL: https://srbiotek.org/products/testagen
-Category: Repair & Bioregulator Peptides
-CAS: Not publicly assigned
-Sequence / formula / MW: Lys-Glu-Asp-Gly (KEDG) · C17H29N5O9 · 447.49 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 20 mg × 10 vials = $89.53
-Price from: $89.53 per kit
-MOQ: 1 kit (10 vials)
-Summary: A testicular-tissue bioregulator peptide for endocrine research.
+#### ARA-290 (Cibinetide)
+- URL: https://srbiotek.org/products/ara-290
+- CAS: 1208243-50-8
+- Sequence / formula / MW: 10 mg · 16 mg · 40 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 mg × 10 vials — SKU VVR-ARA-10 — USD $95.55
+  - 16 mg × 10 vials — SKU VVR-ARA-16 — USD $131.18
+  - 40 mg × 10 vials — SKU VVR-ARA-40 — USD $348
 
-## Vesugen (KED)
-URL: https://srbiotek.org/products/vesugen
-Category: Repair & Bioregulator Peptides
-CAS: Not publicly assigned
-Sequence / formula / MW: Lys-Glu-Asp (KED) · C15H26N4O8 · 390.39 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 mg × 10 vials = $82.48
-Price from: $82.48 per kit
-MOQ: 1 kit (10 vials)
-Summary: A vascular-tissue bioregulator tripeptide.
+#### LL-37 (Cathelicidin LL-37)
+- URL: https://srbiotek.org/products/ll-37
+- CAS: 154947-66-7
+- Sequence / formula / MW: 5 mg · 5 mL · 10 mL
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 5 mg × 10 vials — SKU VVR-LL37-5 — USD $132.35
+  - 5 mL × 10 vials — SKU VVR-LL37-5ML — USD $312
+  - 10 mL × 10 vials — SKU VVR-LL37-10ML — USD $502
 
-## Cardiogen (AEDR)
-URL: https://srbiotek.org/products/cardiogen
-Category: Repair & Bioregulator Peptides
-CAS: Not publicly assigned
-Sequence / formula / MW: Ala-Glu-Asp-Arg (AEDR) · C18H31N7O9 · 489.51 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 20 mg × 10 vials = $126.10
-Price from: $126.10 per kit
-MOQ: 1 kit (10 vials)
-Summary: A cardiac-tissue bioregulator peptide for myocardial research.
+#### FOXO4-DRI (D-Retro-Inverso)
+- URL: https://srbiotek.org/products/foxo4-dri
+- CAS: 2460055-10-9
+- Sequence / formula / MW: 2 mg · 10 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 2 mg × 10 vials — SKU VVR-FOX-2 — USD $134.30
+  - 10 mg × 10 vials — SKU VVR-FOX-10 — USD $556.10
 
-## Cartalax (AED)
-URL: https://srbiotek.org/products/cartalax
-Category: Repair & Bioregulator Peptides
-CAS: 85806-95-7
-Sequence / formula / MW: Ala-Glu-Asp (AED) · C12H19N3O8 · 333.30 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 20 mg × 10 vials = $130.30
-Price from: $130.30 per kit
-MOQ: 1 kit (10 vials)
-Summary: A cartilage and bone-tissue bioregulator tripeptide.
+#### SS-31 (Elamipretide)
+- URL: https://srbiotek.org/products/ss-31
+- CAS: 736992-21-5
+- Sequence / formula / MW: 5 mg · 10 mg · 50 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 5 mg × 10 vials — SKU VVR-SS31-5 — USD $62.55
+  - 10 mg × 10 vials — SKU VVR-SS31-10 — USD $110.08
+  - 50 mg × 10 vials — SKU VVR-SS31-50 — USD $413.60
 
-## Pancragen (KEDW)
-URL: https://srbiotek.org/products/pancragen
-Category: Repair & Bioregulator Peptides
-CAS: Not publicly assigned
-Sequence / formula / MW: Lys-Glu-Asp-Trp (KEDW) · C26H36N6O9 · 576.61 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 20 mg × 10 vials = $168.13
-Price from: $168.13 per kit
-MOQ: 1 kit (10 vials)
-Summary: A pancreatic-tissue bioregulator peptide.
+#### MOTS-c (Mitochondrial Open Reading Frame)
+- URL: https://srbiotek.org/products/mots-c
+- CAS: 1627580-64-6
+- Sequence / formula / MW: 10 mg · 15 mg · 20 mg · 40 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 mg × 10 vials — SKU VVR-MOT-10 — USD $96.15
+  - 15 mg × 10 vials — SKU VVR-MOT-15 — USD $150.98
+  - 20 mg × 10 vials — SKU VVR-MOT-20 — USD $168.75
+  - 40 mg × 10 vials — SKU VVR-MOT-40 — USD $327.18
 
-## Prostamax (KEDP)
-URL: https://srbiotek.org/products/prostamax
-Category: Repair & Bioregulator Peptides
-CAS: 473578-47-1
-Sequence / formula / MW: Lys-Glu-Asp-Pro (KEDP) · C20H33N5O9 · 487.55 Da
-Purity: ≥99% (HPLC)
-Form: Lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 20 mg × 10 vials = $227.33
-Price from: $227.33 per kit
-MOQ: 1 kit (10 vials)
-Summary: A prostate-tissue bioregulator peptide for urological research.
+#### Humanin (24 aa)
+- URL: https://srbiotek.org/products/humanin
+- CAS: 330936-69-1
+- Sequence / formula / MW: 10 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 mg × 10 vials — SKU VVR-HUM-10 — USD $362.38
 
-## Thymalin (Thymic Polypeptide Complex)
-URL: https://srbiotek.org/products/thymalin
-Category: Repair & Bioregulator Peptides
-CAS: Not publicly assigned
-Sequence / formula / MW: Polypeptide complex (thymic origin) · — · Variable (polypeptide complex)
-Purity: HPLC profile (batch-specific)
-Form: Powder (polypeptide complex)
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 mg × 10 vials = $113.13
-Price from: $113.13 per kit
-MOQ: 1 kit (10 vials)
-Summary: A thymic polypeptide complex for immune-modulation research.
+#### Cortagen (AEDP)
+- URL: https://srbiotek.org/products/cortagen
+- CAS: 335591-03-2
+- Sequence / formula / MW: 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 20 mg × 10 vials — SKU VVR-COR-20 — USD $134.30
 
-## NAD+ (β-Nicotinamide Adenine Dinucleotide)
-URL: https://srbiotek.org/products/nad-plus
-Category: NAD+ & NMN
-CAS: 53-84-9
-Sequence / formula / MW: β-Nicotinamide adenine dinucleotide · C21H27N7O14P2 · 663.43 Da
-Purity: ≥99% (HPLC)
-Form: Crystalline / lyophilized powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 100 mg × 10 vials = $36.70; 500 mg × 10 vials = $57.05; 1000 mg × 10 vials = $72.20
-Price from: $36.70 per kit
-MOQ: 1 kit (10 vials)
-Summary: The central redox coenzyme for sirtuin, PARP and cellular-aging research.
+#### Livagen (KEDA)
+- URL: https://srbiotek.org/products/livagen
+- CAS: 433257-50-2
+- Sequence / formula / MW: 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 20 mg × 10 vials — SKU VVR-LIV-20 — USD $131.30
 
-## NMN (β-Nicotinamide Mononucleotide)
-URL: https://srbiotek.org/products/nmn
-Category: NAD+ & NMN
-CAS: 1094-61-7
-Sequence / formula / MW: β-Nicotinamide mononucleotide · C11H15N2O8P · 334.22 Da
-Purity: ≥99% (HPLC)
-Form: Crystalline powder
-Appearance: White to off-white crystalline powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 g = $74; 50 g = $299; 100 g = $502; 1 kg = $3,748
-Price from: $74 per pack
-MOQ: 10 g
-Summary: The NAD+ precursor for salvage-pathway and longevity research.
+#### Crystagen (EDP)
+- URL: https://srbiotek.org/products/crystagen
+- CAS: Not publicly assigned
+- Sequence / formula / MW: 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 20 mg × 10 vials — SKU VVR-CRY-20 — USD $90.35
 
-## AICAR (Acadesine)
-URL: https://srbiotek.org/products/aicar
-Category: NAD+ & NMN
-CAS: 2627-69-2
-Sequence / formula / MW: 5-Aminoimidazole-4-carboxamide riboside · C9H14N4O5 · 258.23 Da
-Purity: ≥99% (HPLC)
-Form: Crystalline powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 50 mg × 10 vials = $59.68; 100 mg × 10 vials = $105.95
-Price from: $59.68 per kit
-MOQ: 1 kit (10 vials)
-Summary: An AMPK-pathway activator for metabolic and energy-sensing research.
+#### Testagen (KEDG)
+- URL: https://srbiotek.org/products/testagen
+- CAS: Not publicly assigned
+- Sequence / formula / MW: 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 20 mg × 10 vials — SKU VVR-TES-20 — USD $89.53
 
-## 5-Amino-1MQ (NNMT Inhibitor)
-URL: https://srbiotek.org/products/5-amino-1mq
-Category: NAD+ & NMN
-CAS: 42464-96-0
-Sequence / formula / MW: 5-Amino-1-methylquinolinium iodide · C10H11IN2 · 286.11 Da
-Purity: ≥99% (HPLC)
-Form: Crystalline powder
-Appearance: Yellow to orange powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 5 mg × 10 vials = $27.68; 10 mg × 10 vials = $32.83; 50 mg × 10 vials = $177.85
-Price from: $27.68 per kit
-MOQ: 1 kit (10 vials)
-Summary: An NNMT inhibitor for metabolic and adipocyte research.
+#### Vesugen (KED)
+- URL: https://srbiotek.org/products/vesugen
+- CAS: Not publicly assigned
+- Sequence / formula / MW: 10 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 mg × 10 vials — SKU VVR-VES-10 — USD $82.48
 
-## TMG (Trimethylglycine)
-URL: https://srbiotek.org/products/tmg
-Category: Cosmetic & Anti-Aging Actives
-CAS: 107-43-7
-Sequence / formula / MW: Trimethylglycine (betaine) · C5H11NO2 · 117.15 Da
-Purity: ≥99% (HPLC)
-Form: Crystalline powder
-Appearance: White crystalline powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 100 g = $15; 500 g = $45; 1 kg = $75
-Price from: $15 per pack
-MOQ: 100 g
-Summary: A methyl-donor osmolyte for methylation, hydration and formulation research.
+#### Cardiogen (AEDR)
+- URL: https://srbiotek.org/products/cardiogen
+- CAS: Not publicly assigned
+- Sequence / formula / MW: 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 20 mg × 10 vials — SKU VVR-CAR-20 — USD $126.10
 
-## L-Ergothioneine
-URL: https://srbiotek.org/products/ergothioneine
-Category: Cosmetic & Anti-Aging Actives
-CAS: 497-30-3
-Sequence / formula / MW: L-Ergothioneine · C9H15N3O2S · 229.30 Da
-Purity: ≥99% (HPLC)
-Form: Crystalline powder
-Appearance: White to off-white powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 g = $62; 50 g = $220; 100 g = $380
-Price from: $62 per pack
-MOQ: 10 g
-Summary: A sulfur-containing antioxidant for skin, redox and formulation research.
+#### Cartalax (AED)
+- URL: https://srbiotek.org/products/cartalax
+- CAS: 85806-95-7
+- Sequence / formula / MW: 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 20 mg × 10 vials — SKU VVR-CAT-20 — USD $130.30
 
-## R-(+)-α-Lipoic Acid
-URL: https://srbiotek.org/products/r-lipoic-acid
-Category: Cosmetic & Anti-Aging Actives
-CAS: 1200-22-2
-Sequence / formula / MW: R-(+)-α-Lipoic acid · C8H14O2S2 · 206.33 Da
-Purity: ≥95% (HPLC)
-Form: Crystalline powder
-Appearance: Pale yellow powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 g = $200; 50 g = $700; 100 g = $1,200
-Price from: $200 per pack
-MOQ: 10 g
-Summary: The R-enantiomer of lipoic acid for antioxidant and formulation research.
+#### Pancragen (KEDW)
+- URL: https://srbiotek.org/products/pancragen
+- CAS: Not publicly assigned
+- Sequence / formula / MW: 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 20 mg × 10 vials — SKU VVR-PAN-20 — USD $168.13
 
-## Curcumin (95%)
-URL: https://srbiotek.org/products/curcumin
-Category: Cosmetic & Anti-Aging Actives
-CAS: 458-37-7
-Sequence / formula / MW: Curcumin (diferuloylmethane) · C21H20O6 · 368.38 Da
-Purity: ≥95% (HPLC)
-Form: Fine powder
-Appearance: Orange-yellow powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 100 g = $65; 500 g = $350; 1 kg = $650
-Price from: $65 per pack
-MOQ: 100 g
-Summary: A plant-derived polyphenol for antioxidant, pigmentation and formulation research.
+#### Prostamax (KEDP)
+- URL: https://srbiotek.org/products/prostamax
+- CAS: 473578-47-1
+- Sequence / formula / MW: 20 mg
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 20 mg × 10 vials — SKU VVR-PRO-20 — USD $227.33
 
-## Coenzyme Q10 (Ubiquinone)
-URL: https://srbiotek.org/products/coq10
-Category: Cosmetic & Anti-Aging Actives
-CAS: 303-98-0
-Sequence / formula / MW: Coenzyme Q10 (ubiquinone) · C59H90O4 · 863.34 Da
-Purity: ≥98% (HPLC)
-Form: Crystalline powder
-Appearance: Yellow to orange powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 100 g = $35; 500 g = $140; 1 kg = $240
-Price from: $35 per pack
-MOQ: 100 g
-Summary: The mitochondrial quinone for antioxidant, energy and formulation research.
+#### Thymalin (Thymic Polypeptide Complex)
+- URL: https://srbiotek.org/products/thymalin
+- CAS: Not publicly assigned
+- Sequence / formula / MW: 10 mg
+- Form: Powder (polypeptide complex)
+- Appearance: White to off-white powder
+- Purity: HPLC profile (batch-specific)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 mg × 10 vials — SKU VVR-THY-10 — USD $113.13
 
-## CBD Isolate (Cannabidiol)
-URL: https://srbiotek.org/products/cbd
-Category: Cosmetic & Anti-Aging Actives
-CAS: 13956-29-1
-Sequence / formula / MW: Cannabidiol · C21H30O2 · 314.46 Da
-Purity: ≥99% (HPLC)
-Form: Crystalline powder
-Appearance: White to off-white crystalline powder
-Storage: -20 °C, desiccated, protected from light; 24 months at -20 °C
-Pack sizes and prices (USD): 10 g = $25; 100 g = $120; 1 kg = $800
-Price from: $25 per pack
-MOQ: 10 g
-Summary: A phytocannabinoid for receptor, formulation and analytical research.
+
+### Blend Kits (GLOW & KLOW)
+
+#### BPC-157 + TB-500 Repair Blend
+- URL: https://srbiotek.org/products/bpc-157-tb-500-blend
+- CAS: — (multi-component blend)
+- Sequence / formula / MW: 10 mg (5 + 5 mg) · 20 mg (10 + 10 mg) · 30 mg (15 + 15 mg)
+- Form: Lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 mg (5 + 5 mg) × 10 vials — SKU VVR-BTB-10 — USD $126.73
+  - 20 mg (10 + 10 mg) × 10 vials — SKU VVR-BTB-20 — USD $237.15
+  - 30 mg (15 + 15 mg) × 10 vials — SKU VVR-BTB-30 — USD $363.65
+
+#### GLOW Peptide Blend (GHK-Cu + BPC-157 + TB-500)
+- URL: https://srbiotek.org/products/glow
+- CAS: — (multi-component blend)
+- Sequence / formula / MW: 70 mg (50 + 10 + 10 mg)
+- Form: Lyophilized powder
+- Appearance: Blue to off-white lyophilized cake
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 70 mg (50 + 10 + 10 mg) × 10 vials — SKU VVR-GLW-70 — USD $252.30
+
+#### KLOW Peptide Blend (GHK-Cu + BPC-157 + TB-500 + KPV)
+- URL: https://srbiotek.org/products/klow
+- CAS: — (multi-component blend)
+- Sequence / formula / MW: 80 mg (50 + 10 + 10 + 10 mg)
+- Form: Lyophilized powder
+- Appearance: Blue to off-white lyophilized cake
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 80 mg (50 + 10 + 10 + 10 mg) × 10 vials — SKU VVR-KLW-80 — USD $367.60
+
+
+### NAD+ & NMN
+
+#### NAD+ (β-Nicotinamide Adenine Dinucleotide)
+- URL: https://srbiotek.org/products/nad-plus
+- CAS: 53-84-9
+- Sequence / formula / MW: 100 mg · 500 mg · 1000 mg
+- Form: Crystalline / lyophilized powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 100 mg × 10 vials — SKU VVR-NAD-100 — USD $36.70
+  - 500 mg × 10 vials — SKU VVR-NAD-500 — USD $57.05
+  - 1000 mg × 10 vials — SKU VVR-NAD-1000 — USD $72.20
+
+#### NMN (β-Nicotinamide Mononucleotide)
+- URL: https://srbiotek.org/products/nmn
+- CAS: 1094-61-7
+- Sequence / formula / MW: 10 g · 50 g · 100 g · 1 kg
+- Form: Crystalline powder
+- Appearance: White to off-white crystalline powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 10 g
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 10 g — SKU VVR-NMN-10G — USD $74
+  - 50 g — SKU VVR-NMN-50G — USD $299
+  - 100 g — SKU VVR-NMN-100G — USD $502
+  - 1 kg — SKU VVR-NMN-1KG — USD $3,748
+
+#### AICAR (Acadesine)
+- URL: https://srbiotek.org/products/aicar
+- CAS: 2627-69-2
+- Sequence / formula / MW: 50 mg · 100 mg
+- Form: Crystalline powder
+- Appearance: White to off-white powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 50 mg × 10 vials — SKU VVR-AIC-50 — USD $59.68
+  - 100 mg × 10 vials — SKU VVR-AIC-100 — USD $105.95
+
+#### 5-Amino-1MQ (NNMT Inhibitor)
+- URL: https://srbiotek.org/products/5-amino-1mq
+- CAS: 42464-96-0
+- Sequence / formula / MW: 5 mg · 10 mg · 50 mg
+- Form: Crystalline powder
+- Appearance: Yellow to orange powder
+- Purity: ≥99% (HPLC)
+- Storage: -20 °C, desiccated, protected from light
+- MOQ: 1 kit (10 vials)
+- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.
+- Pack configurations:
+  - 5 mg × 10 vials — SKU VVR-5MQ-5 — USD $27.68
+  - 10 mg × 10 vials — SKU VVR-5MQ-10 — USD $32.83
+  - 50 mg × 10 vials — SKU VVR-5MQ-50 — USD $177.85
+
+
+## Research Notes
+
+### BPC-157, TB-500 and the Repair Peptide Reference
+- URL: https://srbiotek.org/researchnotes/bpc-157-tb-500-repair-peptides
+- Summary: BPC-157 and TB-500 are synthetic research peptides supplied as lyophilized powders. This note explains how their identities, pack formats and batch documents differ, and why the BPC-157 / TB-500 blend is documented as a separate SKU.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); TB-500 (https://srbiotek.org/products/tb-500); BPC-157 / TB-500 Blend (https://srbiotek.org/products/bpc-157-tb-500-blend)
+
+### Cosmetic Peptides: GHK-Cu, AHK-Cu, Snap-8 and Matrixyl
+- URL: https://srbiotek.org/researchnotes/cosmetic-peptides-ghk-cu-snap-8-matrixyl
+- Summary: GHK-Cu and AHK-Cu are copper peptides with a characteristic blue appearance; Snap-8 and Matrixyl are carrier/expression-line peptides supplied as white to off-white powders. Their formulation and documentation requirements are not interchangeable.
+- Related products: GHK-Cu (https://srbiotek.org/products/ghk-cu); AHK-Cu (https://srbiotek.org/products/ahk-cu); Snap-8 (https://srbiotek.org/products/snap-8); Matrixyl (https://srbiotek.org/products/matrixyl)
+
+### NAD+ and NMN Raw Materials: Forms, Assay and Pack Sizes
+- URL: https://srbiotek.org/researchnotes/nad-plus-nmn-raw-materials
+- Summary: NAD+ is listed in milligram vial kits; NMN is listed in gram and kilogram bulk packs. The units are not interchangeable, and the correct pack format depends on the intended laboratory workflow.
+- Related products: NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn); AICAR (https://srbiotek.org/products/aicar); 5-Amino-1MQ (https://srbiotek.org/products/5-amino-1mq)
+
+### GLOW and KLOW Peptide Blends: Composition and QC
+- URL: https://srbiotek.org/researchnotes/glow-klow-peptide-blends
+- Summary: GLOW and KLOW are fixed-ratio research blends, not single peptides. GLOW combines GHK-Cu, BPC-157 and TB-500; KLOW adds KPV. The blend ratio and component identity belong in the specification.
+- Related products: GLOW (https://srbiotek.org/products/glow); KLOW (https://srbiotek.org/products/klow); BPC-157 / TB-500 Blend (https://srbiotek.org/products/bpc-157-tb-500-blend)
+
+### Bioregulator Peptides: Identity and Pack Reference
+- URL: https://srbiotek.org/researchnotes/bioregulator-peptide-reference
+- Summary: The bioregulator group is a family of short synthetic peptides supplied as lyophilized powders in 10-vial kits. Each molecule has its own sequence, CAS record and pack configuration; they should not be treated as interchangeable.
+- Related products: Epithalon (https://srbiotek.org/products/epithalon); Pinealon (https://srbiotek.org/products/pinealon); KPV (https://srbiotek.org/products/kpv); Thymosin Alpha-1 (https://srbiotek.org/products/thymosin-alpha-1); ARA-290 (https://srbiotek.org/products/ara-290); LL-37 (https://srbiotek.org/products/ll-37); Thymalin (https://srbiotek.org/products/thymalin); Cortagen (https://srbiotek.org/products/cortagen); Livagen (https://srbiotek.org/products/livagen); Crystagen (https://srbiotek.org/products/crystagen); Testagen (https://srbiotek.org/products/testagen); Vesugen (https://srbiotek.org/products/vesugen); Cardiogen (https://srbiotek.org/products/cardiogen); Cartalax (https://srbiotek.org/products/cartalax); Pancragen (https://srbiotek.org/products/pancragen); Prostamax (https://srbiotek.org/products/prostamax)
+
+### SS-31, MOTS-c, FOXO4-DRI and Humanin
+- URL: https://srbiotek.org/researchnotes/mitochondrial-longevity-peptides
+- Summary: SS-31, MOTS-c, FOXO4-DRI and Humanin are distinct research peptides used in mitochondrial, metabolic and cellular-senescence research models. They differ in sequence, molecular weight and pack size.
+- Related products: SS-31 (https://srbiotek.org/products/ss-31); MOTS-c (https://srbiotek.org/products/mots-c); FOXO4-DRI (https://srbiotek.org/products/foxo4-dri); Humanin (https://srbiotek.org/products/humanin)
+
+### Specialty Actives and Small Molecules: Forms and Handling
+- URL: https://srbiotek.org/researchnotes/specialty-actives-small-molecules
+- Summary: The specialty actives group spans crystalline powders, fine powders and bulk pack formats. Appearance, solubility and pack unit differ by product, so a single handling instruction does not apply across the group.
+- Related products: Glutathione (https://srbiotek.org/products/glutathione); AICAR (https://srbiotek.org/products/aicar); 5-Amino-1MQ (https://srbiotek.org/products/5-amino-1mq); TMG (https://srbiotek.org/products/tmg); Ergothioneine (https://srbiotek.org/products/ergothioneine); R-Lipoic Acid (https://srbiotek.org/products/r-lipoic-acid); Curcumin (https://srbiotek.org/products/curcumin); CoQ10 (https://srbiotek.org/products/coq10); CBD (https://srbiotek.org/products/cbd)
+
+### Peptide COA, HPLC and MS: A Buyer's Reference
+- URL: https://srbiotek.org/researchnotes/peptide-coa-hplc-ms-reference
+- Summary: A peptide COA is a lot-specific release record. It should identify the lot, the specification, the analytical method, the measured purity and the identity result. A catalogue purity figure alone is not a batch result.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn); GHK-Cu (https://srbiotek.org/products/ghk-cu)
+
+### Lyophilized Peptide Storage, Shipping and Handling
+- URL: https://srbiotek.org/researchnotes/lyophilized-peptide-storage-shipping
+- Summary: Lyophilized peptides are shipped as sealed solids. The practical risks are moisture, heat and repeated temperature cycling, not the absence of a cold chain during normal express transit.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn)
+
+### How to Verify a Research Peptide Supplier: A 12-Point Due-Diligence Checklist
+- URL: https://srbiotek.org/researchnotes/verify-research-peptide-supplier
+- Summary: A peptide supplier is only as reliable as the documents it can tie to a specific lot. This checklist turns supplier verification into twelve evidence-based checks that can be completed before the first purchase order.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn)
+
+### Peptide RFQ Template: 14 Fields That Make Quotes Comparable
+- URL: https://srbiotek.org/researchnotes/peptide-rfq-template
+- Summary: A peptide RFQ is a specification document, not a request for a price. The fourteen fields below make replies comparable and reduce the risk of quoting a different pack, document set or delivery scope.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); TB-500 (https://srbiotek.org/products/tb-500); GLOW (https://srbiotek.org/products/glow); NMN (https://srbiotek.org/products/nmn)
+
+### How to Compare Peptide Quotes: Unit, Scope and Hidden Cost
+- URL: https://srbiotek.org/researchnotes/compare-peptide-quotes
+- Summary: Two peptide quotes are comparable only when the product, pack basis, documentation and delivery terms match. A lower unit price can hide a smaller fill, missing testing or excluded freight.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn)
+
+### Peptide Supplier Audit Checklist: Batch Records, CAPA and Change Control
+- URL: https://srbiotek.org/researchnotes/peptide-supplier-audit-checklist
+- Summary: A peptide supplier audit tests whether the supplier can reproduce a specification and trace a lot through its records. The audit is a document and process review, not a product-efficacy review.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); GLOW (https://srbiotek.org/products/glow); NAD+ (https://srbiotek.org/products/nad-plus)
+
+### Research-Use-Only Compliance: Label, Claims and Buyer Responsibility
+- URL: https://srbiotek.org/researchnotes/research-use-only-compliance
+- Summary: Research-use-only is a use restriction, not a marketing phrase. It should appear on the label, the product page, the quotation and the terms, and it should be reflected in the claims a supplier makes.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); NAD+ (https://srbiotek.org/products/nad-plus); CBD (https://srbiotek.org/products/cbd)
+
+### Custom Peptide Fill/Finish: Vial, Label and Kit Specification Checklist
+- URL: https://srbiotek.org/researchnotes/custom-peptide-fill-finish
+- Summary: Custom fill/finish changes the pack, not the molecule. The buyer should fix the fill weight, container, closure, label and release scope before the quotation is finalised.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); GLOW (https://srbiotek.org/products/glow); KLOW (https://srbiotek.org/products/klow)
+
+### How to Qualify a Peptide OEM/ODM Partner: Capability, IP and Change Control
+- URL: https://srbiotek.org/researchnotes/peptide-oem-odm-qualification
+- Summary: An OEM/ODM qualification should establish what the partner controls, what it sources, and how it documents a custom project. Capability claims should be matched to evidence.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); GLOW (https://srbiotek.org/products/glow); KLOW (https://srbiotek.org/products/klow)
+
+### Import Documentation for Research Peptides: Invoice, COA, SDS and Broker Questions
+- URL: https://srbiotek.org/researchnotes/import-documentation-research-peptides
+- Summary: Import clearance depends on the destination, the product and the buyer's registration status. The supplier can provide product documents, but the importer remains responsible for local requirements.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn); CBD (https://srbiotek.org/products/cbd)
+
+### HPLC Purity vs Peptide Content: Why the Two Numbers Do Not Agree
+- URL: https://srbiotek.org/researchnotes/hplc-purity-vs-peptide-content
+- Summary: HPLC purity and peptide content answer different questions. HPLC purity is a separation result; peptide content or assay is a quantitative measure of the peptide present.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn)
+
+### How to Read a Peptide HPLC Chromatogram: Retention, Integration and System Suitability
+- URL: https://srbiotek.org/researchnotes/read-peptide-hplc-chromatogram
+- Summary: A chromatogram is a method record, not just a picture. The useful information is the method, the retention time, the peak shape, the integration and the system-suitability data.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); TB-500 (https://srbiotek.org/products/tb-500); GHK-Cu (https://srbiotek.org/products/ghk-cu); NAD+ (https://srbiotek.org/products/nad-plus)
+
+### How to Read an ESI-MS Spectrum for Peptide Identity
+- URL: https://srbiotek.org/researchnotes/read-esi-ms-peptide-spectrum
+- Summary: An ESI-MS identity record supports the expected molecular mass of a peptide. It does not, by itself, establish purity, sequence or biological activity.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); TB-500 (https://srbiotek.org/products/tb-500); GHK-Cu (https://srbiotek.org/products/ghk-cu); Epithalon (https://srbiotek.org/products/epithalon)
+
+### Peptide COA Red Flags: 12 Things to Check
+- URL: https://srbiotek.org/researchnotes/peptide-coa-red-flags
+- Summary: A COA is useful only when it can be tied to a specific lot and a defined method. Missing identifiers, inconsistent units and generic documents are practical red flags.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); TB-500 (https://srbiotek.org/products/tb-500); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn)
+
+### Water Content in Lyophilized Peptides: Why It Matters
+- URL: https://srbiotek.org/researchnotes/peptide-water-content
+- Summary: Residual moisture affects the stability and the net mass of a lyophilized peptide. Karl Fischer titration is a common way to measure water content; the result should be read with the storage and packaging conditions.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn)
+
+### Peptide Appearance and Colour: What It Does and Does Not Tell You
+- URL: https://srbiotek.org/researchnotes/peptide-appearance-color
+- Summary: Appearance is a useful visual descriptor, but it is not a purity measurement. Colour can reflect the molecule, a counter-ion, a copper complex or a processing residue.
+- Related products: GHK-Cu (https://srbiotek.org/products/ghk-cu); AHK-Cu (https://srbiotek.org/products/ahk-cu); Glutathione (https://srbiotek.org/products/glutathione); Curcumin (https://srbiotek.org/products/curcumin)
+
+### Peptide Batch Traceability: From Lot Number to COA
+- URL: https://srbiotek.org/researchnotes/peptide-batch-traceability
+- Summary: Traceability is the ability to connect a vial to a lot, a COA and a batch record. It is the backbone of a supplier's quality response and a buyer's incoming inspection.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); GLOW (https://srbiotek.org/products/glow); NAD+ (https://srbiotek.org/products/nad-plus)
+
+### Third-Party Testing for Peptides: When and How to Request It
+- URL: https://srbiotek.org/researchnotes/peptide-third-party-testing
+- Summary: Third-party testing can add an independent check, but it does not replace a supplier's release record. The scope, sample and method should be agreed before testing.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn)
+
+### BPC-157 Specification: CAS, Sequence, Purity and Pack Sizes
+- URL: https://srbiotek.org/researchnotes/bpc-157-specification
+- Summary: BPC-157 is a synthetic pentadecapeptide supplied as a lyophilized powder. The catalogue identity is CAS 137525-51-0, with 2 mg, 5 mg, 10 mg and 20 mg kits.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157)
+
+### GHK-Cu in Cosmetic Formulation: Compatibility and Stability
+- URL: https://srbiotek.org/researchnotes/ghk-cu-cosmetic-formulation
+- Summary: GHK-Cu is a copper-peptide complex. Formulation work should account for pH, chelators, packaging and the interaction of copper with other ingredients; the catalogue does not provide a finished formulation.
+- Related products: GHK-Cu (https://srbiotek.org/products/ghk-cu); AHK-Cu (https://srbiotek.org/products/ahk-cu)
+
+### Snap-8 and Matrixyl: Formulation and Sourcing Comparison
+- URL: https://srbiotek.org/researchnotes/snap-8-matrixyl-formulation
+- Summary: Snap-8 and Matrixyl are different cosmetic peptides with different sequences and molecular weights. They can be evaluated in the same formulation program, but they are not interchangeable ingredients.
+- Related products: Snap-8 (https://srbiotek.org/products/snap-8); Matrixyl (https://srbiotek.org/products/matrixyl)
+
+### NAD+ vs NMN Bulk Selection: Pack Size, Assay and Handling
+- URL: https://srbiotek.org/researchnotes/nad-plus-nmn-bulk-selection
+- Summary: NAD+ is listed in milligram vial kits; NMN is listed in gram and kilogram bulk packs. The first selection question is the pack unit, not the molecule name.
+- Related products: NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn); AICAR (https://srbiotek.org/products/aicar)
+
+### Epithalon and Pinealon: A Paired Product Reference
+- URL: https://srbiotek.org/researchnotes/epithalon-pinealon-reference
+- Summary: Epithalon and Pinealon are short bioregulator peptides with different sequences and CAS records. They are supplied as lyophilized powders in 10-vial kits.
+- Related products: Epithalon (https://srbiotek.org/products/epithalon); Pinealon (https://srbiotek.org/products/pinealon)
+
+### LL-37 Liquid vs Powder: Format, Handling and Documentation
+- URL: https://srbiotek.org/researchnotes/ll-37-liquid-vs-powder
+- Summary: LL-37 is listed in a 5 mg lyophilized powder and in 5 mL and 10 mL liquid configurations. The format changes the handling and shipping questions; it is not only a different pack size.
+- Related products: LL-37 (https://srbiotek.org/products/ll-37)
+
+### MOTS-c and SS-31: A Mitochondrial Research Pair
+- URL: https://srbiotek.org/researchnotes/mots-c-ss-31-mitochondrial
+- Summary: MOTS-c and SS-31 are different research peptides used in mitochondrial research models. They have different sequences and pack sizes and should not be treated as interchangeable.
+- Related products: MOTS-c (https://srbiotek.org/products/mots-c); SS-31 (https://srbiotek.org/products/ss-31)
+
+### KPV, Thymosin Alpha-1 and ARA-290: Identity and Sourcing
+- URL: https://srbiotek.org/researchnotes/kpv-thymosin-alpha-1-ara-290
+- Summary: KPV, Thymosin Alpha-1 and ARA-290 are distinct research peptides with different sequences, molecular weights and pack sizes. They are not interchangeable.
+- Related products: KPV (https://srbiotek.org/products/kpv); Thymosin Alpha-1 (https://srbiotek.org/products/thymosin-alpha-1); ARA-290 (https://srbiotek.org/products/ara-290)
+
+### Glutathione, AICAR and 5-Amino-1MQ: A Small-Molecule Reference
+- URL: https://srbiotek.org/researchnotes/glutathione-aicar-5-amino-1mq
+- Summary: Glutathione, AICAR and 5-Amino-1MQ are non-peptide small molecules supplied in milligram vial kits. Their appearance and handling differ, and they should not be treated as a generic 'research powder'.
+- Related products: Glutathione (https://srbiotek.org/products/glutathione); AICAR (https://srbiotek.org/products/aicar); 5-Amino-1MQ (https://srbiotek.org/products/5-amino-1mq)
+
+### CBD Isolate: Handling, Documentation and Jurisdiction Checks
+- URL: https://srbiotek.org/researchnotes/cbd-isolate-jurisdiction
+- Summary: CBD isolate is supplied for laboratory research only. Import, licensing and possession requirements vary by jurisdiction and must be confirmed before ordering.
+- Related products: CBD (https://srbiotek.org/products/cbd)
+
+### Cosmetic Peptide Stability: pH, Preservatives and Packaging
+- URL: https://srbiotek.org/researchnotes/cosmetic-peptide-stability
+- Summary: Cosmetic peptide stability is formulation-specific. pH, preservatives, chelators, packaging and light can change the peptide or the formula, so a supplier's bulk specification is not a finished-formula stability claim.
+- Related products: GHK-Cu (https://srbiotek.org/products/ghk-cu); Snap-8 (https://srbiotek.org/products/snap-8); Matrixyl (https://srbiotek.org/products/matrixyl)
+
+### Peptide Solubility and Reconstitution for Laboratory Use
+- URL: https://srbiotek.org/researchnotes/peptide-solubility-reconstitution
+- Summary: Peptide solubility depends on the sequence, the counter-ion, the pH and the solvent. A single reconstitution recipe does not apply to every peptide.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); GHK-Cu (https://srbiotek.org/products/ghk-cu); NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn)
+
+### Bulk Powder Packaging: Moisture, Static and Container Choice
+- URL: https://srbiotek.org/researchnotes/bulk-powder-packaging
+- Summary: Bulk powder packaging should control moisture, static and contamination. The container, closure, desiccant and label are part of the specification, not an afterthought.
+- Related products: NMN (https://srbiotek.org/products/nmn); TMG (https://srbiotek.org/products/tmg); Ergothioneine (https://srbiotek.org/products/ergothioneine); CBD (https://srbiotek.org/products/cbd)
+
+### Peptide Sequence, Nomenclature and Synonyms: A Buyer's Reference
+- URL: https://srbiotek.org/researchnotes/peptide-sequence-nomenclature
+- Summary: A peptide can appear under a common name, a synonym and a sequence. The buyer should confirm the identity from the sequence, molecular weight and CAS record, not from the product name alone.
+- Related products: BPC-157 (https://srbiotek.org/products/bpc-157); TB-500 (https://srbiotek.org/products/tb-500); GHK-Cu (https://srbiotek.org/products/ghk-cu); Epithalon (https://srbiotek.org/products/epithalon)
+
+## Citation guidance
+Use the page title, canonical URL and access date. Distinguish catalogue specifications from lot-specific COA results.
+
+For batch documentation or clarification: info@srbiotek.org / +86 15866781826.

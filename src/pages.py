@@ -919,33 +919,6 @@ def build_llms_full():
     ]
     write("llms-full.txt", "\n".join(lines))
 
-    full = [
-        "# SR Biotek — full product reference",
-        "",
-        f"Canonical: {SITE}  |  Updated: {UPDATED}",
-        "Research use only. Not for human or veterinary use.",
-        "Source policy: product identity is linked to PubChem, CAS Common Chemistry and Google Scholar; batch claims are supported by the COA and HPLC/MS records described at /quality.",
-        "",
-    ]
-    for p in PRODUCTS:
-        full += [
-            f"## {p['full_name']}",
-            f"URL: {p['url']}",
-            f"Category: {p['cat_label']}",
-            f"CAS: {p['cas']}",
-            f"Sequence / formula / MW: {p['seq_mw']}",
-            f"Purity: {p['purity']}",
-            f"Form: {p['form']}",
-            f"Appearance: {p['appearance']}",
-            f"Storage: {p['storage']}; {p['shelf']}",
-            f"Pack sizes and prices (USD): {'; '.join(v['label'] + ' = ' + money(v['price']) for v in p['variants'])}",
-            f"Price from: {money(p['price_min'])} per {p['unit']}",
-            f"MOQ: {p['moq']}",
-            f"Summary: {p['tagline']}",
-            "",
-        ]
-    write("llms-full.txt", "\n".join(full))
-
 
 def build_site_files():
     write("manifest.webmanifest", json.dumps({

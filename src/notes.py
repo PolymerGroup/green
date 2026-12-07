@@ -8,6 +8,7 @@ from ui import e, icon, breadcrumb, cta_band, faq_block
 from build import org_node, breadcrumb_schema, faq_schema
 from notes_extra import EXTRA_NOTES
 from notes_batch1 import BATCH1
+from notes_batch2 import BATCH2
 
 NOTE_DATE = "2026-12-07"
 
@@ -328,7 +329,8 @@ NOTES = [
 ]
 
 NOTES.extend(EXTRA_NOTES)
-NOTES = [BATCH1.get(n["slug"], n) for n in NOTES]
+REWRITES = {**BATCH1, **BATCH2}
+NOTES = [REWRITES.get(n["slug"], n) for n in NOTES]
 NOTE_BY_SLUG = {n["slug"]: n for n in NOTES}
 NOTE_ORDER = [n["slug"] for n in NOTES]
 
