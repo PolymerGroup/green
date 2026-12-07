@@ -70,7 +70,6 @@ def profile_body():
           <tr><td>Research Notes</td><td>Technical accuracy of identity, analytical and handling content</td></tr>
           <tr><td>Product documentation</td><td>Specification, COA interpretation and batch-record consistency</td></tr>
           <tr><td>Analytical content</td><td>HPLC/MS explanations and the limits of a catalogue specification</td></tr>
-          <tr><td>Research-use boundary</td><td>Consistency of RUO language across pages and labels</td></tr>
         </tbody>
       </table></div>
 
@@ -78,7 +77,6 @@ def profile_body():
       <p>Abel is a PhD student at <strong>The Hong Kong Polytechnic University</strong>. This page does not describe him as a completed PhD holder or imply a degree that has not been awarded.</p>
 
       <h2>Professional profile</h2>
-      <p>LinkedIn: to be added when the profile is available. No placeholder URL is published, because an empty or unrelated profile link would weaken rather than support verification.</p>
       <p>For technical or documentation questions, use the company's <a href="/quality">Quality &amp; Documentation</a> route or the <a href="/contact">contact page</a>. Contact should go through the company; a personal email is not published here.</p>
 
       <h2>Related pages</h2>
@@ -94,7 +92,6 @@ def profile_body():
           <li><strong>Company:</strong> {e(COMPANY)}</li>
           <li><strong>Expertise:</strong> peptide synthesis, analytical chemistry</li>
           <li><strong>Education:</strong> PhD student, The Hong Kong Polytechnic University</li>
-          <li><strong>LinkedIn:</strong> to be added</li>
         </ul>
       </div>
       <div class="aside-card">
