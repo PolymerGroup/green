@@ -16,6 +16,8 @@ Static B2B catalogue for **https://srbiotek.org**, built for GitHub + Cloudflare
 
 The site is served by the Cloudflare Worker `srbiotek` with `public/` as the static-assets directory. `workers_dev` and `preview_urls` are disabled in `wrangler.toml`, so deployments do not expose a temporary `*.workers.dev` address. `www.srbiotek.org` is handled by a separate 301 redirect Worker.
 
+The account-level `workers.dev` subdomain is shared with other Workers (`jidi`, `weike`). Do not disable the account subdomain to remove this site's hostname; the `srbiotek` Worker's `workers_dev` route is already disabled and its host returns 404.
+
 Deploy with:
 
 ```powershell

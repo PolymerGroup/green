@@ -883,3 +883,11 @@ body.cart-open{overflow:hidden}
 
 /* Keep hyphenated positioning terms on one line */
 .nowrap{white-space:nowrap}
+
+/* Compact category cards: keep the category page distinct from the full catalogue */
+.pcard-compact .pcard-body{padding:16px 18px 14px}
+.pcard-compact .pcard-title{font-size:16px;margin:0 0 6px}
+.pcard-compact .pcard-cas{font-size:10px;color:var(--muted);margin-bottom:12px}
+.pcard-compact .pcard-foot{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:10px;color:var(--muted)}
+
+.pcard-compact .pcard-note{font-size:10.5px;line-height:1.5;color:var(--muted);margin:0 0 12px}

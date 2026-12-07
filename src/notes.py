@@ -9,6 +9,7 @@ from build import org_node, breadcrumb_schema, faq_schema
 from notes_extra import EXTRA_NOTES
 from notes_batch1 import BATCH1
 from notes_batch2 import BATCH2
+from notes_p1 import P1
 
 NOTE_DATE = "2026-12-07"
 
@@ -329,7 +330,7 @@ NOTES = [
 ]
 
 NOTES.extend(EXTRA_NOTES)
-REWRITES = {**BATCH1, **BATCH2}
+REWRITES = {**BATCH1, **BATCH2, **P1}
 NOTES = [REWRITES.get(n["slug"], n) for n in NOTES]
 NOTE_BY_SLUG = {n["slug"]: n for n in NOTES}
 NOTE_ORDER = [n["slug"] for n in NOTES]
@@ -535,9 +536,9 @@ def note_body(n):
       {sections}
       <h2>Product identity and pack reference</h2>
       {product_table(products)}
-      <p class="small muted">Pack labels are catalogue descriptions. Confirm the exact SKU and fill weight in the quotation; the lot-specific COA is the release record.</p>
+      <p class="small muted">Pack labels are catalogue descriptions; confirm the SKU, fill and lot COA in the quotation.</p>
       <h2>Identity sources</h2>
-      <p>These links are starting points for public identity and literature checks. They do not replace the batch COA, the MS record or the supplier's specification.</p>
+      <p>Public identity and literature links; they do not replace the lot COA, MS record or supplier specification.</p>
       {source_list(products)}
       <h2>Questions buyers ask</h2>
       {faq_block(faqs, heading="Reference FAQ", eyebrow="Product encyclopedia", intro="Short answers to the questions that come up before a documentation request.")}
@@ -564,7 +565,7 @@ def note_body(n):
   </div>
 </section>
 
-{cta_band("Compare the molecule, not just the label.", "Use the product page for the full specification and the Quality &amp; Documentation page for the release package.")}
+{cta_band("Use the product page for the full specification.", "Request the current lot documents and a written quote for the exact SKU.")}
 '''
 
 

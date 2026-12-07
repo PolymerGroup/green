@@ -607,10 +607,10 @@ Last updated: 2026-12-07
 - Summary: GHK-Cu and AHK-Cu are copper peptides with a characteristic blue appearance; Snap-8 and Matrixyl are carrier/expression-line peptides supplied as white to off-white powders. Their formulation and documentation requirements are not interchangeable.
 - Related products: GHK-Cu (https://srbiotek.org/products/ghk-cu); AHK-Cu (https://srbiotek.org/products/ahk-cu); Snap-8 (https://srbiotek.org/products/snap-8); Matrixyl (https://srbiotek.org/products/matrixyl)
 
-### NAD+ and NMN Raw Materials: Forms, Assay and Pack Sizes
+### NAD+ and NMN Raw Materials: Forms, Assay and Batch Documentation
 - URL: https://srbiotek.org/researchnotes/nad-plus-nmn-raw-materials
-- Summary: NAD+ is listed in milligram vial kits; NMN is listed in gram and kilogram bulk packs. The units are not interchangeable, and the correct pack format depends on the intended laboratory workflow.
-- Related products: NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn); AICAR (https://srbiotek.org/products/aicar); 5-Amino-1MQ (https://srbiotek.org/products/5-amino-1mq)
+- Summary: NAD+ and NMN are different molecules with different forms and analytical questions. This note focuses on identity, assay, water content, storage and lot documentation; pack selection is covered separately.
+- Related products: NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn); AICAR (https://srbiotek.org/products/aicar)
 
 ### GLOW and KLOW Peptide Blends: Composition and QC
 - URL: https://srbiotek.org/researchnotes/glow-klow-peptide-blends
@@ -737,9 +737,9 @@ Last updated: 2026-12-07
 - Summary: Snap-8 and Matrixyl are different cosmetic peptides with different sequences and molecular weights. They can be evaluated in the same formulation program, but they are not interchangeable ingredients.
 - Related products: Snap-8 (https://srbiotek.org/products/snap-8); Matrixyl (https://srbiotek.org/products/matrixyl)
 
-### NAD+ vs NMN Bulk Selection: Pack Size, Assay and Handling
+### NAD+ vs NMN Bulk Selection: Pack Units, MOQ and First-Order Planning
 - URL: https://srbiotek.org/researchnotes/nad-plus-nmn-bulk-selection
-- Summary: NAD+ is listed in milligram vial kits; NMN is listed in gram and kilogram bulk packs. The first selection question is the pack unit, not the molecule name.
+- Summary: The first bulk-selection question is the pack unit and the quantity you can actually use, not the molecule name. This note covers pack units, MOQ, price normalization and first-order planning; material identity and assay are covered separately.
 - Related products: NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn); AICAR (https://srbiotek.org/products/aicar)
 
 ### Epithalon and Pinealon: A Paired Product Reference

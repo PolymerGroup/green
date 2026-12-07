@@ -124,7 +124,7 @@ for name in required_imgs:
 for path in pages:
     raw = path.read_text(encoding="utf-8")
     r = str(path.relative_to(PUB)).replace("\\", "/")
-    for bad in ("Fousi", ".pages.dev", "http://srbiotek.org", "SR biotek Inc.", "SR Biotek Inc.", "Seongnam", "Sicox Tower"):
+    for bad in ("Fousi", ".pages.dev", ".workers.dev", "http://srbiotek.org", "SR biotek Inc.", "SR Biotek Inc.", "Seongnam", "Sicox Tower"):
         if bad in raw:
             errors.append(f"{r}: forbidden {bad}")
     if "For Laboratory Research and Formulation Evaluation Use Only. Not for Human or Veterinary Use." not in raw:

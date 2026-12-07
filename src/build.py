@@ -12,6 +12,7 @@ from data import (
     NON_SPPS_SLUGS, PRODUCT_PHOTOS, SPEC_FREE_PHOTOS,
 )
 from category_content import CATEGORY_GUIDES
+from product_unique import PRODUCT_UNIQUE
 from ui import (
     e, money, jsonld, icon, logo_svg, brand, head, header, footer, breadcrumb,
     faq_block, cta_band, product_card, generic_faqs, all_faqs, summary_card,
@@ -512,7 +513,7 @@ def build_categories():
     for key, cat in CATEGORIES.items():
         meta = CATEGORY_PAGES[key]
         items = [p for p in PRODUCTS if p["cat"] == key]
-        cards = "".join(product_card(p) for p in items)
+        cards = "".join(product_card(p, compact=True) for p in items)
         faqs = category_faqs[key]
         guide_html = "".join(
             '<div class="guide-block"><h2>%s</h2>%s</div>'
@@ -693,7 +694,20 @@ def faq_details(faqs):
 
 
 def build_product(p):
-    faqs = all_faqs(p)
+    faqs = uq["faqs"] if (uq := PRODUCT_UNIQUE.get(p["slug"])) else all_faqs(p)
+    uq_context = ""
+    uq_procurement = ""
+    if uq:
+        uq_context = (
+            "<h2 id=\"molecule-context\">Molecule-specific context</h2>"
+            + "".join("<p>%s</p>" % e(x) for x in uq["context"])
+            + "<h2 id=\"comparison\">Comparison with related bioregulators</h2>"
+            + uq["comparison"]
+        )
+        uq_procurement = (
+            "<h2 id=\"procurement\">Procurement and specification notes</h2>"
+            + "".join("<p>%s</p>" % e(x) for x in uq["procurement"])
+        )
     v0 = p["variants"][0]
     unit = p["unit"]
     unit_plural = p["unit_plural"]
@@ -837,9 +851,9 @@ def build_product(p):
       <div class="at-a-glance" id="glance"><div class="label">At a glance · quotable summary</div><p>{e(glance)}</p></div>
       <p class="small muted" style="margin-top:-6px">Published {PUBLISHED} · Last reviewed {UPDATED}</p>
       <div class="prose">
-        {series_context(p)}
-        <h2 id="overview">Research overview</h2>
-        {''.join('<p>' + e(x) + '</p>' for x in p["overview"])}
+        {uq_context if uq else series_context(p)}
+        {"" if uq else '<h2 id="overview">Research overview</h2>'}
+        {"" if uq else ''.join('<p>' + e(x) + '</p>' for x in p["overview"])}
 
         <h2 id="research">Research focus</h2>
         <p>Published work on {e(p["name"])} spans several complementary lines of investigation. The summaries below describe research areas, not therapeutic claims or recommended uses.</p>
@@ -854,19 +868,7 @@ def build_product(p):
         <h3>Degradation risks &amp; mitigation</h3>
         <dl class="risk-list">{risk_rows}</dl>
         <h3>Recommended storage &amp; handling</h3>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead><tr><th>Condition</th><th>Typical guidance</th><th>Notes</th></tr></thead>
-            <tbody>
-              <tr><td><strong>Sealed powder, -20 °C</strong></td><td>{e(p["shelf"])}</td><td>Desiccated, protected from light. Retest after the stated period.</td></tr>
-              <tr><td><strong>Short-term, 2–8 °C</strong></td><td>Up to 6 months</td><td>Use for bench aliquots; avoid repeated warming.</td></tr>
-              <tr><td><strong>Ambient, 25 °C</strong></td><td>Up to 4 weeks</td><td>Transit only. Not a long-term storage condition.</td></tr>
-              <tr><td><strong>Working solution (lab)</strong></td><td>7 days at 2–8 °C</td><td>Filter sterilise, aliquot and avoid repeated freeze–thaw.</td></tr>
-              <tr><td><strong>Express shipping</strong></td><td>3–7 business days</td><td>Ambient express; solid material is stable in transit. No cold chain required.</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="small muted" style="margin-top:10px">Typical handling guidance for research material, not a batch-specific stability study. Formal stability protocols and data packages can be provided under NDA.</p>
+        <div class="callout"><strong>Documentation, storage and shipping.</strong> Sealed powder: -20 °C, desiccated, protected from light. Short-term bench aliquots: 2–8 °C. Standard express: ambient, 3–7 business days. Working solutions: filter, aliquot and avoid repeated freeze–thaw. Lot COA, HPLC, ESI-MS and SDS are available for the exact SKU.</div>
         <p>{e(p["handling"])}</p>
 
         <h2 id="specifications">Specifications &amp; pack sizes</h2>
@@ -877,22 +879,10 @@ def build_product(p):
           </table>
         </div>
         <p class="small muted" style="margin-top:10px">Prices are per {unit} in USD and exclude shipping, taxes and optional third-party testing. Custom fill weights, salt forms, labelling and kit assembly are available from modest minimums.</p>
+        {uq_procurement}
 
         <h2 id="qc">Quality control &amp; documentation</h2>
-        <p>Each batch is released against the specification below. The COA reports the actual measured values for the lot, not catalogue targets. Third-party HPLC/MS testing and custom analytical panels can be arranged before shipment. <a href="/quality">How we release and document a batch →</a></p>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead><tr><th>Test</th><th>Method</th><th>Specification</th></tr></thead>
-            <tbody>
-              <tr><td><strong>Appearance</strong></td><td>Visual</td><td>{e(p["appearance"])}</td></tr>
-              <tr><td><strong>Purity</strong></td><td>RP-HPLC, 214/220 nm</td><td>{e(p["purity"])}</td></tr>
-              <tr><td><strong>Identity</strong></td><td>ESI-MS</td><td>Matches calculated mass</td></tr>
-              <tr><td><strong>Water content</strong></td><td>Karl Fischer</td><td>≤5% (typical)</td></tr>
-              <tr><td><strong>Counter-ion</strong></td><td>Ion chromatography / titration</td><td>Reported per batch</td></tr>
-              <tr><td><strong>Heavy metals</strong></td><td>ICP-MS</td><td>≤10 ppm (on request)</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <p>Each batch is released against the specification. The COA reports the actual measured values for the lot, not catalogue targets. Request the lot COA, HPLC chromatogram, ESI-MS identity record and SDS for the exact SKU; third-party testing can be quoted separately. <a href="/quality">Read the release and documentation policy →</a></p>
 
         <h2 id="formulation">Formulation &amp; handling notes</h2>
         <p>{e(p["formulation"])}</p>

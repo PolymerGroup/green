@@ -39,13 +39,17 @@ CATEGORY_GUIDES = {
         ]),
     ],
     "blend": [
-        ("What GLOW and KLOW contain", [
-            "GLOW is listed as a 70 mg blend of GHK-Cu 50 mg, BPC-157 10 mg and TB-500 10 mg. KLOW is listed as an 80 mg blend of GHK-Cu 50 mg, BPC-157 10 mg, TB-500 10 mg and KPV 10 mg. The table on each product page is the reference for the exact ratio.",
-            "The blue to off-white appearance reflects the copper-peptide component. Appearance is not a purity measurement; the component identity and ratio should be confirmed from the batch record.",
+        ("How to choose between GLOW and KLOW", [
+            "The choice is not “which blend is stronger”. GLOW and KLOW are fixed-ratio research kits built around different component sets. KLOW adds KPV to the GHK-Cu / BPC-157 / TB-500 combination used in GLOW; a project that does not need the KPV component should not default to the larger kit.",
+            "Start with the component question, then the pack. The catalogue fixes the 70 mg GLOW and 80 mg KLOW formats; a different component combination or ratio is a custom project, not a substitution between the two catalogue kits.",
         ]),
-        ("Why blend QC is different", [
-            "A single-peptide COA describes one molecule. A blend release should describe the components, the ratio, the fill weight and the analytical results used for the blend. Ask for component-level identity records when the project requires them.",
-            "Blend homogeneity and fill are part of the batch record. A quotation that lists only a total milligram weight without the component ratio is incomplete for a blend purchase.",
+        ("What the blend category is for", [
+            "This category is for buyers who have already decided that a pre-formulated blend fits the research workflow. It is not a shortcut for comparing single peptides, and it is not a substitute for the individual product pages when the study needs one defined molecule.",
+            "The useful comparison is component identity, ratio, fill weight and the component-level documentation. Those fields — not the kit name alone — determine whether the blend is appropriate for the intended laboratory use.",
+        ]),
+        ("Blend QC and batch records", [
+            "A blend release should identify the components, the ratio, the fill weight and the analytical record used for each component. Request the component-level HPLC/MS records for the exact kit rather than a single total-milligram statement.",
+            "Homogeneity and fill are part of the batch record. If the quotation cannot state the component ratio and fill, the buyer cannot compare it with another blend quotation.",
         ]),
         ("Custom ratios and pack sizes", [
             "The catalogue lists GLOW at 70 mg and KLOW at 80 mg, each as a 10-vial kit. A different ratio, component combination or fill weight is a custom project and should be quoted separately after a feasibility and compatibility review.",

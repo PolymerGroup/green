@@ -62,12 +62,16 @@ for path in pages:
             errors.append(f"{r}: bad canonical {c}")
         if ".pages.dev" in c:
             errors.append(f"{r}: pages.dev in canonical")
+        if ".workers.dev" in c:
+            errors.append(f"{r}: workers.dev in canonical")
 
     if doc.xpath('//html/@lang') != ["en"]:
         errors.append(f"{r}: html lang is not en")
 
     if ".pages.dev" in raw:
         errors.append(f"{r}: .pages.dev appears in page")
+    if ".workers.dev" in raw:
+        errors.append(f"{r}: .workers.dev appears in page")
 
     if "For Laboratory Research and Formulation Evaluation Use Only" not in raw:
         errors.append(f"{r}: research-use disclaimer missing")
@@ -172,6 +176,8 @@ for path in pages:
         errors.append(f"sitemap missing {want}")
 if any(".pages.dev" in x for x in locs):
     errors.append("sitemap contains pages.dev")
+if any(".workers.dev" in x for x in locs):
+    errors.append("sitemap contains workers.dev")
 
 # required contact facts
 idx = (PUB / "index.html").read_text(encoding="utf-8")
