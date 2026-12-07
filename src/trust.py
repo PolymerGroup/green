@@ -88,7 +88,7 @@ def vendor_body():
           <tr><td>Lot COA</td><td>Lot-specific</td><td>Request the current lot for the exact SKU</td></tr>
           <tr><td>HPLC / MS records</td><td>Lot-specific</td><td>Request with the COA; method and spectrum</td></tr>
           <tr><td>SDS</td><td>Product-specific</td><td>Request the current SDS for the product and form</td></tr>
-          <tr><td>Technical reviewer</td><td>Public</td><td>Abel Huang, QC Manager — <a href="/about/team/abel-huang">profile</a></td></tr>
+          <tr><td>Technical reviewer</td><td>Public</td><td>Abel Huang, QC Manager</td></tr>
           <tr><td>Research-use statement</td><td>Public</td><td>Product page, label and terms</td></tr>
         </tbody>
       </table></div>
@@ -130,7 +130,7 @@ def vendor_body():
       </table></div>
 
       <h2>Technical review</h2>
-      <p>Research Notes are technically reviewed by <a href="/about/team/abel-huang">Abel Huang</a>, QC Manager at {e(COMPANY)}. His review focuses on peptide identity, purity, analytical records and the consistency between specifications, COA data and batch documentation.</p>
+      <p>Research Notes are technically reviewed by Abel Huang, QC Manager at {e(COMPANY)}. His review focuses on peptide identity, purity, analytical records and the consistency between specifications, COA data and batch documentation.</p>
       <p>The review is a technical-content review, not a regulatory approval, a clinical endorsement or a substitute for the buyer's own quality assessment.</p>
 
       <h2>What we do not claim</h2>
@@ -156,7 +156,6 @@ def vendor_body():
         <ul class="aside-links">
           <li><a href="/about">About SR Biotek</a></li>
           <li><a href="/quality">Quality &amp; Documentation</a></li>
-          <li><a href="/about/team/abel-huang">Abel Huang, QC Manager</a></li>
           <li><a href="/about/us-buyers">For US Buyers</a></li>
           <li><a href="/contact">Request documents</a></li>
         </ul>

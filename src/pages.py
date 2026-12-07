@@ -27,7 +27,7 @@ def build_about():
     <h1>Cosmetic, anti-aging and repair peptides, with documentation you can verify.</h1>
     <p>SR Biotek is the peptide brand of {COMPANY}, a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. From our Wan Chai office, we support laboratories, formulators and ingredient buyers with a documented catalogue that also includes selected NAD+/NMN raw materials.</p>
     <div class="callout" style="margin-top:18px"><strong>New: corporate relaunch</strong><p style="margin:6px 0 0">Read the company's current operating chapter, product focus and customer commitments. <a href="/about/sr-biotek-corporate-relaunch">Read the corporate relaunch article</a>.</p></div>
-    <p class="small muted" style="margin-top:12px"><a href="/about/vendor-trust-pack">Vendor &amp; Trust Pack</a> · <a href="/about/us-buyers">For US Buyers</a> · <a href="/about/team/abel-huang">Technical reviewer</a></p>
+    <p class="small muted" style="margin-top:12px"><a href="/about/vendor-trust-pack">Vendor &amp; Trust Pack</a> · <a href="/about/us-buyers">For US Buyers</a></p>
   </div>
 </section>
 
