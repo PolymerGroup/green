@@ -968,14 +968,39 @@ def build_site_files():
   CDN-Cache-Control: no-store
 """)
 
-    write("_redirects", """/about-us /about 301
-/contact-us /contact 301
-/contact-us/ /contact 301
-/about-us/ /about 301
-/research-notes /researchnotes 301
-/research-notes/ /researchnotes 301
-/research-notes/* /researchnotes/:splat 301
-""")
+    redirects = [
+        "/about-us /about 301",
+        "/contact-us /contact 301",
+        "/contact-us/ /contact 301",
+        "/about-us/ /about 301",
+        "/research-notes /researchnotes 301",
+        "/research-notes/ /researchnotes 301",
+        "/research-notes/* /researchnotes/:splat 301",
+        "/index.html / 301",
+        "/products/index.html /products/ 301",
+        "/researchnotes.html /researchnotes 301",
+        "/about.html /about 301",
+        "/contact.html /contact 301",
+        "/quality.html /quality 301",
+        "/synthesis-stability.html /synthesis-stability 301",
+        "/impact-careers.html /impact-careers 301",
+        "/privacy.html /privacy 301",
+        "/terms.html /terms 301",
+        "/about/sr-biotek-corporate-relaunch.html /about/sr-biotek-corporate-relaunch 301",
+    ]
+    redirects += [
+        f"/products/{p['slug']}.html {p['path']} 301"
+        for p in PRODUCTS
+    ]
+    redirects += [
+        f"/categories/{CATEGORY_PAGES[key]['slug']}.html /categories/{CATEGORY_PAGES[key]['slug']} 301"
+        for key in CATEGORIES
+    ]
+    redirects += [
+        f"/researchnotes/{n['slug']}.html {note_path(n['slug'])} 301"
+        for n in NOTES
+    ]
+    write("_redirects", "\n".join(redirects) + "\n")
 
 
 def build_all():

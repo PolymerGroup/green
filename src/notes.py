@@ -5,7 +5,7 @@ from urllib.parse import quote
 from data import (SITE, BRAND, COMPANY, UPDATED, UPDATED_HUMAN, PUBLISHED,
                   BY_SLUG, PRODUCTS)
 from ui import e, icon, breadcrumb, cta_band, faq_block
-from build import org_node, breadcrumb_schema
+from build import org_node, breadcrumb_schema, faq_schema
 from notes_extra import EXTRA_NOTES
 from notes_batch1 import BATCH1
 
@@ -613,5 +613,6 @@ def note_schema(n):
             "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["#note-summary"]},
             "inLanguage": "en",
         },
+        faq_schema(n["faqs"], url + "#faq"),
         breadcrumb_schema([("Home", "/"), ("Research Notes", "/researchnotes"), (n["title"], note_path(n["slug"]))]),
     ]

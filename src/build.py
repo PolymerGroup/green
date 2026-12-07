@@ -30,12 +30,22 @@ def write(path, content):
     return target
 
 
-def clamp_desc(text, limit=155):
+def clamp_desc(text, limit=115):
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) <= limit:
         return text
+    # Prefer a complete sentence or clause over a mid-word truncation.
+    best = ""
+    for sep in (". ", "; ", ": ", " — "):
+        pos = text.rfind(sep, 0, limit)
+        if pos >= 75:
+            candidate = text[: pos + len(sep)].strip()
+            if len(candidate) > len(best):
+                best = candidate
+    if best:
+        return best
     cut = text[: limit - 1]
-    cut = cut.rsplit(" ", 1)[0].rstrip(",;:")
+    cut = cut.rsplit(" ", 1)[0].rstrip(",;:.")
     return cut + "."
 
 
@@ -182,6 +192,22 @@ def org_node():
             "BPC-157", "TB-500", "NAD+", "NMN", "peptide synthesis", "HPLC purity", "lyophilized peptides",
         ],
         "slogan": "Cosmetic, anti-aging and repair peptides, documented batch by batch.",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "SR Biotek research peptide and ingredient catalogue",
+            "numberOfItems": len(PRODUCTS),
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Product",
+                        "name": p["full_name"],
+                        "url": p["url"],
+                    },
+                }
+                for p in PRODUCTS
+            ],
+        },
     }
 
 
@@ -206,6 +232,9 @@ def website_node():
 
 def page(title, desc, path, body, schema, active="", og_type="website",
          og_image="/assets/img/og/home.png", keywords="", noindex=False):
+    schema = list(schema)
+    if not any(isinstance(node, dict) and node.get("@type") == "Organization" for node in schema):
+        schema = [org_node()] + schema
     return (
         head(title, clamp_desc(desc), path, og_type=og_type, og_image=og_image,
              schema=schema, keywords=keywords, noindex=noindex)
