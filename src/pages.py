@@ -16,6 +16,7 @@ from notes import (NOTES, NOTE_BY_SLUG, NOTE_DATE, SEO_TITLES, note_path, hub_bo
 from corporate import (PATH as CORPORATE_PATH, TITLE as CORPORATE_TITLE,
                        DESC as CORPORATE_DESC, article_body as corporate_body,
                        article_schema as corporate_schema)
+from trust import build_vendor_trust, build_us_buyers
 
 
 def build_about():
@@ -25,6 +26,7 @@ def build_about():
     <h1>Cosmetic, anti-aging and repair peptides, with documentation you can verify.</h1>
     <p>SR Biotek is the peptide brand of {COMPANY}, a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. From our Wan Chai office, we support laboratories, formulators and ingredient buyers with a documented catalogue that also includes selected NAD+/NMN raw materials.</p>
     <div class="callout" style="margin-top:18px"><strong>New: corporate relaunch</strong><p style="margin:6px 0 0">Read the company's current operating chapter, product focus and customer commitments. <a href="/about/sr-biotek-corporate-relaunch">Read the corporate relaunch article</a>.</p></div>
+    <p class="small muted" style="margin-top:12px"><a href="/about/vendor-trust-pack">Vendor &amp; Trust Pack</a> · <a href="/about/us-buyers">For US Buyers</a></p>
   </div>
 </section>
 
@@ -626,26 +628,28 @@ def build_corporate():
 
 def build_sitemap():
     pages = [
-        ("/", "1.0", "weekly"),
-        ("/products/", "0.9", "weekly"),
-        ("/synthesis-stability", "0.8", "monthly"),
-        ("/about", "0.6", "monthly"),
-        ("/about/sr-biotek-corporate-relaunch", "0.8", "monthly"),
-        ("/impact-careers", "0.6", "monthly"),
-        ("/contact", "0.7", "monthly"),
-        ("/quality", "0.7", "monthly"),
+        ("/", "1.0", "weekly", UPDATED),
+        ("/products/", "0.9", "weekly", UPDATED),
+        ("/researchnotes", "0.8", "weekly", NOTE_DATE),
+        ("/about", "0.6", "monthly", UPDATED),
+        ("/about/sr-biotek-corporate-relaunch", "0.6", "monthly", UPDATED),
+        ("/about/vendor-trust-pack", "0.6", "monthly", UPDATED),
+        ("/about/us-buyers", "0.6", "monthly", UPDATED),
+        ("/impact-careers", "0.6", "monthly", UPDATED),
+        ("/contact", "0.6", "monthly", UPDATED),
+        ("/quality", "0.6", "monthly", UPDATED),
+        ("/synthesis-stability", "0.6", "monthly", UPDATED),
     ]
     for meta in CATEGORY_PAGES.values():
-        pages.append(("/categories/" + meta["slug"], "0.7", "monthly"))
+        pages.append(("/categories/" + meta["slug"], "0.8", "monthly", UPDATED))
     for p in PRODUCTS:
-        pages.append((p["path"], "0.8", "monthly"))
-    pages.append(("/researchnotes", "0.7", "monthly"))
+        pages.append((p["path"], "0.8", "monthly", UPDATED))
     for n in NOTES:
-        pages.append((note_path(n["slug"]), "0.6", "monthly"))
-    pages += [("/privacy", "0.3", "yearly"), ("/terms", "0.3", "yearly")]
+        pages.append((note_path(n["slug"]), "0.7", "monthly", NOTE_DATE))
+    pages += [("/privacy", "0.3", "yearly", UPDATED), ("/terms", "0.3", "yearly", UPDATED)]
     rows = "\n".join(
         "  <url><loc>%s%s</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>"
-        % (SITE, path, UPDATED, freq, prio) for path, prio, freq in pages
+        % (SITE, path, lastmod, freq, prio) for path, prio, freq, lastmod in pages
     )
     xml = f'''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -820,6 +824,8 @@ def build_llms():
         f"- [Product catalogue]({SITE}/products/): filterable index of all {len(PRODUCTS)} molecules.",
         f"- [About SR Biotek]({SITE}/about): legal entity, address and operating model.",
         f"- [Corporate relaunch]({SITE}/about/sr-biotek-corporate-relaunch): current operating chapter, product focus, quality and customer commitments.",
+        f"- [Vendor & Trust Pack]({SITE}/about/vendor-trust-pack): legal entity, registration, document scope, sample request and vendor onboarding checklist.",
+        f"- [For US Buyers]({SITE}/about/us-buyers): US import route, Incoterms, documents, shipping and after-sales notes.",
         f"- [Impact & Careers]({SITE}/impact-careers): corporate giving, research access, environmental responsibility, community and open applications.",
         f"- [Quality & documentation]({SITE}/quality): batch release, COA, HPLC, MS, SDS and how to verify a certificate.",
         f"- [Contact]({SITE}/contact): WhatsApp, email and RFQ form.",
@@ -847,6 +853,67 @@ def build_llms():
             f"- [{n['title']}]({SITE}{note_path(n['slug'])}): {n['summary']} Related products: {related}."
         )
     write("llms.txt", "\n".join(lines))
+
+
+def build_llms_full():
+    lines = [
+        "# SR Biotek — full product and reference file",
+        "",
+        "> SR (Hongkong) Biotek Inc. is a Hong Kong-registered integrated trading and manufacturing company focused on cosmetic, anti-aging and repair peptides. All products are for laboratory research and formulation evaluation only.",
+        "",
+        f"Canonical domain: {SITE}",
+        f"Last updated: {UPDATED}",
+        "",
+        "## Company facts",
+        f"- Legal name: {COMPANY}",
+        f"- Registered: {REGISTERED_HUMAN}, Hong Kong",
+        f"- Address: {ADDRESS}",
+        f"- Phone / WhatsApp: {PHONE}",
+        f"- Email: {EMAIL}",
+        "- Use: laboratory research and formulation evaluation only; not for human or veterinary use.",
+        "",
+        "## Product specifications",
+    ]
+    for key, cat in CATEGORIES.items():
+        lines += ["", f"### {cat['label']}", ""]
+        for p in [x for x in PRODUCTS if x["cat"] == key]:
+            lines += [
+                f"#### {p['full_name']}",
+                f"- URL: {p['url']}",
+                f"- CAS: {p['cas']}",
+                f"- Sequence / formula / MW: {p['spec_summary']}",
+                f"- Form: {p['form']}",
+                f"- Appearance: {p['appearance']}",
+                f"- Purity: {p['purity']}",
+                f"- Storage: {p['storage']}",
+                f"- MOQ: {p['moq']}",
+                f"- Documentation: lot COA, HPLC chromatogram, ESI-MS identity and SDS where available.",
+                "- Pack configurations:",
+            ]
+            for v in p["variants"]:
+                lines.append(f"  - {v['label']} — SKU {v['sku']} — USD {money(v['price'])}")
+            lines.append("")
+    lines += ["", "## Research Notes", ""]
+    for n in NOTES:
+        related = "; ".join(
+            f"{BY_SLUG[s]['name']} ({SITE}{BY_SLUG[s]['path']})"
+            for s in n["products"] if s in BY_SLUG
+        )
+        lines += [
+            f"### {n['title']}",
+            f"- URL: {SITE}{note_path(n['slug'])}",
+            f"- Summary: {n['summary']}",
+            f"- Related products: {related}",
+            "",
+        ]
+    lines += [
+        "## Citation guidance",
+        "Use the page title, canonical URL and access date. Distinguish catalogue specifications from lot-specific COA results.",
+        "",
+        f"For batch documentation or clarification: {EMAIL} / {PHONE}.",
+        "",
+    ]
+    write("llms-full.txt", "\n".join(lines))
 
     full = [
         "# SR Biotek — full product reference",
@@ -898,74 +965,32 @@ def build_site_files():
   Permissions-Policy: geolocation=(), microphone=(), camera=()
   Cross-Origin-Opener-Policy: same-origin
   Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cache-Control: public, max-age=0, must-revalidate
+  CDN-Cache-Control: public, max-age=0, must-revalidate
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
   CDN-Cache-Control: public, max-age=31536000, immutable
-
-/
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/about
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/contact
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/quality
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/impact-careers
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/synthesis-stability
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/privacy
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/terms
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/products/*
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/categories/*
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
 
 /404
   Cache-Control: no-store
   CDN-Cache-Control: no-store
 
 /sitemap.xml
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
+  Cache-Control: public, max-age=3600
+  CDN-Cache-Control: public, max-age=3600
 
 /robots.txt
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
+  Cache-Control: public, max-age=3600
+  CDN-Cache-Control: public, max-age=3600
 
 /llms.txt
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
+  Cache-Control: public, max-age=3600
+  CDN-Cache-Control: public, max-age=3600
 
 /llms-full.txt
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
-
-/*.html
-  Cache-Control: no-store
-  CDN-Cache-Control: no-store
+  Cache-Control: public, max-age=3600
+  CDN-Cache-Control: public, max-age=3600
 """)
 
     redirects = [
@@ -976,29 +1001,24 @@ def build_site_files():
         "/research-notes /researchnotes 301",
         "/research-notes/ /researchnotes 301",
         "/research-notes/* /researchnotes/:splat 301",
+        "/products /products/ 301",
+        "/products/*/ /products/:splat 301",
+        "/categories/*/ /categories/:splat 301",
+        "/researchnotes/ /researchnotes 301",
+        "/researchnotes/*/ /researchnotes/:splat 301",
+        "/about/ /about 301",
+        "/contact/ /contact 301",
+        "/quality/ /quality 301",
+        "/synthesis-stability/ /synthesis-stability 301",
+        "/impact-careers/ /impact-careers 301",
+        "/privacy/ /privacy 301",
+        "/terms/ /terms 301",
+        "/about/vendor-trust-pack/ /about/vendor-trust-pack 301",
+        "/about/us-buyers/ /about/us-buyers 301",
+        "/about/sr-biotek-corporate-relaunch/ /about/sr-biotek-corporate-relaunch 301",
         "/index.html / 301",
         "/products/index.html /products/ 301",
-        "/researchnotes.html /researchnotes 301",
-        "/about.html /about 301",
-        "/contact.html /contact 301",
-        "/quality.html /quality 301",
-        "/synthesis-stability.html /synthesis-stability 301",
-        "/impact-careers.html /impact-careers 301",
-        "/privacy.html /privacy 301",
-        "/terms.html /terms 301",
-        "/about/sr-biotek-corporate-relaunch.html /about/sr-biotek-corporate-relaunch 301",
-    ]
-    redirects += [
-        f"/products/{p['slug']}.html {p['path']} 301"
-        for p in PRODUCTS
-    ]
-    redirects += [
-        f"/categories/{CATEGORY_PAGES[key]['slug']}.html /categories/{CATEGORY_PAGES[key]['slug']} 301"
-        for key in CATEGORIES
-    ]
-    redirects += [
-        f"/researchnotes/{n['slug']}.html {note_path(n['slug'])} 301"
-        for n in NOTES
+        "/*.html /:splat 301",
     ]
     write("_redirects", "\n".join(redirects) + "\n")
 
@@ -1012,6 +1032,8 @@ def build_all():
     build_synthesis()
     build_about()
     build_corporate()
+    build_vendor_trust()
+    build_us_buyers()
     build_impact()
     build_quality()
     build_contact()
@@ -1022,6 +1044,7 @@ def build_all():
     build_sitemap()
     build_robots()
     build_llms()
+    build_llms_full()
     build_site_files()
     print("Built %d product pages + core pages into %s" % (len(PRODUCTS), OUT))
 

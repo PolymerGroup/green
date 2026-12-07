@@ -588,7 +588,7 @@ def build_categories():
         write("categories/" + meta["slug"] + ".html",
               page(title, desc, "/categories/" + meta["slug"], body, schema, active="products",
                    og_image="/assets/img/og/cat-" + key + ".png",
-                   keywords=", ".join([cat["label"], "bulk supplier", "research grade", "COA", "HPLC"])))
+                   keywords=", ".join([cat["label"], "research peptides", "COA", "HPLC"])))
 
 
 def build_products_index():
