@@ -14,6 +14,16 @@ from notes_b1 import B1
 from notes_b2 import B2
 from notes_b2_specialty import B2_SPECIALTY
 from notes_b2_rest import B2_REST
+from notes_b3 import B3
+from notes_b3_epi_extra import EXTRA as B3_EPI_EXTRA
+from notes_b3_ll37_extra import EXTRA as B3_LL37_EXTRA
+from notes_b3_mots_extra import EXTRA as B3_MOTS_EXTRA
+from notes_b3_kpv_extra import EXTRA as B3_KPV_EXTRA
+from notes_b3_gsh_extra import EXTRA as B3_GSH_EXTRA
+
+for _extra in (B3_EPI_EXTRA, B3_LL37_EXTRA, B3_MOTS_EXTRA, B3_KPV_EXTRA, B3_GSH_EXTRA):
+    for _slug, _sections in _extra.items():
+        B3[_slug]["sections"].extend(_sections)
 
 NOTE_DATE = "2026-12-07"
 
@@ -334,7 +344,7 @@ NOTES = [
 ]
 
 NOTES.extend(EXTRA_NOTES)
-REWRITES = {**BATCH1, **BATCH2, **P1, **B1, **B2, **B2_SPECIALTY, **B2_REST}
+REWRITES = {**BATCH1, **BATCH2, **P1, **B1, **B2, **B2_SPECIALTY, **B2_REST, **B3}
 NOTES = [REWRITES.get(n["slug"], n) for n in NOTES]
 NOTE_BY_SLUG = {n["slug"]: n for n in NOTES}
 NOTE_ORDER = [n["slug"] for n in NOTES]
@@ -630,3 +640,16 @@ def note_schema(n):
         faq_schema(n["faqs"], url + "#faq"),
         breadcrumb_schema([("Home", "/"), ("Research Notes", "/researchnotes"), (n["title"], note_path(n["slug"]))]),
     ]
+
+# B4 extensions
+from notes_b4_verify_extra import EXTRA as B4_VERIFY_EXTRA
+from notes_b4_rfq_extra import EXTRA as B4_RFQ_EXTRA
+from notes_b4_quotes_extra import EXTRA as B4_QUOTES_EXTRA
+from notes_b4_audit_extra import EXTRA as B4_AUDIT_EXTRA
+for _extra in (B4_VERIFY_EXTRA, B4_RFQ_EXTRA, B4_QUOTES_EXTRA, B4_AUDIT_EXTRA):
+    for _slug, _sections in _extra.items():
+        BATCH1[_slug]["sections"].extend(_sections)
+
+from notes_b4_ruo_extra import EXTRA as B4_RUO_EXTRA
+for _slug, _sections in B4_RUO_EXTRA.items():
+    BATCH1[_slug]["sections"].extend(_sections)

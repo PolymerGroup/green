@@ -742,29 +742,29 @@ Last updated: 2026-12-07
 - Summary: The first bulk-selection question is the pack unit and the quantity you can actually use, not the molecule name. This note covers pack units, MOQ, price normalization and first-order planning; material identity and assay are covered separately.
 - Related products: NAD+ (https://srbiotek.org/products/nad-plus); NMN (https://srbiotek.org/products/nmn); AICAR (https://srbiotek.org/products/aicar)
 
-### Epithalon and Pinealon: A Paired Product Reference
+### Epithalon and Pinealon: Identity, Analytical Control and Evidence Boundaries
 - URL: https://srbiotek.org/researchnotes/epithalon-pinealon-reference
-- Summary: Epithalon and Pinealon are short bioregulator peptides with different sequences and CAS records. They are supplied as lyophilized powders in 10-vial kits.
+- Summary: Epithalon and Pinealon are short peptides with different sequences and research contexts. This paired reference separates their identity, analysis and evidence from the broader bioregulator narrative.
 - Related products: Epithalon (https://srbiotek.org/products/epithalon); Pinealon (https://srbiotek.org/products/pinealon)
 
-### LL-37 Liquid vs Powder: Format, Handling and Documentation
+### LL-37 Liquid vs Powder: Format, Aggregation, Analysis and Documentation
 - URL: https://srbiotek.org/researchnotes/ll-37-liquid-vs-powder
-- Summary: LL-37 is listed in a 5 mg lyophilized powder and in 5 mL and 10 mL liquid configurations. The format changes the handling and shipping questions; it is not only a different pack size.
+- Summary: LL-37 is a 37-residue cathelicidin peptide. The liquid and powder formats are not interchangeable: they differ in stability, handling, concentration and documentation. This note explains how to choose and verify each format.
 - Related products: LL-37 (https://srbiotek.org/products/ll-37)
 
-### MOTS-c and SS-31: A Mitochondrial Research Pair
+### MOTS-c and SS-31: A Mitochondrial Research Pair Compared
 - URL: https://srbiotek.org/researchnotes/mots-c-ss-31-mitochondrial
-- Summary: MOTS-c and SS-31 are different research peptides used in mitochondrial research models. They have different sequences and pack sizes and should not be treated as interchangeable.
+- Summary: MOTS-c and SS-31 are both studied in mitochondrial research, but they are different molecules with different sizes, modifications and evidence bases. This pair note focuses on the comparison rather than repeating the four-molecule family overview.
 - Related products: MOTS-c (https://srbiotek.org/products/mots-c); SS-31 (https://srbiotek.org/products/ss-31)
 
-### KPV, Thymosin Alpha-1 and ARA-290: Identity and Sourcing
+### KPV, Thymosin Alpha-1 and ARA-290: Identity, Scale and Evidence
 - URL: https://srbiotek.org/researchnotes/kpv-thymosin-alpha-1-ara-290
-- Summary: KPV, Thymosin Alpha-1 and ARA-290 are distinct research peptides with different sequences, molecular weights and pack sizes. They are not interchangeable.
+- Summary: KPV, Thymosin Alpha-1 and ARA-290 are often grouped by immune or repair research themes, but they differ enormously in size and analytical behaviour. This note compares identity, methods and evidence without merging the claims.
 - Related products: KPV (https://srbiotek.org/products/kpv); Thymosin Alpha-1 (https://srbiotek.org/products/thymosin-alpha-1); ARA-290 (https://srbiotek.org/products/ara-290)
 
-### Glutathione, AICAR and 5-Amino-1MQ: A Small-Molecule Reference
+### Glutathione, AICAR and 5-Amino-1MQ: Three Different Chemistries
 - URL: https://srbiotek.org/researchnotes/glutathione-aicar-5-amino-1mq
-- Summary: Glutathione, AICAR and 5-Amino-1MQ are non-peptide small molecules supplied in milligram vial kits. Their appearance and handling differ, and they should not be treated as a generic 'research powder'.
+- Summary: Glutathione, AICAR and 5-Amino-1MQ are often grouped in metabolic or longevity catalogues, but they are a tripeptide, a nucleoside analogue and a quinolinium small molecule. This note compares their chemistry, analysis and evidence.
 - Related products: Glutathione (https://srbiotek.org/products/glutathione); AICAR (https://srbiotek.org/products/aicar); 5-Amino-1MQ (https://srbiotek.org/products/5-amino-1mq)
 
 ### CBD Isolate: Handling, Documentation and Jurisdiction Checks
