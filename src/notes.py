@@ -673,3 +673,18 @@ from notes_b6_trace_extra import EXTRA as B6_TRACE_EXTRA
 for _extra in (B6_MS_EXTRA, B6_COA_EXTRA, B6_WATER_EXTRA, B6_COLOR_EXTRA, B6_TRACE_EXTRA):
     for _slug, _sections in _extra.items():
         NOTE_BY_SLUG[_slug]["sections"].extend(_sections)
+
+# B7 extensions
+from notes_b7_third_a import EXTRA as B7_THIRD_A
+from notes_b7_third_b import EXTRA as B7_THIRD_B
+from notes_b7_ghk_a import EXTRA as B7_GHK_A
+from notes_b7_ghk_b import EXTRA as B7_GHK_B
+from notes_b7_snap_a import EXTRA as B7_SNAP_A
+from notes_b7_snap_b import EXTRA as B7_SNAP_B
+from notes_b7_nad_a import EXTRA as B7_NAD_A
+from notes_b7_nad_b import EXTRA as B7_NAD_B
+from notes_b7_cbd_a import EXTRA as B7_CBD_A
+from notes_b7_cbd_b import EXTRA as B7_CBD_B
+for _extra in (B7_THIRD_A, B7_THIRD_B, B7_GHK_A, B7_GHK_B, B7_SNAP_A, B7_SNAP_B, B7_NAD_A, B7_NAD_B, B7_CBD_A, B7_CBD_B):
+    for _slug, _sections in _extra.items():
+        NOTE_BY_SLUG[_slug]["sections"].extend(_sections)
