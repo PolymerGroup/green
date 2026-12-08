@@ -11,6 +11,9 @@ from notes_batch1 import BATCH1
 from notes_batch2 import BATCH2
 from notes_p1 import P1
 from notes_b1 import B1
+from notes_b2 import B2
+from notes_b2_specialty import B2_SPECIALTY
+from notes_b2_rest import B2_REST
 
 NOTE_DATE = "2026-12-07"
 
@@ -331,7 +334,7 @@ NOTES = [
 ]
 
 NOTES.extend(EXTRA_NOTES)
-REWRITES = {**BATCH1, **BATCH2, **P1, **B1}
+REWRITES = {**BATCH1, **BATCH2, **P1, **B1, **B2, **B2_SPECIALTY, **B2_REST}
 NOTES = [REWRITES.get(n["slug"], n) for n in NOTES]
 NOTE_BY_SLUG = {n["slug"]: n for n in NOTES}
 NOTE_ORDER = [n["slug"] for n in NOTES]
