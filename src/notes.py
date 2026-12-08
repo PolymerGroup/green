@@ -663,3 +663,13 @@ from notes_b5_chrom_extra import EXTRA as B5_CHROM_EXTRA
 for _extra in (B5_FILL_EXTRA, B5_OEM_EXTRA, B5_IMPORT_EXTRA, B5_CONTENT_EXTRA, B5_CHROM_EXTRA):
     for _slug, _sections in _extra.items():
         BATCH2[_slug]["sections"].extend(_sections)
+
+# B6 extensions
+from notes_b6_ms_extra import EXTRA as B6_MS_EXTRA
+from notes_b6_coa_extra import EXTRA as B6_COA_EXTRA
+from notes_b6_water_extra import EXTRA as B6_WATER_EXTRA
+from notes_b6_color_extra import EXTRA as B6_COLOR_EXTRA
+from notes_b6_trace_extra import EXTRA as B6_TRACE_EXTRA
+for _extra in (B6_MS_EXTRA, B6_COA_EXTRA, B6_WATER_EXTRA, B6_COLOR_EXTRA, B6_TRACE_EXTRA):
+    for _slug, _sections in _extra.items():
+        NOTE_BY_SLUG[_slug]["sections"].extend(_sections)
