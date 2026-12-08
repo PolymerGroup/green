@@ -688,3 +688,12 @@ from notes_b7_cbd_b import EXTRA as B7_CBD_B
 for _extra in (B7_THIRD_A, B7_THIRD_B, B7_GHK_A, B7_GHK_B, B7_SNAP_A, B7_SNAP_B, B7_NAD_A, B7_NAD_B, B7_CBD_A, B7_CBD_B):
     for _slug, _sections in _extra.items():
         NOTE_BY_SLUG[_slug]["sections"].extend(_sections)
+
+# B8 extensions
+from notes_b8_stability_extra import EXTRA as B8_STABILITY_EXTRA
+from notes_b8_solubility_extra import EXTRA as B8_SOLUBILITY_EXTRA
+from notes_b8_packaging_extra import EXTRA as B8_PACKAGING_EXTRA
+from notes_b8_sequence_extra import EXTRA as B8_SEQUENCE_EXTRA
+for _extra in (B8_STABILITY_EXTRA, B8_SOLUBILITY_EXTRA, B8_PACKAGING_EXTRA, B8_SEQUENCE_EXTRA):
+    for _slug, _sections in _extra.items():
+        NOTE_BY_SLUG[_slug]["sections"].extend(_sections)
