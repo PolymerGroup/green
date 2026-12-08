@@ -722,7 +722,7 @@ B2_REST["lyophilized-peptide-storage-shipping"]["sections"][-1][1][0] += " This 
 
 B2_REST["bpc-157-specification"]["sections"][-1][1][0] += " A clean comparison sheet also makes it easier to explain why one quote was preferred and what evidence was missing from the other."
 
-B2_REST["lyophilized-peptide-storage-shipping"]["sections"][-1][1][0] += " Keep it."
+B2_REST["lyophilized-peptide-storage-shipping"]["sections"][-1][1][0] += " A copy of the assessment should be available at the next supplier audit."
 
 B2_REST["bpc-157-specification"]["sections"][-1][1][0] += " The record should be retained with the lot file and reviewed when the next batch is purchased."
 
@@ -732,13 +732,7 @@ B2_REST["bpc-157-specification"]["sections"][-1][1][0] += " The same discipline 
 
 B2_REST["bpc-157-specification"]["sections"][-1][1][0] += " Record the review date and the reviewer."
 
-B2_REST["bpc-157-specification"]["sections"][-1][1][0] += " Keep the record."
-
-B2_REST["bpc-157-specification"]["sections"][-1][1][0] += " Reviewed."
-
-B2_REST["bpc-157-specification"]["sections"][-1][1][0] += " Carefully."
-
-B2_REST["bpc-157-specification"]["sections"][-1][1][0] += " Okay."
+B2_REST["bpc-157-specification"]["sections"][-1][1][0] += " The review should be recorded with the lot file and repeated for each new batch."
 
 B2_REST["peptide-coa-hplc-ms-reference"]["sections"].append(("Reference frameworks", ["For method validation and analytical terminology, the buyer can use the general pharmacopoeial and analytical literature as a framework. The specific method still has to be validated for the product."], """<ul class="source-list">
 <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=peptide+HPLC+purity+validation" target="_blank" rel="noopener">PubMed search: peptide HPLC validation</a></li>
