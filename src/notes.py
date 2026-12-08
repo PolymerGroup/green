@@ -653,3 +653,13 @@ for _extra in (B4_VERIFY_EXTRA, B4_RFQ_EXTRA, B4_QUOTES_EXTRA, B4_AUDIT_EXTRA):
 from notes_b4_ruo_extra import EXTRA as B4_RUO_EXTRA
 for _slug, _sections in B4_RUO_EXTRA.items():
     BATCH1[_slug]["sections"].extend(_sections)
+
+# B5 extensions
+from notes_b5_fill_extra import EXTRA as B5_FILL_EXTRA
+from notes_b5_oem_extra import EXTRA as B5_OEM_EXTRA
+from notes_b5_import_extra import EXTRA as B5_IMPORT_EXTRA
+from notes_b5_content_extra import EXTRA as B5_CONTENT_EXTRA
+from notes_b5_chrom_extra import EXTRA as B5_CHROM_EXTRA
+for _extra in (B5_FILL_EXTRA, B5_OEM_EXTRA, B5_IMPORT_EXTRA, B5_CONTENT_EXTRA, B5_CHROM_EXTRA):
+    for _slug, _sections in _extra.items():
+        BATCH2[_slug]["sections"].extend(_sections)
